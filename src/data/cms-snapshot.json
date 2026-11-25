@@ -1,0 +1,3121 @@
+{
+  "generatedAt": "2026-09-20T07:22:54.616Z",
+  "courses": [
+    {
+      "id": "f97bf6d5-c230-499a-8adc-d6d3fbbed6fc",
+      "category": "master",
+      "title": "Comunicazione Politica e Istituzionale",
+      "subtitle": "Roma - 24 ottobre / 12 dicembre 2026",
+      "description": "Percorso executive di alta formazione dedicato all'analisi e alla gestione dei processi di comunicazione pubblica, politica e istituzionale.",
+      "items": [
+        "Comunicazione politica",
+        "istituzionale e pubblica",
+        "Ufficio stampa e media relations",
+        "Progettazione di campagne di comunicazione e consenso",
+        "Strategie e strumenti della comunicazione digitale",
+        "Casi studio ed esercitazioni sul campo",
+        "Networking professionale e inserimento nel settore",
+        "8 giornate formative intensive in presenza e online a Roma",
+        "16 moduli didattici · orario 10:00–13:00 / 14:00–17:00",
+        "Riconoscimento di 6 CFU da parte della SSML Gregorio VII",
+        "Selezione tramite CV e colloquio conoscitivo"
+      ],
+      "icon": "Megaphone",
+      "sort_order": 10,
+      "active": true,
+      "created_at": "2026-07-29T07:32:26.540184+00:00",
+      "updated_at": "2026-09-09T10:09:23.16292+00:00",
+      "image_url": "https://wyyfchgdavhkoedyeepb.supabase.co/storage/v1/object/sign/media/1787131386954-di92oz.jpg?token=eyJraWQiOiJzdG9yYWdlLXVybC1zaWduaW5nLWtleV82MTdkMmJkNS1iNjc2LTQ4YjAtODk2NC01MDczMDc0OTg0NjciLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJtZWRpYS8xNzg3MTMxMzg2OTU0LWRpOTJvei5qcGciLCJzY29wZSI6ImRvd25sb2FkIiwiaWF0IjoxNzg3MTMxMjE2LCJleHAiOjIxMDI0OTEyMTZ9.fS86Ou5sgVgit8vFQ4ku_9HF0aqsjofNDsqRQ9VkW2o",
+      "slug": "comunicazione-politica-istituzionale",
+      "long_description": "Il Master Executive in Comunicazione Politica e Istituzionale è un percorso di alta formazione dedicato alla comunicazione politica, istituzionale e pubblica, con un approccio strategico e operativo.\nIl percorso approfondisce comunicazione digitale, social media, media relations, storytelling, campaigning, relazioni istituzionali e gestione della reputazione.  \nPromosso da Bruno • Pavlov & Partners e Liberi Network, con SSML Gregorio VII come Partner Accademico, CE.SMA.L. come partner scientifico e Fortune Italia come Media Partner.",
+      "outcomes": [
+        "Partiti politici e organizzazioni politiche",
+        "Società di comunicazione e consulenza",
+        "Società di marketing e comunicazione digitale",
+        "Società di relazioni istituzionali e media relations",
+        "Parlamento, istituzioni e strutture politiche",
+        "Giornali, agenzie di stampa e media"
+      ],
+      "plan": [],
+      "badge": "Master Executive",
+      "modules": [
+        {
+          "icon": "Building2",
+          "title": "Istituzioni, politica e comunicazione pubblica",
+          "description": "Il sistema istituzionale italiano, gli attori politici e le regole della comunicazione pubblica."
+        },
+        {
+          "icon": "Radio",
+          "title": "Comunicazione politica digitale e social media",
+          "description": "Piattaforme, formati e strategie digitali per costruire e gestire la presenza online di leader e istituzioni."
+        },
+        {
+          "icon": "Scale",
+          "title": "Istituzioni e processi decisionali pubblici",
+          "description": "Come nascono le decisioni pubbliche: iter normativi, lobbying, rapporti tra istituzioni e stakeholder."
+        },
+        {
+          "icon": "Newspaper",
+          "title": "Comunicazione istituzionale, ufficio stampa e media relations",
+          "description": "Gestione dell'ufficio stampa, comunicati, rapporti con i giornalisti e crisis communication."
+        },
+        {
+          "icon": "Megaphone",
+          "title": "Leadership politica, campaigning e strategia della comunicazione",
+          "description": "Costruzione della leadership, messaggio politico, campagne elettorali e strumenti di consenso."
+        },
+        {
+          "icon": "Users",
+          "title": "Staff politici, segreterie e organizzazione istituzionale",
+          "description": "Ruoli, funzioni e organizzazione degli staff politici e delle segreterie di ministeri e partiti."
+        },
+        {
+          "icon": "Tv",
+          "title": "Media, opinione pubblica e costruzione del consenso",
+          "description": "Il rapporto tra sistema mediatico e politica: agenda setting, talk show e narrazione pubblica."
+        },
+        {
+          "icon": "Mic",
+          "title": "Informazione politica, sondaggistica e opinione pubblica",
+          "description": "Agenzie di stampa, cronaca politica, sondaggi e lettura dei dati sull'opinione pubblica."
+        }
+      ],
+      "tirocinio_title": "Esperienze istituzionali reali",
+      "tirocinio_items": [
+        "Conferenza stampa di presentazione del Master presso la Camera dei deputati",
+        "Visita istituzionale presso la Camera dei deputati",
+        "Visita istituzionale presso il Senato della Repubblica",
+        "Evento conclusivo e aperitivo finale",
+        "15 opportunità di stage presso società di comunicazione, partiti politici, strutture parlamentari e testate giornalistiche."
+      ],
+      "intro_title": "Comunicare le istituzioni, la politica e l'opinione pubblica.",
+      "intro_icon": "Megaphone",
+      "tirocinio_eyebrow": "Sul campo",
+      "tirocinio_badge": "Fai ciò che studi",
+      "cta_eyebrow": "Candidature",
+      "cta_title": "Richiedi informazioni e candidati",
+      "cta_text": "Quota: € 1.700 + IVA - Quote agevolate per gli iscritti tramite associazioni ed enti convenzionati. Contatti e info : info@mastercomunicazione.eu",
+      "image_position": "52% 50%",
+      "hours_badge": "STAGE",
+      "hero_badge_left": "6 CFU",
+      "hero_badge_modules_label": "SABATI",
+      "hero_badge_tirocinio": "ONLINE"
+    },
+    {
+      "id": "78856229-149c-425d-b3d6-d8c736f30196",
+      "category": "triennale",
+      "title": "International Relations and Mediation Studies",
+      "subtitle": "Relazioni internazionali, diplomazia e mediazione interculturale",
+      "description": "Relazioni internazionali, diplomazia e mediazione interculturale",
+      "items": [],
+      "icon": "Globe",
+      "sort_order": 10,
+      "active": true,
+      "created_at": "2026-07-05T14:43:10.74021+00:00",
+      "updated_at": "2026-07-12T06:36:41.893907+00:00",
+      "image_url": null,
+      "slug": "international-relations",
+      "long_description": "La specializzazione in International Relations and Mediation Studies è dedicata a chi desidera combinare la passione per le lingue con lo studio delle relazioni internazionali. Gli studenti acquisiscono competenze avanzate in mediazione linguistica e culturale insieme a una profonda comprensione delle dinamiche politiche, economiche e sociali che influenzano le relazioni internazionali. Il percorso permette una forte personalizzazione del piano di studi e prepara a operare in contesti globali complessi, con competenze in negoziazione, mediazione e diplomazia.",
+      "outcomes": [
+        "Traduttore",
+        "Mediatore linguistico e culturale",
+        "Creatore di percorsi interlinguistici",
+        "Analista di politica estera",
+        "Interprete di conferenza istituzionale",
+        "International Relation Manager",
+        "Web Producer"
+      ],
+      "plan": [
+        {
+          "anno": "Primo anno",
+          "materie": [
+            {
+              "cfu": 6,
+              "ssd": "ITA-01/A",
+              "nome": "Lingua e Letteratura Italiana"
+            },
+            {
+              "cfu": 6,
+              "ssd": "GLOT-01/A",
+              "nome": "Linguistica Applicata"
+            },
+            {
+              "cfu": 15,
+              "ssd": "ANGL-01/C",
+              "nome": "Mediazione Linguistica Inglese 1"
+            },
+            {
+              "cfu": 15,
+              "nome": "Mediazione Linguistica Seconda Lingua 1"
+            },
+            {
+              "cfu": 6,
+              "ssd": "GIUR-09/A",
+              "nome": "Diritto Internazionale"
+            },
+            {
+              "cfu": 6,
+              "ssd": "GSPS-04/B",
+              "nome": "Storia delle Relazioni Internazionali"
+            },
+            {
+              "cfu": 6,
+              "ssd": "INFO-01/A",
+              "nome": "Informatica"
+            }
+          ]
+        },
+        {
+          "anno": "Secondo anno",
+          "materie": [
+            {
+              "cfu": 6,
+              "ssd": "ANGL-01/A",
+              "nome": "Cultura Inglese"
+            },
+            {
+              "cfu": 6,
+              "nome": "Cultura Seconda Lingua"
+            },
+            {
+              "cfu": 12,
+              "ssd": "ANGL-01/C",
+              "nome": "Mediazione Linguistica Inglese 2"
+            },
+            {
+              "cfu": 12,
+              "nome": "Mediazione Linguistica Seconda Lingua 2"
+            },
+            {
+              "cfu": 6,
+              "ssd": "GIUR-09/A",
+              "nome": "Negoziazione Internazionale e Risoluzione dei Conflitti"
+            },
+            {
+              "cfu": 6,
+              "ssd": "GSPS-04/B",
+              "nome": "Geopolitica e Governance Globale"
+            },
+            {
+              "cfu": 6,
+              "nome": "Attività/laboratori a scelta"
+            },
+            {
+              "cfu": 6,
+              "nome": "Crediti a scelta dello studente / attività integrative"
+            }
+          ]
+        },
+        {
+          "anno": "Terzo anno",
+          "materie": [
+            {
+              "cfu": 15,
+              "ssd": "ANGL-01/C",
+              "nome": "Mediazione Linguistica Inglese 3"
+            },
+            {
+              "cfu": 15,
+              "nome": "Mediazione Linguistica Seconda Lingua 3"
+            },
+            {
+              "cfu": 12,
+              "nome": "Attività formative a scelta dello studente"
+            },
+            {
+              "cfu": 6,
+              "nome": "Workshop di indirizzo"
+            },
+            {
+              "cfu": 6,
+              "nome": "Tirocinio curriculare"
+            },
+            {
+              "cfu": 6,
+              "nome": "Elaborato finale"
+            }
+          ]
+        }
+      ],
+      "badge": null,
+      "modules": [],
+      "tirocinio_title": null,
+      "tirocinio_items": [],
+      "intro_title": null,
+      "intro_icon": null,
+      "tirocinio_eyebrow": null,
+      "tirocinio_badge": null,
+      "cta_eyebrow": null,
+      "cta_title": null,
+      "cta_text": null,
+      "image_position": "center",
+      "hours_badge": null,
+      "hero_badge_left": null,
+      "hero_badge_modules_label": null,
+      "hero_badge_tirocinio": null
+    },
+    {
+      "id": "22289d45-bb64-4521-ac2a-8f6c321e428b",
+      "category": "certificazioni",
+      "title": "Corso di Preparazione DITALS 1",
+      "subtitle": "Didattica dell'Italiano a Stranieri",
+      "description": "Il corso è pensato per chi desidera acquisire una preparazione mirata all'esame DITALS I, certificazione che attesta una solida competenza di base nella didattica dell'italiano a stranieri, con specializzazione per diversi profili di apprendenti (bambini, adulti, immigrati, studenti universitari, operatori turistici, ecc.).",
+      "items": [],
+      "icon": "BookOpen",
+      "sort_order": 10,
+      "active": true,
+      "created_at": "2026-07-03T11:05:40.94616+00:00",
+      "updated_at": "2026-07-03T11:05:40.94616+00:00",
+      "image_url": null,
+      "slug": null,
+      "long_description": null,
+      "outcomes": [],
+      "plan": [],
+      "badge": null,
+      "modules": [],
+      "tirocinio_title": null,
+      "tirocinio_items": [],
+      "intro_title": null,
+      "intro_icon": null,
+      "tirocinio_eyebrow": null,
+      "tirocinio_badge": null,
+      "cta_eyebrow": null,
+      "cta_title": null,
+      "cta_text": null,
+      "image_position": "center",
+      "hours_badge": null,
+      "hero_badge_left": null,
+      "hero_badge_modules_label": null,
+      "hero_badge_tirocinio": null
+    },
+    {
+      "id": "b6968c00-b6d1-4261-9b14-af5cc8383273",
+      "category": "master",
+      "title": "Master di Alta Formazione in Traduzione e Adattamento per il Doppiaggio Cinetelevisivo",
+      "subtitle": "12 mesi · con registi, sceneggiatori, direttori del doppiaggio, attori, dialoghisti e traduttori di fama internazionale.",
+      "description": "Diventa un professionista della traduzione audiovisiva e del doppiaggio. Il Master forma dialoghisti e adattatori per cinema, televisione, piattaforme streaming e nuovi media, con docenti attivi nel settore.",
+      "items": [
+        "Traduzione del copione",
+        "Adattamento dei dialoghi",
+        "Direzione del doppiaggio",
+        "Sound design e post-produzione",
+        "Traduzione audiovisiva",
+        "Adattamento dialoghi",
+        "Sincronismo labiale",
+        "Sottotitolaggio",
+        "Audiodescrizione",
+        "Recitazione",
+        "Linguaggio cinematografico",
+        "Sceneggiatura",
+        "Produzione cinematografica",
+        "Cinema di genere",
+        "Sound design",
+        "Localizzazione audiovisiva"
+      ],
+      "icon": "Mic",
+      "sort_order": 10,
+      "active": true,
+      "created_at": "2026-07-05T14:43:10.74021+00:00",
+      "updated_at": "2026-07-18T15:17:34.677073+00:00",
+      "image_url": "https://wyyfchgdavhkoedyeepb.supabase.co/storage/v1/object/sign/media/1784210506593-9pnuok.jpeg?token=eyJraWQiOiJzdG9yYWdlLXVybC1zaWduaW5nLWtleV82MTdkMmJkNS1iNjc2LTQ4YjAtODk2NC01MDczMDc0OTg0NjciLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJtZWRpYS8xNzg0MjEwNTA2NTkzLTlwbnVvay5qcGVnIiwic2NvcGUiOiJkb3dubG9hZCIsImlhdCI6MTc4NDIxMDMzOCwiZXhwIjoyMDk5NTcwMzM4fQ._71-KpBtSrUkbTVgHinp2WAaUB4gKoXRjn_HV4qRtRM",
+      "slug": "doppiaggio",
+      "long_description": "Diventa un professionista della traduzione audiovisiva e del doppiaggio. Il Master forma dialoghisti e adattatori capaci di lavorare per cinema, televisione, piattaforme streaming e nuovi media. Il percorso integra traduzione audiovisiva, adattamento dialoghi, sincronismo labiale, sottotitolaggio, audiodescrizione, recitazione, direzione del doppiaggio e laboratori pratici in sala professionale, con docenti attivi nel settore.",
+      "outcomes": [
+        "Dialoghista",
+        "Adattatore audiovisivo",
+        "Traduttore audiovisivo",
+        "Esperto di localizzazione",
+        "Sottotitolatore",
+        "Audiodescrittore",
+        "Collaboratore presso studi di doppiaggio",
+        "Produzioni cinematografiche",
+        "Televisioni",
+        "Piattaforme streaming",
+        "Società di localizzazione audiovisiva"
+      ],
+      "plan": [],
+      "badge": "MASTER - ALTA FORMAZIONE",
+      "modules": [
+        {
+          "icon": "Film",
+          "title": "Traduzione del copione",
+          "description": "Tecniche di traduzione audiovisiva, localizzazione, traduzione dall'inglese all'italiano, adattamento culturale e gestione del significato."
+        },
+        {
+          "icon": "Headphones",
+          "title": "Adattamento dei dialoghi",
+          "description": "Sincronismo labiale, sincronismo ritmico, dialoghi recitabili, censura nella traduzione cinematografica e tecniche professionali di adattamento."
+        },
+        {
+          "icon": "Mic",
+          "title": "Direzione del doppiaggio",
+          "description": "Recitazione, linguaggio cinematografico, sceneggiatura e gestione delle sessioni in sala."
+        },
+        {
+          "icon": "Headphones",
+          "title": "Sound design e post-produzione",
+          "description": "Sound design, laboratori di doppiaggio, sottotitolaggio, audiodescrizione, post-produzione audio e accessibilità audiovisiva."
+        }
+      ],
+      "tirocinio_title": "Laboratori in sala di doppiaggio professionale",
+      "tirocinio_items": [
+        "Laboratori in sala di doppiaggio professionale",
+        "Workshop e Lectio Magistralis con professionisti del cinema e del doppiaggio",
+        "Esercitazioni pratiche su film, serie TV e contenuti audiovisivi reali",
+        "20 ore di laboratorio in sala doppiaggio",
+        "esercitazioni pratiche",
+        "verifiche intermedie",
+        "prova finale con adattamento e recitazione"
+      ],
+      "intro_title": "Diventa un professionista della traduzione audiovisiva e del doppiaggio.",
+      "intro_icon": "Mic",
+      "tirocinio_eyebrow": "Sul campo",
+      "tirocinio_badge": "350 ore di esperienza pratica",
+      "cta_eyebrow": null,
+      "cta_title": null,
+      "cta_text": null,
+      "image_position": "29% 41%",
+      "hours_badge": "350 ORE",
+      "hero_badge_left": null,
+      "hero_badge_modules_label": null,
+      "hero_badge_tirocinio": null
+    },
+    {
+      "id": "ed80519c-771d-4137-ae1b-66e165e642ab",
+      "category": "master",
+      "title": "Fashion Design Creativity & Business Management",
+      "subtitle": "Percorso di specializzazione in Fashion Design & Management oppure Fashion Business, Branding & Communication Strategy.",
+      "description": "Corso post-laurea interamente in presenza che prepara professionisti del sistema contemporaneo della moda e del lusso.",
+      "items": [
+        "Ricerca creativa e sviluppo del concept",
+        "Strumenti digitali per la moda",
+        "Innovazione nei processi di progettazione",
+        "Sperimentazione tessile e sostenibilità",
+        "Sviluppo di collezioni e prodotti",
+        "Comunicazione visiva e portfolio",
+        "Sistemi globali della moda",
+        "Luxury Branding",
+        "Strategie di comunicazione digitale",
+        "Innovazione di prodotto",
+        "Imprenditorialità",
+        "Leadership e collaborazione"
+      ],
+      "icon": "Sparkles",
+      "sort_order": 20,
+      "active": true,
+      "created_at": "2026-07-15T08:24:19.081959+00:00",
+      "updated_at": "2026-07-30T08:14:02.964982+00:00",
+      "image_url": "https://wyyfchgdavhkoedyeepb.supabase.co/storage/v1/object/sign/media/1784211169188-y9dokh.png?token=eyJraWQiOiJzdG9yYWdlLXVybC1zaWduaW5nLWtleV82MTdkMmJkNS1iNjc2LTQ4YjAtODk2NC01MDczMDc0OTg0NjciLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJtZWRpYS8xNzg0MjExMTY5MTg4LXk5ZG9raC5wbmciLCJzY29wZSI6ImRvd25sb2FkIiwiaWF0IjoxNzg0MjExMDAyLCJleHAiOjIwOTk1NzEwMDJ9.773_sZ104a5NAAIoCezTCHoHpvMjZIiBjAtYyA_jRxE",
+      "slug": "fashion",
+      "long_description": "Il Master in Fashion Design, Creativity & Management è un corso post-laurea interamente in presenza che prepara professionisti in grado di operare nel sistema contemporaneo della moda e del lusso, combinando ricerca, innovazione, creatività e visione strategica. Gli studenti possono scegliere tra due percorsi di specializzazione: Fashion Design & Management oppure Fashion Business, Branding & Communication Strategy.\n\nIl percorso Fashion Design & Management supporta gli studenti nello sviluppo di una solida identità progettuale, trasformando la ricerca creativa in risultati professionali attraverso lo studio della moda digitale, dell'innovazione tessile, dello sviluppo del design, della sostenibilità e della comunicazione visiva.\n\nIl percorso Fashion Business, Branding & Communication Strategy è rivolto a chi desidera operare negli ambiti strategici e manageriali della moda di lusso, approfondendo branding, marketing, comunicazione digitale, sviluppo del prodotto e strategie di mercato.\n\nIl Master integra teoria, pratica e contatto diretto con il settore attraverso tutoraggio, project work e un progetto finale professionale che prepara gli studenti all'ingresso nel mercato internazionale della moda.",
+      "outcomes": [
+        "Fashion Designer",
+        "Product Developer",
+        "Production Manager",
+        "Creative Director",
+        "Digital Fashion Illustrator",
+        "Digital Pattern Maker",
+        "Fashion Consultant",
+        "Trend Researcher",
+        "Brand Manager",
+        "Fashion Marketing Manager",
+        "Communication & Content Strategist",
+        "Fashion Buyer",
+        "Fashion Merchandiser",
+        "Business Development Manager",
+        "Imprenditore",
+        "Fondatore di una startup nel settore della moda"
+      ],
+      "plan": [],
+      "badge": "Master",
+      "modules": [
+        {
+          "icon": "Sparkles",
+          "title": "Ricerca creativa e concept",
+          "description": "Sviluppo di visione progettuale, moodboard e narrazione del brand."
+        },
+        {
+          "icon": "Palette",
+          "title": "Strumenti digitali per la moda",
+          "description": "Software di illustrazione, pattern digitale e workflow contemporanei."
+        },
+        {
+          "icon": "Sparkles",
+          "title": "Innovazione e sostenibilità tessile",
+          "description": "Sperimentazione dei materiali, processi responsabili e nuove tecnologie."
+        },
+        {
+          "icon": "Briefcase",
+          "title": "Luxury Branding & Communication",
+          "description": "Strategie di brand, storytelling digitale e posizionamento nel lusso."
+        }
+      ],
+      "tirocinio_title": "Pratica e project work.",
+      "tirocinio_items": [
+        "Tutoraggio con professionisti del settore moda",
+        "Project work su collezioni e brand reali",
+        "Progetto finale professionale per il portfolio",
+        "Contatti diretti con aziende del sistema moda e lusso"
+      ],
+      "intro_title": "Creatività, visione e strategia nel sistema moda.",
+      "intro_icon": "Sparkles",
+      "tirocinio_eyebrow": null,
+      "tirocinio_badge": null,
+      "cta_eyebrow": null,
+      "cta_title": null,
+      "cta_text": "Contatta l'Ufficio Orientamento per la brochure completa, colloqui e modalità di iscrizione.  email contatto: registry@internationalluxuryacademy.com",
+      "image_position": "54% 35%",
+      "hours_badge": null,
+      "hero_badge_left": null,
+      "hero_badge_modules_label": null,
+      "hero_badge_tirocinio": null
+    },
+    {
+      "id": "dbf5cd92-d922-4476-95c3-2b7da953e3fc",
+      "category": "certificazioni",
+      "title": "Corso di Italiano",
+      "subtitle": "Per Stranieri · Per Religiosi · Per Corpo Diplomatico",
+      "description": "I percorsi formativi sono strutturati tenendo conto della specificità del pubblico target: adulti con elevata scolarità, motivazione strumentale e integrativa, esigenze comunicative sia ordinarie che legate al contesto di riferimento — ecclesiastico e liturgico, aziendale, internazionale.",
+      "items": [
+        "Italiano per Stranieri",
+        "Italiano per Religiosi",
+        "Italiano per Corpo Diplomatico"
+      ],
+      "icon": "Languages",
+      "sort_order": 20,
+      "active": true,
+      "created_at": "2026-07-03T11:05:40.94616+00:00",
+      "updated_at": "2026-07-03T11:05:40.94616+00:00",
+      "image_url": null,
+      "slug": null,
+      "long_description": null,
+      "outcomes": [],
+      "plan": [],
+      "badge": null,
+      "modules": [],
+      "tirocinio_title": null,
+      "tirocinio_items": [],
+      "intro_title": null,
+      "intro_icon": null,
+      "tirocinio_eyebrow": null,
+      "tirocinio_badge": null,
+      "cta_eyebrow": null,
+      "cta_title": null,
+      "cta_text": null,
+      "image_position": "center",
+      "hours_badge": null,
+      "hero_badge_left": null,
+      "hero_badge_modules_label": null,
+      "hero_badge_tirocinio": null
+    },
+    {
+      "id": "c0b312c0-8cb7-413f-93b0-2731b690e6a6",
+      "category": "triennale",
+      "title": "Sport Management",
+      "subtitle": "Sport Management — gestione e comunicazione dell'industria sportiva",
+      "description": "Sport Management — gestione e comunicazione dell'industria sportiva",
+      "items": [],
+      "icon": "GraduationCap",
+      "sort_order": 20,
+      "active": true,
+      "created_at": "2026-07-05T14:43:10.74021+00:00",
+      "updated_at": "2026-07-17T08:57:29.061464+00:00",
+      "image_url": null,
+      "slug": "sport-management",
+      "long_description": "La specializzazione in Sport Management è progettata per chi desidera coniugare la passione per le lingue con un profondo interesse per il mondo sportivo. Il programma offre una panoramica esaustiva delle dinamiche sportive a livello internazionale, esplorando la competizione, l'economia, la comunicazione, la cultura e l'emozione nel contesto sportivo. L'area si distingue per l'approccio interdisciplinare e innovativo: gli studenti affrontano tematiche cruciali come la gestione dei diritti delle società e degli atleti, le tecniche comunicative nel settore sportivo, il supporto alla progettazione di eventi e la promozione di brand a livello internazionale.",
+      "outcomes": [
+        "Assistente contrattualistica",
+        "Sport Event Manager",
+        "Marketing e comunicazione sportiva",
+        "Telecronista / Giornalista",
+        "Gestione impianti sportivi",
+        "Consulenza sportiva",
+        "Conferenze stampa",
+        "Academy e E-sports",
+        "Mediatore linguistico"
+      ],
+      "plan": [
+        {
+          "anno": "Primo anno",
+          "materie": [
+            {
+              "cfu": 6,
+              "ssd": "ITA-01/A",
+              "nome": "Lingua e Letteratura Italiana"
+            },
+            {
+              "cfu": 6,
+              "ssd": "GLOT-01/A",
+              "nome": "Linguistica Applicata"
+            },
+            {
+              "cfu": 15,
+              "ssd": "ANGL-01/C",
+              "nome": "Mediazione Linguistica Inglese 1"
+            },
+            {
+              "cfu": 15,
+              "nome": "Mediazione Linguistica Seconda Lingua 1"
+            },
+            {
+              "cfu": 6,
+              "ssd": "GIUR-04/A",
+              "nome": "Diritto Sportivo, Contrattualistica e Compliance"
+            },
+            {
+              "cfu": 6,
+              "ssd": "ECON-07/A",
+              "nome": "Strategie e Politiche di Marketing Sportivo"
+            },
+            {
+              "cfu": 6,
+              "ssd": "INFO-01/C",
+              "nome": "Sport Digital Transformation and Fan Engagement"
+            }
+          ]
+        },
+        {
+          "anno": "Secondo anno",
+          "materie": [
+            {
+              "cfu": 6,
+              "ssd": "ANGL-01/A",
+              "nome": "Cultura Inglese"
+            },
+            {
+              "cfu": 6,
+              "nome": "Cultura Seconda Lingua"
+            },
+            {
+              "cfu": 12,
+              "ssd": "ANGL-01/C",
+              "nome": "Mediazione Linguistica Inglese 2"
+            },
+            {
+              "cfu": 12,
+              "nome": "Mediazione Linguistica Seconda Lingua 2"
+            },
+            {
+              "cfu": 6,
+              "nome": "Laboratorio di Teorie e Tecniche di Conduzione Sportiva Radio-Televisiva"
+            },
+            {
+              "cfu": 6,
+              "ssd": "ECON-07/A",
+              "nome": "Management dell'Atleta e dell'Industria Sportiva"
+            },
+            {
+              "cfu": 6,
+              "ssd": "ECON-07/A",
+              "nome": "Eventi Sportivi, Turismo e Sostenibilità"
+            },
+            {
+              "cfu": 6,
+              "ssd": "PSIC-01/A",
+              "nome": "Psicologia dello Sport e della Salute"
+            }
+          ]
+        },
+        {
+          "anno": "Terzo anno",
+          "materie": [
+            {
+              "cfu": 15,
+              "ssd": "ANGL-01/C",
+              "nome": "Mediazione Linguistica Inglese 3"
+            },
+            {
+              "cfu": 15,
+              "nome": "Mediazione Linguistica Seconda Lingua 3"
+            },
+            {
+              "cfu": 12,
+              "nome": "Attività formative a scelta dello studente"
+            },
+            {
+              "cfu": 6,
+              "nome": "Laboratorio di Sport Communication and Brand Reputation"
+            },
+            {
+              "cfu": 6,
+              "nome": "Tirocinio curriculare"
+            },
+            {
+              "cfu": 6,
+              "nome": "Elaborato finale"
+            }
+          ]
+        }
+      ],
+      "badge": null,
+      "modules": [],
+      "tirocinio_title": null,
+      "tirocinio_items": [],
+      "intro_title": null,
+      "intro_icon": null,
+      "tirocinio_eyebrow": null,
+      "tirocinio_badge": null,
+      "cta_eyebrow": null,
+      "cta_title": null,
+      "cta_text": null,
+      "image_position": "66% 43%",
+      "hours_badge": null,
+      "hero_badge_left": null,
+      "hero_badge_modules_label": null,
+      "hero_badge_tirocinio": null
+    },
+    {
+      "id": "2e738945-70e6-4d61-bdeb-78658753a7fa",
+      "category": "triennale",
+      "title": "Comunicazione, Relazioni Pubbliche e Nuovi Media",
+      "subtitle": "Comunicazione d'impresa, PR e nuovi media",
+      "description": "Comunicazione d'impresa, PR e nuovi media",
+      "items": [],
+      "icon": "Languages",
+      "sort_order": 30,
+      "active": true,
+      "created_at": "2026-07-05T14:43:10.74021+00:00",
+      "updated_at": "2026-07-17T08:57:12.647419+00:00",
+      "image_url": null,
+      "slug": "comunicazione",
+      "long_description": "L'area di Comunicazione, Relazioni Pubbliche e Nuovi Media è pensata per chi desidera combinare la passione per le lingue con un interesse profondo per la trasformazione digitale e il suo impatto sociale. Questo programma prepara gli studenti a diventare promotori di cambiamenti sostenibili, capaci di interagire tra il mondo reale e l'ecosistema digitale. Gli studenti impareranno a sviluppare soluzioni innovative di marketing e comunicazione per le necessità emergenti delle comunità globali, comprendendo il ruolo cruciale della tecnologia e della comunicazione per un impatto positivo sulla società. Saranno formati per governare l'evoluzione digitale e sociale, individuare nuove opportunità di mercato e rispondere alle sfide della società in costante cambiamento.",
+      "outcomes": [
+        "Digital Transformation Manager",
+        "Innovation Consultant",
+        "Social Impact Strategist",
+        "Digital Entrepreneur",
+        "Data Analyst per il sociale",
+        "Social Media Specialist",
+        "Content Strategist",
+        "Policy Advisor",
+        "Mediatore linguistico"
+      ],
+      "plan": [
+        {
+          "anno": "Primo anno",
+          "materie": [
+            {
+              "cfu": 6,
+              "ssd": "ITA-01/A",
+              "nome": "Lingua e Letteratura Italiana"
+            },
+            {
+              "cfu": 6,
+              "ssd": "GLOT-01/A",
+              "nome": "Linguistica Applicata"
+            },
+            {
+              "cfu": 15,
+              "ssd": "ANGL-01/C",
+              "nome": "Mediazione Linguistica Inglese 1"
+            },
+            {
+              "cfu": 15,
+              "nome": "Mediazione Linguistica Seconda Lingua 1"
+            },
+            {
+              "cfu": 6,
+              "ssd": "INFO-01/A",
+              "nome": "Tecnologie e Piattaforme Digitali per il Content Management"
+            },
+            {
+              "cfu": 6,
+              "ssd": "ECON-07/A",
+              "nome": "Comunicazione d'Impresa"
+            },
+            {
+              "cfu": 6,
+              "ssd": "ECON-06/A",
+              "nome": "Economia Aziendale"
+            }
+          ]
+        },
+        {
+          "anno": "Secondo anno",
+          "materie": [
+            {
+              "cfu": 6,
+              "ssd": "ANGL-01/A",
+              "nome": "Cultura Inglese"
+            },
+            {
+              "cfu": 6,
+              "nome": "Cultura Seconda Lingua"
+            },
+            {
+              "cfu": 12,
+              "ssd": "ANGL-01/C",
+              "nome": "Mediazione Linguistica Inglese 2"
+            },
+            {
+              "cfu": 12,
+              "nome": "Mediazione Linguistica Seconda Lingua 2"
+            },
+            {
+              "cfu": 6,
+              "ssd": "GSPS-06/A",
+              "nome": "Relazioni Pubbliche e Brand Communication"
+            },
+            {
+              "cfu": 6,
+              "ssd": "PEMM-01/B",
+              "nome": "Teorie e Tecniche dei Linguaggi Pubblicitari"
+            },
+            {
+              "cfu": 6,
+              "nome": "Laboratorio di Strategie di Marketing Digitale"
+            },
+            {
+              "cfu": 6,
+              "ssd": "GIUR-01/A",
+              "nome": "Diritto dell'Informazione e della Comunicazione"
+            }
+          ]
+        },
+        {
+          "anno": "Terzo anno",
+          "materie": [
+            {
+              "cfu": 15,
+              "ssd": "ANGL-01/C",
+              "nome": "Mediazione Linguistica Inglese 3"
+            },
+            {
+              "cfu": 15,
+              "nome": "Mediazione Linguistica Seconda Lingua 3"
+            },
+            {
+              "cfu": 12,
+              "nome": "Attività formative a scelta dello studente"
+            },
+            {
+              "cfu": 6,
+              "nome": "Laboratorio di Creatività e Contenuti per i Social Media"
+            },
+            {
+              "cfu": 6,
+              "nome": "Tirocinio curriculare"
+            },
+            {
+              "cfu": 6,
+              "nome": "Elaborato finale"
+            }
+          ]
+        }
+      ],
+      "badge": "TRIENNALE",
+      "modules": [],
+      "tirocinio_title": null,
+      "tirocinio_items": [],
+      "intro_title": null,
+      "intro_icon": null,
+      "tirocinio_eyebrow": null,
+      "tirocinio_badge": null,
+      "cta_eyebrow": null,
+      "cta_title": null,
+      "cta_text": null,
+      "image_position": "38% 51%",
+      "hours_badge": null,
+      "hero_badge_left": null,
+      "hero_badge_modules_label": null,
+      "hero_badge_tirocinio": null
+    },
+    {
+      "id": "7912c39b-4929-4c98-b5c7-7ab51de07e0e",
+      "category": "certificazioni",
+      "title": "Certificazioni Linguistiche",
+      "subtitle": "I titoli più richiesti per studio e lavoro internazionale",
+      "description": "Preparazione alle certificazioni linguistiche internazionali più riconosciute, per arricchire il proprio profilo accademico e professionale.",
+      "items": [
+        "Cambridge",
+        "DELE",
+        "Goethe-Zertifikat",
+        "DELF",
+        "CILS",
+        "HSK"
+      ],
+      "icon": "Award",
+      "sort_order": 30,
+      "active": true,
+      "created_at": "2026-07-03T11:05:40.94616+00:00",
+      "updated_at": "2026-07-03T11:05:40.94616+00:00",
+      "image_url": null,
+      "slug": null,
+      "long_description": null,
+      "outcomes": [],
+      "plan": [],
+      "badge": null,
+      "modules": [],
+      "tirocinio_title": null,
+      "tirocinio_items": [],
+      "intro_title": null,
+      "intro_icon": null,
+      "tirocinio_eyebrow": null,
+      "tirocinio_badge": null,
+      "cta_eyebrow": null,
+      "cta_title": null,
+      "cta_text": null,
+      "image_position": "center",
+      "hours_badge": null,
+      "hero_badge_left": null,
+      "hero_badge_modules_label": null,
+      "hero_badge_tirocinio": null
+    },
+    {
+      "id": "3c59614b-e4ca-4f7d-b48b-a3dc7bfac67b",
+      "category": "triennale",
+      "title": "International Tourism and Hospitality Management",
+      "subtitle": "Hospitality, Ho.Re.Ca. e turismo sostenibile",
+      "description": "Hospitality, Ho.Re.Ca. e turismo sostenibile",
+      "items": [],
+      "icon": "Globe",
+      "sort_order": 40,
+      "active": true,
+      "created_at": "2026-07-05T14:43:10.74021+00:00",
+      "updated_at": "2026-07-12T06:36:41.893907+00:00",
+      "image_url": null,
+      "slug": "international-tourism",
+      "long_description": "La specializzazione in International Tourism and Hospitality Management è dedicata a chi desidera unire le lingue alla gestione del turismo e dell'hospitality in contesti locali e internazionali. Il percorso forma professionisti del settore Ho.Re.Ca., con competenze nella progettazione di itinerari turistici, gestione alberghiera, marketing del patrimonio culturale e turismo sostenibile. Il programma integra teoria e pratica attraverso collaborazioni con aziende del settore e PA, formando esperti nella gestione delle interconnessioni tra turismo, cultura, lusso ed eventi.",
+      "outcomes": [
+        "Gestione alberghiera",
+        "Restaurant Manager",
+        "Tour Operator",
+        "Guida turistica",
+        "Event Manager turistico",
+        "Green Tourism Manager",
+        "Consulente turistico",
+        "Hospitality Manager"
+      ],
+      "plan": [
+        {
+          "anno": "Primo anno",
+          "materie": [
+            {
+              "cfu": 6,
+              "ssd": "ITA-01/A",
+              "nome": "Lingua e Letteratura Italiana"
+            },
+            {
+              "cfu": 6,
+              "ssd": "GLOT-01/A",
+              "nome": "Linguistica Applicata"
+            },
+            {
+              "cfu": 15,
+              "ssd": "ANGL-01/C",
+              "nome": "Mediazione Linguistica Inglese 1"
+            },
+            {
+              "cfu": 15,
+              "nome": "Mediazione Linguistica Seconda Lingua 1"
+            },
+            {
+              "cfu": 6,
+              "nome": "Progettazione dei circuiti turistici nazionali e internazionali"
+            },
+            {
+              "cfu": 6,
+              "ssd": "HIST-04/C",
+              "nome": "Risvolti pratici di editoria"
+            },
+            {
+              "cfu": 6,
+              "ssd": "GSPS-06/A",
+              "nome": "Marketing per le eccellenze del patrimonio artistico e culturale"
+            }
+          ]
+        },
+        {
+          "anno": "Secondo anno",
+          "materie": [
+            {
+              "cfu": 6,
+              "ssd": "ANGL-01/A",
+              "nome": "Cultura Inglese"
+            },
+            {
+              "cfu": 6,
+              "nome": "Cultura Seconda Lingua"
+            },
+            {
+              "cfu": 12,
+              "ssd": "ANGL-01/C",
+              "nome": "Mediazione Linguistica Inglese 2"
+            },
+            {
+              "cfu": 12,
+              "nome": "Mediazione Linguistica Seconda Lingua 2"
+            },
+            {
+              "cfu": 6,
+              "ssd": "GIUR-02/A",
+              "nome": "Diritto del turismo"
+            },
+            {
+              "cfu": 6,
+              "ssd": "ECON-07/A",
+              "nome": "Business planning e Ho.Re.Ca."
+            },
+            {
+              "cfu": 6,
+              "ssd": "SDEA-01/A",
+              "nome": "Green management e turismo sostenibile"
+            },
+            {
+              "cfu": 6,
+              "nome": "Antropologia delle arti"
+            }
+          ]
+        },
+        {
+          "anno": "Terzo anno",
+          "materie": [
+            {
+              "cfu": 15,
+              "ssd": "ANGL-01/C",
+              "nome": "Mediazione Linguistica Inglese 3"
+            },
+            {
+              "cfu": 15,
+              "nome": "Mediazione Linguistica Seconda Lingua 3"
+            },
+            {
+              "cfu": 6,
+              "nome": "Laboratorio di turismo esperienziale"
+            },
+            {
+              "cfu": 12,
+              "nome": "Attività a scelta dello studente"
+            },
+            {
+              "cfu": 6,
+              "nome": "Tirocinio curriculare"
+            },
+            {
+              "cfu": 6,
+              "nome": "Elaborato finale"
+            }
+          ]
+        }
+      ],
+      "badge": null,
+      "modules": [],
+      "tirocinio_title": null,
+      "tirocinio_items": [],
+      "intro_title": null,
+      "intro_icon": null,
+      "tirocinio_eyebrow": null,
+      "tirocinio_badge": null,
+      "cta_eyebrow": null,
+      "cta_title": null,
+      "cta_text": null,
+      "image_position": "center",
+      "hours_badge": null,
+      "hero_badge_left": null,
+      "hero_badge_modules_label": null,
+      "hero_badge_tirocinio": null
+    },
+    {
+      "id": "aceb12ed-cca9-425f-9b55-9af906960ffc",
+      "category": "triennale",
+      "title": "Criminological Studies and Cybersecurity",
+      "subtitle": "Prevenzione, investigazione e sicurezza",
+      "description": "Criminological Studies and Cybersecurity — prevenzione, investigazione e sicurezza",
+      "items": [],
+      "icon": "Award",
+      "sort_order": 50,
+      "active": true,
+      "created_at": "2026-07-05T14:43:10.74021+00:00",
+      "updated_at": "2026-07-21T14:59:04.312076+00:00",
+      "image_url": null,
+      "slug": "criminologia",
+      "long_description": "La specializzazione in Criminological Studies and Cybersecurity è rivolta a studenti con una forte passione per le lingue e un interesse per la criminologia e la sicurezza. Il percorso forma professionisti multilingue con una visione globale, capaci di operare nella prevenzione, nell'indagine, nell'analisi e nell'accertamento della criminalità sia in Italia che all'estero. Il corso prevede lo studio approfondito del sostegno alle vittime, dei responsabili di reato, delle autorità pubbliche e dei media, fornendo una solida base teorica e pratica che unisce lingue, criminologia, sociologia della devianza, psicologia criminale, vittimologia e cybersecurity.",
+      "outcomes": [
+        "Gestione delle emergenze",
+        "Sicurezza aziendale",
+        "Assistenza case circondariali",
+        "Perito forense",
+        "Prevenzione del crimine",
+        "Sicurezza informatica",
+        "Studi legali",
+        "Centri di ascolto",
+        "Mediatore linguistico"
+      ],
+      "plan": [
+        {
+          "anno": "Primo anno",
+          "materie": [
+            {
+              "cfu": 6,
+              "ssd": "ITA-01/A",
+              "nome": "Lingua e Letteratura Italiana"
+            },
+            {
+              "cfu": 6,
+              "ssd": "GLOT-01/A",
+              "nome": "Linguistica Applicata"
+            },
+            {
+              "cfu": 15,
+              "ssd": "ANGL-01/C",
+              "nome": "Mediazione Linguistica Inglese 1"
+            },
+            {
+              "cfu": 15,
+              "nome": "Mediazione Linguistica Seconda Lingua 1"
+            },
+            {
+              "cfu": 6,
+              "ssd": "INFO-01/A",
+              "nome": "Cybercrime and Web Security"
+            },
+            {
+              "cfu": 6,
+              "ssd": "GSPS-07/B",
+              "nome": "Criminologia e Vittimologia"
+            },
+            {
+              "cfu": 6,
+              "ssd": "PSIC-03/A",
+              "nome": "Psicologia Criminale e Analisi Comportamentale"
+            }
+          ]
+        },
+        {
+          "anno": "Secondo anno",
+          "materie": [
+            {
+              "cfu": 6,
+              "ssd": "ANGL-01/A",
+              "nome": "Cultura Inglese"
+            },
+            {
+              "cfu": 6,
+              "nome": "Cultura Seconda Lingua"
+            },
+            {
+              "cfu": 12,
+              "ssd": "ANGL-01/C",
+              "nome": "Mediazione Linguistica Inglese 2"
+            },
+            {
+              "cfu": 12,
+              "nome": "Mediazione Linguistica Seconda Lingua 2"
+            },
+            {
+              "cfu": 6,
+              "ssd": "GIUR-14/A",
+              "nome": "Fondamenti di Diritto Penale e Penitenziario"
+            },
+            {
+              "cfu": 6,
+              "ssd": "GSPS-07/B",
+              "nome": "Sociologia della Devianza e della Violenza"
+            },
+            {
+              "cfu": 6,
+              "nome": "Laboratorio di Scienze Forensi e Analisi della Scena del Crimine"
+            },
+            {
+              "cfu": 6,
+              "ssd": "ECON-03/A",
+              "nome": "Criminalità Economica e Finanziaria"
+            }
+          ]
+        },
+        {
+          "anno": "Terzo anno",
+          "materie": [
+            {
+              "cfu": 15,
+              "ssd": "ANGL-01/C",
+              "nome": "Mediazione Linguistica Inglese 3"
+            },
+            {
+              "cfu": 15,
+              "nome": "Mediazione Linguistica Seconda Lingua 3"
+            },
+            {
+              "cfu": 12,
+              "nome": "Attività formative a scelta dello studente (si consiglia per omogeneità di percorso)"
+            },
+            {
+              "cfu": 6,
+              "ssd": "GIUR-09/A",
+              "nome": "Sicurezza Globale con modulo di Terrorismo Internazionale"
+            },
+            {
+              "cfu": 6,
+              "nome": "Workshop di indirizzo"
+            },
+            {
+              "cfu": 6,
+              "nome": "Tirocinio curriculare"
+            },
+            {
+              "cfu": 6,
+              "nome": "Elaborato finale"
+            }
+          ]
+        }
+      ],
+      "badge": null,
+      "modules": [],
+      "tirocinio_title": null,
+      "tirocinio_items": [],
+      "intro_title": null,
+      "intro_icon": null,
+      "tirocinio_eyebrow": null,
+      "tirocinio_badge": null,
+      "cta_eyebrow": null,
+      "cta_title": null,
+      "cta_text": null,
+      "image_position": "center",
+      "hours_badge": null,
+      "hero_badge_left": null,
+      "hero_badge_modules_label": null,
+      "hero_badge_tirocinio": null
+    },
+    {
+      "id": "140b37fb-d3e8-4edb-9fda-47bfc3a52827",
+      "category": "triennale",
+      "title": "Fashion and Luxury Management",
+      "subtitle": "Marketing, retail e tutela del Made in Italy",
+      "description": "Marketing, retail e tutela del Made in Italy",
+      "items": [],
+      "icon": "Sparkles",
+      "sort_order": 60,
+      "active": true,
+      "created_at": "2026-07-05T14:43:10.74021+00:00",
+      "updated_at": "2026-07-12T06:36:41.893907+00:00",
+      "image_url": null,
+      "slug": "fashion",
+      "long_description": "La specializzazione in Fashion and Luxury Management è rivolta a coloro che desiderano coniugare la passione per le lingue con l'interesse per il settore della moda e del lusso. Il corso è strutturato per fornire competenze essenziali in marketing, vendite ed esportazione di prodotti di lusso. Gli studenti esploreranno la creazione di lessici specifici per una comunicazione efficace, sia cartacea che digitale, e approfondiranno la promozione e la tutela del Made in Italy. Il percorso è pensato per affrontare le sfide del settore, con un'attenzione particolare alla sostenibilità ecologica e alla continua evoluzione dei mercati globali. Attraverso un approccio multidisciplinare, il corso prepara gli studenti a comprendere e gestire tutte le fasi della filiera del lusso, dalla produzione alla commercializzazione.",
+      "outcomes": [
+        "Risorse Umane",
+        "Brand Manager",
+        "Retail Manager",
+        "Public Relations Specialist",
+        "Analista dei Mercati del Lusso",
+        "Giornalista ed Editore",
+        "Fashion Buyer",
+        "Mediatore linguistico"
+      ],
+      "plan": [
+        {
+          "anno": "Primo anno",
+          "materie": [
+            {
+              "cfu": 6,
+              "ssd": "ITA-01/A",
+              "nome": "Lingua e Letteratura Italiana"
+            },
+            {
+              "cfu": 6,
+              "ssd": "GLOT-01/A",
+              "nome": "Linguistica Applicata"
+            },
+            {
+              "cfu": 15,
+              "ssd": "ANGL-01/C",
+              "nome": "Mediazione Linguistica Inglese 1"
+            },
+            {
+              "cfu": 15,
+              "nome": "Mediazione Linguistica Seconda Lingua 1"
+            },
+            {
+              "cfu": 6,
+              "ssd": "ECON-06/A",
+              "nome": "Fashion and Luxury Business"
+            },
+            {
+              "cfu": 6,
+              "ssd": "ECON-07/A",
+              "nome": "Brand Marketing and Strategy"
+            },
+            {
+              "cfu": 6,
+              "ssd": "INFO-01/A",
+              "nome": "Web Marketing and E-commerce Management"
+            }
+          ]
+        },
+        {
+          "anno": "Secondo anno",
+          "materie": [
+            {
+              "cfu": 6,
+              "ssd": "ANGL-01/A",
+              "nome": "Cultura Inglese"
+            },
+            {
+              "cfu": 6,
+              "nome": "Cultura Seconda Lingua"
+            },
+            {
+              "cfu": 12,
+              "ssd": "ANGL-01/C",
+              "nome": "Mediazione Linguistica Inglese 2"
+            },
+            {
+              "cfu": 12,
+              "nome": "Mediazione Linguistica Seconda Lingua 2"
+            },
+            {
+              "cfu": 6,
+              "ssd": "GIUR-04/A",
+              "nome": "Proprietà Intellettuale e Tutela del Brand"
+            },
+            {
+              "cfu": 6,
+              "nome": "Laboratorio di Strategie di Corporate e Internazionalizzazione del Prodotto"
+            },
+            {
+              "cfu": 6,
+              "ssd": "ECON-06/A",
+              "nome": "Organizzazione, Gestione e Valutazione di Eventi e Manifestazioni"
+            },
+            {
+              "cfu": 6,
+              "ssd": "HIST-04/C",
+              "nome": "Editoria e Cultura della Comunicazione per la Moda e il Lusso"
+            }
+          ]
+        },
+        {
+          "anno": "Terzo anno",
+          "materie": [
+            {
+              "cfu": 15,
+              "ssd": "ANGL-01/C",
+              "nome": "Mediazione Linguistica Inglese 3"
+            },
+            {
+              "cfu": 15,
+              "nome": "Mediazione Linguistica Seconda Lingua 3"
+            },
+            {
+              "cfu": 12,
+              "nome": "Attività formative a scelta dello studente"
+            },
+            {
+              "cfu": 6,
+              "nome": "Laboratorio di Moda, Lusso e Media"
+            },
+            {
+              "cfu": 6,
+              "nome": "Tirocinio curriculare"
+            },
+            {
+              "cfu": 6,
+              "nome": "Elaborato finale"
+            }
+          ]
+        }
+      ],
+      "badge": null,
+      "modules": [
+        {
+          "icon": "Sparkles",
+          "title": "Fashion Design",
+          "description": "Metodologia progettuale, illustrazione, sviluppo collezione e prototipazione."
+        },
+        {
+          "icon": "Briefcase",
+          "title": "Fashion Management",
+          "description": "Brand strategy, retail, marketing e comunicazione del sistema moda."
+        },
+        {
+          "icon": "Globe",
+          "title": "Cultura e storia della moda",
+          "description": "Analisi delle tendenze, storia del costume, contesto culturale e sostenibilità."
+        },
+        {
+          "icon": "Star",
+          "title": "Digital & Comunicazione",
+          "description": "Fashion content, digital marketing, storytelling e nuovi media."
+        }
+      ],
+      "tirocinio_title": "Esperienza sul campo.",
+      "tirocinio_items": [
+        "Tirocinio in aziende e atelier del settore moda",
+        "Workshop con designer e brand manager",
+        "Visite guidate a showroom, fiere e maison",
+        "Project work reali su collezioni e strategie di marca"
+      ],
+      "intro_title": "Creatività, business e cultura della moda.",
+      "intro_icon": "Sparkles",
+      "tirocinio_eyebrow": null,
+      "tirocinio_badge": null,
+      "cta_eyebrow": null,
+      "cta_title": null,
+      "cta_text": null,
+      "image_position": "center",
+      "hours_badge": null,
+      "hero_badge_left": null,
+      "hero_badge_modules_label": null,
+      "hero_badge_tirocinio": null
+    },
+    {
+      "id": "13320e2a-7260-4535-b356-224ba84869c7",
+      "category": "triennale",
+      "title": "Music Management and Entertainment",
+      "subtitle": "Industria musicale, artist management e innovazione",
+      "description": "Industria musicale, artist management e innovazione",
+      "items": [],
+      "icon": "Mic",
+      "sort_order": 70,
+      "active": true,
+      "created_at": "2026-07-05T14:43:10.74021+00:00",
+      "updated_at": "2026-07-12T06:36:41.893907+00:00",
+      "image_url": null,
+      "slug": "music",
+      "long_description": "La specializzazione in Music Management and Entertainment è dedicata a chi desidera unire le lingue alla gestione del settore musicale e dell'intrattenimento. Il percorso forma professionisti capaci di operare nell'industria musicale e negli eventi, con competenze in marketing, produzione, diritto musicale, gestione artistica e innovazione tecnologica. Gli studenti sviluppano capacità per lavorare in contesti globali tra musica, spettacolo, eventi e business dell'entertainment.",
+      "outcomes": [
+        "Music Manager",
+        "Music Event Manager",
+        "Music Marketing Manager",
+        "Creative Director",
+        "Consulente diritti d'autore",
+        "Consulente licenze musicali",
+        "Music Producer Coordinator"
+      ],
+      "plan": [
+        {
+          "anno": "Primo anno",
+          "materie": [
+            {
+              "cfu": 6,
+              "ssd": "ITA-01/A",
+              "nome": "Lingua e Letteratura Italiana"
+            },
+            {
+              "cfu": 6,
+              "ssd": "GLOT-01/A",
+              "nome": "Linguistica Applicata"
+            },
+            {
+              "cfu": 15,
+              "ssd": "ANGL-01/C",
+              "nome": "Mediazione Linguistica Inglese 1"
+            },
+            {
+              "cfu": 15,
+              "nome": "Mediazione Linguistica Seconda Lingua 1"
+            },
+            {
+              "cfu": 6,
+              "ssd": "ECON-07/A",
+              "nome": "Management dell'industria musicale"
+            },
+            {
+              "cfu": 6,
+              "ssd": "GSPS-06/A",
+              "nome": "Gestione artistica e relazioni con gli artisti"
+            },
+            {
+              "cfu": 6,
+              "ssd": "INFO-01/A",
+              "nome": "Media digitali e marketing digitale"
+            }
+          ]
+        },
+        {
+          "anno": "Secondo anno",
+          "materie": [
+            {
+              "cfu": 6,
+              "ssd": "ANGL-01/A",
+              "nome": "Cultura Inglese"
+            },
+            {
+              "cfu": 6,
+              "nome": "Cultura Seconda Lingua"
+            },
+            {
+              "cfu": 12,
+              "ssd": "ANGL-01/C",
+              "nome": "Mediazione Linguistica Inglese 2"
+            },
+            {
+              "cfu": 12,
+              "nome": "Mediazione Linguistica Seconda Lingua 2"
+            },
+            {
+              "cfu": 6,
+              "ssd": "ECON-07/A",
+              "nome": "Analisi del mercato musicale e strategie di business"
+            },
+            {
+              "cfu": 6,
+              "ssd": "GIUR-04/A",
+              "nome": "Diritto della musica e proprietà intellettuale"
+            },
+            {
+              "cfu": 6,
+              "ssd": "ECON-09/A",
+              "nome": "Finanza musicale e pianificazione"
+            },
+            {
+              "cfu": 6,
+              "nome": "Laboratorio di innovazione e tecnologia musicale"
+            }
+          ]
+        },
+        {
+          "anno": "Terzo anno",
+          "materie": [
+            {
+              "cfu": 15,
+              "ssd": "ANGL-01/C",
+              "nome": "Mediazione Linguistica Inglese 3"
+            },
+            {
+              "cfu": 15,
+              "nome": "Mediazione Linguistica Seconda Lingua 3"
+            },
+            {
+              "cfu": 12,
+              "nome": "Attività formative a scelta dello studente"
+            },
+            {
+              "cfu": 6,
+              "nome": "Laboratorio di eventi musicali"
+            },
+            {
+              "cfu": 6,
+              "nome": "Tirocinio curriculare"
+            },
+            {
+              "cfu": 6,
+              "nome": "Elaborato finale"
+            }
+          ]
+        }
+      ],
+      "badge": null,
+      "modules": [],
+      "tirocinio_title": null,
+      "tirocinio_items": [],
+      "intro_title": null,
+      "intro_icon": null,
+      "tirocinio_eyebrow": null,
+      "tirocinio_badge": null,
+      "cta_eyebrow": null,
+      "cta_title": null,
+      "cta_text": null,
+      "image_position": "center",
+      "hours_badge": null,
+      "hero_badge_left": null,
+      "hero_badge_modules_label": null,
+      "hero_badge_tirocinio": null
+    }
+  ],
+  "posts": [
+    {
+      "slug": "openday-università-mediazione-linguistica-interpretariato-traduzione",
+      "title": "Open Day SSML Gregorio VII - Settembre 2026",
+      "subtitle": "Scopri i corsi di laurea il 15 e 16 settembre",
+      "excerpt": "Due giornate per scoprire la SSML Gregorio VII di Roma: il 15 settembre Open Day della Laurea Triennale L-12, il 16 settembre appuntamento con la Laurea Magistrale LM-94.\n",
+      "content": "",
+      "cover_image": "https://wyyfchgdavhkoedyeepb.supabase.co/storage/v1/object/sign/media/1784646260212-43r4xw.png?token=eyJraWQiOiJzdG9yYWdlLXVybC1zaWduaW5nLWtleV82MTdkMmJkNS1iNjc2LTQ4YjAtODk2NC01MDczMDc0OTg0NjciLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJtZWRpYS8xNzg0NjQ2MjYwMjEyLTQzcjR4dy5wbmciLCJzY29wZSI6ImRvd25sb2FkIiwiaWF0IjoxNzg0NjQ2MTA1LCJleHAiOjIxMDAwMDYxMDV9.ZBKw3NadBltW5sEibnyF4fY4HUbcJQcl0hFZgEj-t6Y",
+      "category": "ORIENTAMENTO",
+      "published_at": "2026-08-26T09:35:33.226+00:00",
+      "event_date": null,
+      "featured": true,
+      "sort_order": 10
+    },
+    {
+      "slug": "new-executive-master-comunicazione-politica-e-istituzionale",
+      "title": "New Executive Master: Comunicazione Politica e Istituzionale",
+      "subtitle": "Il nuovo percorso executive promosso con Bruno • Pavlov & Partners e Liberi Network per formare i professionisti della comunicazione pubblica e politica.",
+      "excerpt": "La SSML Gregorio VII presenta il nuovo Executive Master in Comunicazione Politica e Istituzionale, un percorso di alta formazione dedicato a media, istituzioni e strategie di comunicazione.",
+      "content": "",
+      "cover_image": "https://wyyfchgdavhkoedyeepb.supabase.co/storage/v1/object/sign/media/1785318956069-yhmfpv.jpg?token=eyJraWQiOiJzdG9yYWdlLXVybC1zaWduaW5nLWtleV82MTdkMmJkNS1iNjc2LTQ4YjAtODk2NC01MDczMDc0OTg0NjciLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJtZWRpYS8xNzg1MzE4OTU2MDY5LXlobWZwdi5qcGciLCJzY29wZSI6ImRvd25sb2FkIiwiaWF0IjoxNzg1MzE4OTczLCJleHAiOjIxMDA2Nzg5NzN9.sPhCj5g1PccoEgB_gKXdOPOVhBa9klj2Nzx9scfzErI",
+      "category": "POST LAUREA",
+      "published_at": "2026-08-26T09:35:56.939+00:00",
+      "event_date": "2026-08-20T00:00:00+00:00",
+      "featured": false,
+      "sort_order": 20
+    },
+    {
+      "slug": "gregorio-vii-lega-mondo-islamico-dialogo-interculturale",
+      "title": "Dialogo che diventa progetto",
+      "subtitle": "Nasce la collaborazione tra la Gregorio VII e Lega del Mondo Islamico",
+      "excerpt": "Dall’incontro tra Gregorio VII e Lega del Mondo Islamico nasce un nuovo percorso di cooperazione. Una relazione costruita attraverso il dialogo e la mediazione, destinata a creare nuove opportunità di formazione e confronto interculturale.",
+      "content": "",
+      "cover_image": "https://wyyfchgdavhkoedyeepb.supabase.co/storage/v1/object/sign/media/1787736754202-onsb6c.png?token=eyJraWQiOiI2MTdkMmJkNS1iNjc2LTQ4YjAtODk2NC01MDczMDc0OTg0NjciLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJtZWRpYS8xNzg3NzM2NzU0MjAyLW9uc2I2Yy5wbmciLCJzY29wZSI6ImRvd25sb2FkIiwiaWF0IjoxNzg3NzM2NTc5LCJleHAiOjIxMDMwOTY1Nzl9.rlGDiFhQRIAYd9z8VxVSVaQM1BYrCMo0W2wJO0VtVAM",
+      "category": "COOPERAZIONE INTERNAZIONALE",
+      "published_at": "2026-08-26T09:33:55.858+00:00",
+      "event_date": "2026-06-12T00:00:00+00:00",
+      "featured": false,
+      "sort_order": 30
+    },
+    {
+      "slug": "master-fashion-creativity-business",
+      "title": "New Master: Fashion Creativity and Business",
+      "subtitle": "Il nuovo post-graduate course in collaborazione con ILA - International Luxury Academy",
+      "excerpt": "Nasce alla SSML Gregorio VII il nuovo Master internazionale in Fashion Design, Creativity & Business Management in collaborazione con ILA.",
+      "content": "",
+      "cover_image": "https://wyyfchgdavhkoedyeepb.supabase.co/storage/v1/object/sign/media/1784121045626-0c6qtc.png?token=eyJraWQiOiJzdG9yYWdlLXVybC1zaWduaW5nLWtleV82MTdkMmJkNS1iNjc2LTQ4YjAtODk2NC01MDczMDc0OTg0NjciLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJtZWRpYS8xNzg0MTIxMDQ1NjI2LTBjNnF0Yy5wbmciLCJzY29wZSI6ImRvd25sb2FkIiwiaWF0IjoxNzg0MTIwODc2LCJleHAiOjIwOTk0ODA4NzZ9.3XeGmlPhHne_LkZAnqLGGSixJCk4hdFQwzMtkEfX36g",
+      "category": "POST LAUREA",
+      "published_at": "2026-08-26T09:34:27.728+00:00",
+      "event_date": null,
+      "featured": false,
+      "sort_order": 40
+    },
+    {
+      "slug": "gregorio-vii-unemi-ecuador-alta-formazione",
+      "title": "Dall'Ecuador a Roma: l’università diventa laboratorio",
+      "subtitle": "Alla Gregorio VII il confronto sull’alta formazione universitaria",
+      "excerpt": "La Gregorio VII accoglie circa 80 docenti ed esperti dell’Universidad Estatal de Milagro, Ecuador, per un confronto internazionale su didattica, gestione accademica, innovazione e nuove strategie per il futuro dell’alta formazione.",
+      "content": "<p>Cosa succede quando&nbsp;<strong>docenti, professionisti e rappresentanti del mondo accademico di Paesi diversi si siedono allo stesso tavolo per interrogarsi sul futuro dell’università?</strong></p><p></p><p>La&nbsp;<strong>Gregorio VII di Roma</strong>, in collaborazione con la&nbsp;<strong>Rome Business School</strong>, ha accolto due delegazioni dell’<strong>UNEMI – Universidad Estatal de Milagro, Ecuador</strong>, coinvolgendo complessivamente&nbsp;<strong>circa 80 docenti ed esperti del settore accademico</strong>&nbsp;in un percorso di confronto dedicato alla didattica, alla governance universitaria e alle nuove sfide dell’alta formazione.</p><p></p><p>Le visite si sono inserite nel programma internazionale&nbsp;<em>“Liderazgo docente y gestión académica para transformar la educación superior en Ecuador”</em>, un progetto pensato per mettere in dialogo esperienze, metodologie e modelli accademici differenti.</p><p></p><hr><p></p><p><strong><em>Non una semplice visita istituzionale</em></strong></p><p>Al centro degli incontri non c’è stata soltanto la presentazione delle rispettive realtà universitarie. La Gregorio VII è diventata uno&nbsp;<strong>spazio di osservazione e confronto</strong>&nbsp;nel quale interrogarsi su alcune delle questioni che oggi attraversano i sistemi di istruzione superiore a livello internazionale.</p><p></p><p>Come si rende la didattica più efficace? Quale ruolo devono avere i servizi agli studenti? Come può un’università costruire relazioni internazionali realmente utili alla propria comunità accademica?</p><p>Domande che riguardano atenei geograficamente lontani, ma sempre più vicini nelle sfide da affrontare.</p><p></p><p>Il dialogo tra la delegazione ecuadoriana e la comunità accademica italiana si è concentrato in particolare su:</p><ul><li><p><strong>- metodologie didattiche innovative</strong>;</p></li><li><p><strong>- modelli di gestione accademica</strong>;</p></li><li><p><strong>- strategie di internazionalizzazione</strong>;</p></li><li><p><strong>- servizi, orientamento e supporto agli studenti</strong>.</p></li></ul><p></p><p>Il confronto ha permesso di mettere in relazione approcci diversi e di osservare l’università da una prospettiva più ampia, nella quale&nbsp;<strong>formazione, organizzazione e apertura internazionale diventano parti dello stesso processo</strong>.</p><p></p><hr><p></p><p><strong><em>Quando l’internazionalizzazione entra nella vita dell’Ateneo</em></strong></p><p></p><p>I due incontri fanno parte delle attività di&nbsp;<strong>mobilità e cooperazione accademica internazionale</strong>&nbsp;sviluppate dal Dipartimento Internazionale della Rome Business School attraverso collaborazioni con università e istituzioni di diversi Paesi.</p><p></p><p>Per la Gregorio VII, ospitare una delegazione composta da decine di docenti significa dare una dimensione concreta a un concetto spesso utilizzato in maniera astratta:&nbsp;<strong>internazionalizzare un Ateneo significa creare occasioni reali di scambio tra persone, sistemi educativi ed esperienze professionali</strong>.</p><p>Significa anche permettere agli studenti di frequentare un ambiente nel quale il confronto con altre culture non appartiene soltanto ai programmi di studio, ma entra direttamente negli spazi della formazione.</p><p></p><hr><p></p><p><strong><em>Italia ed Ecuador, un dialogo che diventa istituzionale</em></strong></p><p></p><p>A rafforzare il valore dell’iniziativa è stata anche la presenza del&nbsp;<strong>Console dell’Ecuador e Ambasciatore Juan Carlos Apunte Franco</strong>, intervenuto in occasione di uno degli incontri per rivolgere il proprio saluto alla delegazione e sottolineare l’importanza dell’interscambio culturale e accademico tra i due Paesi.</p><p></p><p>La sua partecipazione ha accompagnato un ulteriore passaggio significativo: la formalizzazione dell’<strong>accordo tra il Consolato dell’Ecuador in Italia e la Gregorio VII</strong>.</p><p>Un’intesa che amplia la rete di relazioni internazionali dell’Ateneo e apre nuove possibilità di collaborazione in ambito&nbsp;<strong>formativo, culturale e istituzionale</strong>.</p><p></p><hr><p></p><p><strong><em>Una comunità accademica sempre più internazionale</em></strong></p><p></p><p>L’esperienza con l’Universidad Estatal de Milagro racconta una direzione precisa: costruire un’università capace di essere contemporaneamente&nbsp;<strong>radicata nel proprio contesto e connessa con ciò che accade oltre i confini nazionali</strong>.</p><p></p><p>Per la Gregorio VII, il confronto internazionale diventa così parte del percorso formativo stesso: un’occasione per mettere in circolo competenze, conoscere modelli differenti e creare relazioni capaci di generare nuove opportunità.</p><p>Perché un’università internazionale non si misura soltanto dal numero di Paesi con cui collabora, ma soprattutto dalla&nbsp;<strong>qualità degli incontri che riesce a creare tra persone, idee e sistemi educativi diversi</strong>.</p>",
+      "cover_image": "https://wyyfchgdavhkoedyeepb.supabase.co/storage/v1/object/sign/media/1787853067844-7i67iw.png?token=eyJraWQiOiI2MTdkMmJkNS1iNjc2LTQ4YjAtODk2NC01MDczMDc0OTg0NjciLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJtZWRpYS8xNzg3ODUzMDY3ODQ0LTdpNjdpdy5wbmciLCJzY29wZSI6ImRvd25sb2FkIiwiaWF0IjoxNzg3ODUyODkzLCJleHAiOjIxMDMyMTI4OTN9.z-0tNiogX0xX8Y0s7NIn5C9ZeXZcYRCq6cY96srIfGE",
+      "category": "cooperazione internazionale",
+      "published_at": "2026-08-26T10:24:00+00:00",
+      "event_date": "2026-05-20T00:00:00+00:00",
+      "featured": false,
+      "sort_order": 50
+    },
+    {
+      "slug": "master-doppiaggio-cinema",
+      "title": "Alta Formazione in Traduzione, Adattamento e Doppiaggio: per non restare spettatori",
+      "subtitle": "Al via alla Gregorio VII la tredicesima edizione del Master con nomi e volti del cinema e della televisione italiana e internazionale",
+      "excerpt": "\n",
+      "content": "<p>La SSML Gregorio VII presenta la <strong>13ª edizione</strong> del Corso di Alta Formazione Professionale in <strong><em>“Traduzione e Adattamento per il Doppiaggio Cinetelevisivo”</em></strong>, un percorso consolidato che, nel corso degli anni, ha avvicinato gli studenti alle professioni della traduzione audiovisiva, dell’adattamento e del doppiaggio.</p><p>A rendere particolarmente significativa anche questa edizione sarà la partecipazione di un prestigioso parterre di professionisti del cinema, del doppiaggio italiano e della produzione italiana e internazionale.</p><p><br><strong>Massimiliano Bruno</strong>, <strong>Francesco Vairano</strong>, <strong>Alessio Cigliano</strong>, <strong>Tiziana Avarista</strong> e <strong>Luigi Cozzi</strong> saranno infatti coinvolti nelle Lezioni Magistrali previste dal programma, offrendo agli studenti un confronto diretto con esperienze, linguaggi e competenze maturati sul campo.</p><p></p><p></p><p></p><p><strong><em>La direzione affidata al Prof. Francesco Barresi</em></strong></p><p></p><p>La direzione del corso è affidata al <strong>Prof. Francesco Barresi</strong>, docente di Sociologia della Comunicazione nel Corso di Laurea Magistrale in Mediazione Linguistica della SSML Gregorio VII.</p><p>Il percorso è stato sviluppato attraverso la collaborazione tra la Scuola e professionisti provenienti dai settori del <strong>cinema</strong>, del <strong>doppiaggio</strong>, dell’<strong>audiovisivo</strong>, della musica e della pubblicità, con l’obiettivo di integrare preparazione accademica ed esperienza professionale.</p><p>La 13ª edizione conferma così un modello formativo nel quale teoria, esercitazione e pratica si incontrano costantemente, permettendo agli studenti di conoscere da vicino l’intero processo di lavorazione di un prodotto audiovisivo.</p><p></p><p><strong><em>Le Lezioni Magistrali con i protagonisti del cinema e del doppiaggio</em></strong></p><p></p><p>Uno dei punti di maggiore rilievo del programma è rappresentato dalle <strong>Lezioni Magistrali</strong>, affidate a personalità che operano da anni nel panorama cine-televisivo italiano.</p><p><strong>Alessio Cigliano</strong>, attore, doppiatore e direttore del doppiaggio, condurrà un approfondimento dedicato alle tecniche di doppiaggio.</p><p><strong>Francesco Vairano</strong>, attore, doppiatore e direttore del doppiaggio, proporrà una lezione sull’arte e sulle dinamiche professionali di questo settore.</p><p><strong>Tiziana Avarista</strong>, attrice e doppiatrice, accompagnerà gli studenti nello studio delle tecniche interpretative applicate al lavoro sulla voce.</p><p><strong>Massimiliano Bruno</strong>, regista, sceneggiatore e attore, affronterà il percorso che collega <strong>sceneggiatura, regia e recitazione</strong>, offrendo una prospettiva trasversale sulla costruzione di un’opera cinematografica.</p><p><strong>Luigi Cozzi</strong>, regista e sceneggiatore, approfondirà invece la regia e la scrittura dei film di genere.</p><p>Il programma comprende inoltre un intervento di <strong>Claudio Bucci</strong> dedicato alla produzione cinematografica.</p><p></p><p><strong><em>Un corpo docente tra università e professione</em></strong></p><p></p><p>Accanto alle Lezioni Magistrali, il corso sarà affidato a un corpo docente composto da professionisti e studiosi specializzati nei diversi ambiti della traduzione e della produzione audiovisiva.</p><ul><li><p><strong>- Laura Giordani</strong>, autrice, dialoghista e audiodescrittrice, guiderà i moduli dedicati all’<strong>adattamento</strong>, al <strong>sincronismo labiale</strong>, alla scrittura dei dialoghi e all’audiodescrizione;</p></li><li><p><strong>- Mario Grossi</strong>, attore, si occuperà del rapporto tra linguaggio, interpretazione e recitazione;</p></li><li><p><strong>- Martin Maguire</strong>, adattatore ed esperto di traduzione audiovisiva, approfondirà il sottotitolaggio;</p></li><li><p><strong>- Paul Farrell</strong> condurrà il modulo avanzato di traduzione e adattamento cinetelevisivo dall’inglese all’italiano;</p></li><li><p><strong>- Patrizia Giampieri</strong> affronterà il rapporto tra adattamento e censura nella traduzione cinematografica.</p></li><li><p></p></li></ul><p>Le attività pratiche in sala di doppiaggio saranno curate dal <strong>M° Aldo Azzaro</strong>, compositore, produttore e consulente musicale.</p><p></p><p><strong><em>Tradurre non significa soltanto sostituire le parole</em></strong></p><p></p><p>Il corso nasce dalla consapevolezza che la <strong>traduzione audiovisiva</strong> sia un processo molto più articolato della semplice conversione di un testo da una lingua a un’altra.</p><p>Il dialoghista-adattatore deve mantenere il significato e l’intenzione dell’opera originale, rispettando allo stesso tempo il ritmo delle scene, la durata delle battute, i movimenti labiali degli attori e le caratteristiche culturali del pubblico di destinazione.</p><p>Si tratta di un lavoro nel quale <strong>competenza linguistica</strong>, sensibilità creativa e conoscenza tecnica devono convivere. L’obiettivo è creare dialoghi naturali e credibili, capaci di conservare l’impatto narrativo ed emotivo del prodotto originale e di essere realmente efficaci durante la recitazione.</p><p></p><p><strong><em>Un percorso tra adattamento, recitazione e accessibilità</em></strong></p><p></p><p>Le <strong>350 ore di formazione</strong> previste dal corso comprendono lezioni frontali, esercitazioni, laboratori, workshop e attività di approfondimento individuale.</p><p>Il programma affronta l’adattamento e il sincronismo labiale, l’audiodescrizione, la recitazione, la sceneggiatura, il linguaggio cinematografico, il sottotitolaggio, la traduzione dall’inglese all’italiano, la censura e i generi cinematografici.</p><p></p><p>Sono inoltre previste <strong>20 ore di laboratorio in sala di doppiaggio</strong>, durante le quali gli studenti potranno applicare le competenze acquisite e comprendere dall’interno le esigenze tecniche e interpretative della professione.</p><p>Particolare attenzione sarà riservata anche all’<strong>accessibilità dei contenuti audiovisivi</strong>, attraverso lo studio dell’audiodescrizione e delle diverse forme di sottotitolaggio.</p><p></p><p><strong><em>Dalla formazione alla prova sul campo</em></strong></p><p></p><p>Il percorso si concluderà con una <strong>prova pratica finale</strong>, durante la quale gli studenti saranno chiamati a tradurre, adattare e recitare una sequenza tratta dalla sceneggiatura di un film o di un prodotto televisivo.</p><p>A coloro che avranno frequentato regolarmente il corso e superato la prova conclusiva sarà rilasciato il <strong>Certificato di Raggiunta Professionalità in “Traduzione, Adattamento e Doppiaggio Cinetelevisivo”</strong>.</p><p></p><p>Il corso si rivolge sia a professionisti della traduzione e dell’interpretariato interessati a una specializzazione, sia a talenti emergenti che desiderano acquisire una preparazione operativa per entrare nel mondo dell’audiovisivo.</p><p></p><p><strong><em>La 13ª edizione: frequenza e iscrizioni</em></strong></p><p></p><p>Le attività si svolgeranno dalla <strong>prima settimana di novembre 2026 fino a luglio 2027</strong>.</p><p>Le lezioni in presenza si terranno indicativamente il <strong>lunedì e il martedì, dalle ore 14:00 alle 19:00</strong>, presso la sede della SSML Gregorio VII di Roma. Il percorso potrà essere seguito anche online, attraverso attività sincrone e asincrone.</p><p>La frequenza in presenza è a <strong>numero chiuso</strong>, con un massimo di <strong>20 iscritti</strong>, mentre il corso sarà attivato al raggiungimento di almeno 10 partecipanti.</p><p></p><p><strong><em>Per informazioni e iscrizioni visita la pagina del Master o contatta la Direzione del Corso al numero 06 6390300 o all’indirizzo </em></strong><a target=\"_blank\" rel=\"noopener noreferrer nofollow\" href=\"mailto:info@gregoriosettimo.eu\"><strong><em>master@gregoriosettimo.eu</em></strong></a></p>",
+      "cover_image": "https://wyyfchgdavhkoedyeepb.supabase.co/storage/v1/object/sign/media/1784102711512-hipwg8.png?token=eyJraWQiOiJzdG9yYWdlLXVybC1zaWduaW5nLWtleV82MTdkMmJkNS1iNjc2LTQ4YjAtODk2NC01MDczMDc0OTg0NjciLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJtZWRpYS8xNzg0MTAyNzExNTEyLWhpcHdnOC5wbmciLCJzY29wZSI6ImRvd25sb2FkIiwiaWF0IjoxNzg0MTAyNTQzLCJleHAiOjIwOTk0NjI1NDN9.8AZRvVwHzrkTCnA6crS2xrm7BK1LxFWDzQiu6AXwASU",
+      "category": "Master",
+      "published_at": "2026-07-16T09:44:00+00:00",
+      "event_date": "2025-11-05T00:00:00+00:00",
+      "featured": false,
+      "sort_order": 60
+    },
+    {
+      "slug": "event-graduation-laurea",
+      "title": "Sessione di Laurea alla SSML Gregorio VII",
+      "subtitle": "Il giorno in cui il percorso cambia nome: alla Gregorio VII le lauree della sessione di luglio",
+      "excerpt": "Un nuovo traguardo per i nostri studenti",
+      "content": "<p>Ci sono giornate universitarie che segnano più chiaramente di altre il passaggio da ciò che si è costruito a ciò che verrà dopo.&nbsp;<strong>La sessione di laurea di luglio della SSML Gregorio VII</strong>&nbsp;è stata una di queste.</p><p></p><p>Studentesse e studenti dei percorsi&nbsp;<strong>triennali e magistrali</strong>&nbsp;hanno concluso il proprio percorso accademico con la discussione dell’elaborato finale, davanti alle commissioni, ai docenti e alle persone che li hanno accompagnati durante gli anni di studio.</p><p></p><p>Un momento che racchiude esami, progetti, lingue studiate, esperienze, incontri e competenze sviluppate nel tempo. Ma soprattutto un momento in cui tutto questo smette di essere soltanto un percorso universitario e diventa&nbsp;<strong>qualcosa da portare fuori dall’Ateneo</strong>.</p><p></p><hr><p></p><p><strong><em>Due percorsi, lo stesso momento di passaggio</em></strong></p><p></p><p>La sessione ha coinvolto sia gli studenti giunti alla conclusione del percorso&nbsp;<strong>triennale in Mediazione Linguistica</strong>, sia i laureandi della&nbsp;<strong>Magistrale in Interpretariato e Traduzione per la Comunicazione Internazionale</strong>.</p><p>Due livelli di formazione differenti e, con essi, prospettive diverse.</p><p>Per chi conclude la triennale, la laurea rappresenta il primo grande punto di arrivo accademico e apre la possibilità di scegliere come proseguire:&nbsp;<strong>entrare nel mondo professionale, specializzarsi ulteriormente o continuare gli studi</strong>.</p><p></p><p>Per gli studenti della magistrale, invece, la discussione finale conclude un percorso avanzato costruito intorno alle competenze linguistiche, interpretative e comunicative necessarie per operare in&nbsp;<strong>contesti internazionali e professionali complessi</strong>.</p><p></p><p>A unirli è lo stesso gesto: presentare il proprio lavoro, argomentarlo, discuterlo e trasformare anni di formazione in una sintesi personale.</p><p></p><hr><p></p><p><strong><em>La tesi come ultimo progetto, non come semplice formalità</em></strong></p><p></p><p>La discussione rappresenta l'ultima prova del percorso universitario, ma anche un'occasione per mostrare la capacità di&nbsp;<strong>ricercare, selezionare informazioni, costruire un pensiero e comunicarlo con consapevolezza</strong>.</p><p>I lavori presentati durante la sessione hanno restituito la varietà di interessi e prospettive che caratterizza la formazione della Gregorio VII, in un ambiente accademico nel quale le competenze linguistiche dialogano continuamente con&nbsp;<strong>comunicazione, relazioni internazionali, società, cultura e nuovi ambiti professionali</strong>.</p><p></p><p>La laurea diventa così anche una fotografia dell'evoluzione di ogni studente: dal primo ingresso in aula fino alla capacità di sostenere pubblicamente un progetto costruito in autonomia.</p><p></p><hr><p></p><p><strong><em>Quello che resta dopo la proclamazione</em></strong></p><p></p><p>Poi arriva il momento che tutti aspettano.</p><p>La commissione si riunisce, il percorso viene ufficialmente concluso e una parola nuova si aggiunge al proprio nome:&nbsp;<strong>laureato</strong>.</p><p></p><p>Le proclamazioni hanno lasciato spazio alle fotografie, agli abbracci e ai festeggiamenti con famiglie, amici, colleghi e docenti. Sono immagini che raccontano la parte più visibile di una giornata che, però, porta con sé molto di più.</p><p></p><p>Perché dietro ogni proclamazione ci sono anni differenti, percorsi personali, difficoltà superate, scelte cambiate in corsa e obiettivi che nel frattempo hanno preso forma. Ed è proprio questo a rendere ogni sessione di laurea diversa dalla precedente.</p><p></p><hr><p></p><p><strong><em>Dalla Gregorio VII verso ciò che viene dopo</em></strong></p><p></p><p>Per la comunità accademica della Gregorio VII, accompagnare uno studente fino alla laurea significa arrivare al punto in cui la formazione deve iniziare a funzionare&nbsp;<strong>fuori dalle aule</strong>.</p><p></p><p>Le lingue studiate, le competenze acquisite e le esperienze maturate diventano strumenti da utilizzare in un nuovo percorso: professionale, accademico, internazionale o personale.</p><p></p><p>La sessione di luglio chiude quindi un capitolo importante per i nuovi laureati della Gregorio VII. Il prossimo, da questo momento, porta la loro firma.</p>",
+      "cover_image": "https://wyyfchgdavhkoedyeepb.supabase.co/storage/v1/object/sign/media/1784107803977-56lish.jpeg?token=eyJraWQiOiJzdG9yYWdlLXVybC1zaWduaW5nLWtleV82MTdkMmJkNS1iNjc2LTQ4YjAtODk2NC01MDczMDc0OTg0NjciLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJtZWRpYS8xNzg0MTA3ODAzOTc3LTU2bGlzaC5qcGVnIiwic2NvcGUiOiJkb3dubG9hZCIsImlhdCI6MTc4NDEwNzYzNCwiZXhwIjoyMDk5NDY3NjM0fQ.-e1uAikw6yABqP1OkEHy-lGMXt3X2qTpyD0m2-z-PHY",
+      "category": "GRADUATION",
+      "published_at": "2026-08-26T09:34:00+00:00",
+      "event_date": "2026-07-14T00:00:00+00:00",
+      "featured": false,
+      "sort_order": 70
+    },
+    {
+      "slug": "talk-empatia-doppiaggio-bruno",
+      "title": "\"O Capitàno, mio Capitano\": un pomeriggio di ispirazione con Massimiliano Bruno",
+      "subtitle": "Un incontro dedicato all'empatia e alla comunicazione",
+      "excerpt": "Da Walt Withman a L'Attimo Fuggente, un percorso tra comunicazione, dialogo e storytelling",
+      "content": "<p>La SSML Gregorio VII ha ospitato <strong>“O Capitàno, mio Capitano”</strong>, uno Special Talk dedicato al valore dell’<strong>empatia</strong>, della <strong>comunicazione</strong> e dello <strong>storytelling</strong>. L’evento ha coinvolto studenti, docenti e partecipanti collegati sia in presenza, presso la sede di Roma, sia online, offrendo un’importante occasione di confronto su competenze sempre più centrali nel mondo accademico e professionale.</p><p></p><p><strong><em>Il racconto di Massimiliano Bruno</em></strong></p><p></p><p>Ospite speciale dell’incontro è stato <strong><em>Massimiliano Bruno, regista, sceneggiatore e attore tra i più apprezzati del panorama cinematografico italiano.</em></strong> Attraverso il racconto della propria esperienza artistica e professionale, Bruno ha condiviso con il pubblico riflessioni sul <strong>potere delle storie</strong> e sulla capacità della comunicazione di creare <strong>connessioni autentiche</strong>tra le persone.</p><p></p><p><strong><em>Da Walt Whitman a L’Attimo Fuggente</em></strong></p><p></p><p>Prendendo spunto dall’iconico verso di Walt Whitman, reso celebre dal film <em>L’Attimo Fuggente</em>, l’incontro ha proposto un percorso che ha intrecciato <strong>poesia, cinema e vita quotidiana</strong>. Il relatore ha mostrato come l’empatia rappresenti una competenza fondamentale non solo nel mondo della cultura e dello spettacolo, ma in ogni contesto professionale in cui <strong>ascolto, dialogo e comprensione dell’altro</strong> fanno la differenza.</p><p></p><p><strong><em>Un dialogo con gli studenti</em></strong></p><p></p><p>L’evento si è trasformato in un momento di confronto dinamico e partecipato. Gli studenti hanno avuto l’opportunità di porre domande, condividere riflessioni e approfondire il rapporto tra <strong>creatività, linguaggio e crescita personale</strong>. Ne è emerso un dialogo ricco di spunti, capace di valorizzare il ruolo della formazione come esperienza che va oltre l’acquisizione di competenze tecniche.</p><p></p><p><strong><em>La formazione oltre l’aula</em></strong></p><p></p><p>Con iniziative come questa, la SSML Gregorio VII conferma il proprio impegno nell’offrire agli studenti occasioni di incontro con protagonisti del panorama culturale e professionale italiano. Esperienze che arricchiscono il percorso accademico, favorendo lo sviluppo delle <strong>competenze trasversali</strong> e di una comunicazione consapevole, efficace e orientata alle relazioni.</p><p></p><p>L’incontro con Massimiliano Bruno rappresenta inoltre l’inizio di una collaborazione destinata a proseguire nel tempo: il regista entrerà a far parte del <strong>corpo docente della 13^ Edizione del Master in Adattamento e Traduzione per il Doppiaggio Cine-televisivo</strong>, in partenza a <strong>novembre 2026 </strong>, dove metterà a disposizione degli studenti la propria esperienza nel cinema, nella sceneggiatura e nella direzione.</p><p></p><p><strong><em>Un ringraziamento</em></strong></p><p></p><p>Un sentito ringraziamento va all'amico della Gregorio VII, Massimiliano Bruno per aver condiviso la propria esperienza con disponibilità e passione, e a tutti i partecipanti che hanno contribuito a rendere questo appuntamento un momento di <strong>crescita, confronto e ispirazione</strong>. La sua presenza nel corpo docente del nuovo Master rappresenta un ulteriore valore aggiunto per un percorso formativo che punta a coniugare <strong>eccellenza accademica</strong> e contatto diretto con i protagonisti del mondo dello spettacolo e della comunicazione.</p>",
+      "cover_image": "https://wyyfchgdavhkoedyeepb.supabase.co/storage/v1/object/sign/media/1784105311398-nkoa3f.png?token=eyJraWQiOiJzdG9yYWdlLXVybC1zaWduaW5nLWtleV82MTdkMmJkNS1iNjc2LTQ4YjAtODk2NC01MDczMDc0OTg0NjciLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJtZWRpYS8xNzg0MTA1MzExMzk4LW5rb2EzZi5wbmciLCJzY29wZSI6ImRvd25sb2FkIiwiaWF0IjoxNzg0MTA1MTQ0LCJleHAiOjIwOTk0NjUxNDR9.t67RxXhZTsZuMMqjQFfIAodeu6YEEOS9Vnq-d31z9u4",
+      "category": "SPECIAL TALK",
+      "published_at": "2026-07-15T09:43:00+00:00",
+      "event_date": "2026-05-30T00:00:00+00:00",
+      "featured": false,
+      "sort_order": 80
+    },
+    {
+      "slug": "talk-geopolitica-relazioni-internazionali-tecnologia",
+      "title": "Revolution or Evolution: Advanced Technologies in Contemporary Warfare",
+      "subtitle": "",
+      "excerpt": "Le nuove tecnologie che stanno ridefinendo la guerra contemporanea",
+      "content": "<p>La SSML Gregorio VII ha ospitato la <strong>Lectio Magistralis</strong> <em>\"Revolution or Evolution: Advanced Technologies in Contemporary Warfare\"</em>, tenuta dal <strong>Prof. Ivan Zaccagnini</strong>, ricercatore in <strong>Geopolitics and Technology</strong> presso il <strong>Center for Security Studies (CSS)</strong> dell'<strong>ETH di Zurigo</strong>. L'incontro ha rappresentato un'importante occasione di approfondimento su uno dei temi più rilevanti del panorama geopolitico contemporaneo: l'impatto delle <strong>tecnologie emergenti</strong> sulla guerra e sulla <strong>sicurezza internazionale</strong>.</p><p></p><p><strong><em>Le nuove tecnologie e i conflitti del presente</em></strong></p><p></p><p>Nel corso della lectio, il Prof. Zaccagnini ha illustrato come <strong>droni</strong>, <strong>intelligenza artificiale</strong>, <strong>cyber warfare</strong> e <strong>spazio extra-atmosferico</strong> siano ormai elementi centrali delle guerre contemporanee. Attraverso l'analisi dei principali scenari di crisi, dall'<strong>Ucraina</strong> al <strong>Medio Oriente</strong>, i partecipanti hanno potuto comprendere come l'<strong>innovazione tecnologica</strong> stia modificando le strategie militari, i processi decisionali degli Stati e gli equilibri della <strong>sicurezza globale</strong>.</p><p></p><p><strong><em>Dalla ricerca accademica all'analisi geopolitica</em></strong></p><p></p><p>Partendo dalle ricerche sviluppate presso il <strong>Center for Security Studies (CSS)</strong> dell'ETH di Zurigo, il relatore ha proposto una riflessione sulle trasformazioni in atto nel sistema internazionale, fornendo <strong>strumenti teorici e analitici</strong>per interpretare il ruolo delle <strong>tecnologie emergenti</strong> nelle dinamiche geopolitiche contemporanee.</p><p></p><p>L'incontro ha inoltre evidenziato come temi quali la <strong>competizione tecnologica tra le grandi potenze</strong> e il <strong>futuro della guerra</strong> siano oggi al centro del dibattito internazionale e meritino un'attenzione sempre maggiore anche in ambito accademico.</p><p></p><img src=\"https://wyyfchgdavhkoedyeepb.supabase.co/storage/v1/object/sign/media/1784107218020-r58ty3.png?token=eyJraWQiOiJzdG9yYWdlLXVybC1zaWduaW5nLWtleV82MTdkMmJkNS1iNjc2LTQ4YjAtODk2NC01MDczMDc0OTg0NjciLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJtZWRpYS8xNzg0MTA3MjE4MDIwLXI1OHR5My5wbmciLCJzY29wZSI6ImRvd25sb2FkIiwiaWF0IjoxNzg0MTA3MDQ5LCJleHAiOjIwOTk0NjcwNDl9.RmNdEO_yucLEJm__6sT0RDNUFqjjRXMommuc-eyWY4M\"><p></p><p><strong><em>Il profilo del relatore</em></strong></p><p></p><p>Il <strong>Prof. Ivan Zaccagnini</strong> è ricercatore presso il <strong>Center for Security Studies (CSS)</strong> dell'ETH di Zurigo e dottorando in un programma congiunto tra la <strong>LUISS Guido Carli</strong> e la <strong>Vrije Universiteit Brussel</strong>.</p><p>La sua attività di ricerca si concentra sulle <strong>tecnologie emergenti e dirompenti</strong>, sul <strong>futuro della guerra</strong> e sulla <strong>competizione tecnologica tra le grandi potenze</strong>. I suoi lavori sono stati pubblicati su autorevoli riviste scientifiche internazionali, tra cui <em>International Security</em>, <em>Security Studies</em> e <em>Contemporary Security Policy</em>.</p><p></p><p><strong><em>Un confronto di alto livello</em></strong></p><p></p><p>La <strong>Lectio Magistralis</strong> ha confermato l'impegno della SSML Gregorio VII nel promuovere occasioni di confronto con <strong>studiosi di rilievo internazionale</strong>, offrendo agli studenti strumenti utili per comprendere le grandi trasformazioni che interessano il panorama geopolitico globale.</p><p></p><p>L'appuntamento ha stimolato un'importante riflessione sul ruolo delle <strong>nuove tecnologie</strong> nelle <strong>relazioni internazionali</strong>, nella <strong>difesa</strong> e nella <strong>sicurezza del XXI secolo</strong>, contribuendo a sviluppare una maggiore consapevolezza sulle sfide che caratterizzeranno il futuro degli equilibri globali.</p>",
+      "cover_image": "https://wyyfchgdavhkoedyeepb.supabase.co/storage/v1/object/sign/media/1784120016248-xzk44y.png?token=eyJraWQiOiJzdG9yYWdlLXVybC1zaWduaW5nLWtleV82MTdkMmJkNS1iNjc2LTQ4YjAtODk2NC01MDczMDc0OTg0NjciLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJtZWRpYS8xNzg0MTIwMDE2MjQ4LXh6azQ0eS5wbmciLCJzY29wZSI6ImRvd25sb2FkIiwiaWF0IjoxNzg0MTE5ODQ3LCJleHAiOjIwOTk0Nzk4NDd9.wdTj8lXyTMLyTBqwEJ9pY5G7khzeRQfYpsuXnGBEhjE",
+      "category": "LECTIO MAGISTRALIS",
+      "published_at": "2026-07-15T09:39:00+00:00",
+      "event_date": "2026-04-10T00:00:00+00:00",
+      "featured": false,
+      "sort_order": 90
+    },
+    {
+      "slug": "comunicazione-intelligenza-artificiale",
+      "title": "Dal concept allo schermo",
+      "subtitle": "Media, audiovisivo e intelligenza artificiale alla Gregorio VII",
+      "excerpt": "Una giornata con Alessandro Cecchi Paone, Marco Falorni e Andrea Frassoni tra produzione audiovisiva, nuovi media e intelligenza artificiale, per approfondire linguaggi, processi creativi e trasformazi",
+      "content": "",
+      "cover_image": "https://wyyfchgdavhkoedyeepb.supabase.co/storage/v1/object/sign/media/1787662281314-xmxk0i.png?token=eyJraWQiOiI2MTdkMmJkNS1iNjc2LTQ4YjAtODk2NC01MDczMDc0OTg0NjciLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJtZWRpYS8xNzg3NjYyMjgxMzE0LXhteGswaS5wbmciLCJzY29wZSI6ImRvd25sb2FkIiwiaWF0IjoxNzg3NjYyMTA4LCJleHAiOjIxMDMwMjIxMDh9.ZLXu4MP3TrVHoy8ZftjamqHmXEoy3XhYRNpGi6kt5FQ",
+      "category": "MASTERCLASS",
+      "published_at": "2026-08-26T09:34:57.754+00:00",
+      "event_date": "2026-04-27T00:00:00+00:00",
+      "featured": false,
+      "sort_order": 100
+    },
+    {
+      "slug": "gregorio-vii-grande-moschea-roma",
+      "title": "Entrare nei luoghi, capire le culture",
+      "subtitle": "La Gregorio VII in visita alla Grande Moschea di Roma",
+      "excerpt": "Gli studenti della SSML Gregorio VII hanno visitato la Grande Moschea di Roma per approfondire cultura islamica, dialogo interculturale e conoscenza del territorio attraverso un’esperienza formativa concreta fuori dall’aula.",
+      "content": "",
+      "cover_image": "https://wyyfchgdavhkoedyeepb.supabase.co/storage/v1/object/sign/media/1787732175207-r1jhew.png?token=eyJraWQiOiI2MTdkMmJkNS1iNjc2LTQ4YjAtODk2NC01MDczMDc0OTg0NjciLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJtZWRpYS8xNzg3NzMyMTc1MjA3LXIxamhldy5wbmciLCJzY29wZSI6ImRvd25sb2FkIiwiaWF0IjoxNzg3NzMyMDAxLCJleHAiOjIxMDMwOTIwMDF9.4kKnpyqQJM5uPoPoGScwND3PPbWLyPUpLwN0FbWM-58",
+      "category": "COOPERAZIONE INTERNAZIONALE",
+      "published_at": "2026-08-26T09:35:11.403+00:00",
+      "event_date": "2026-04-01T00:00:00+00:00",
+      "featured": false,
+      "sort_order": 110
+    },
+    {
+      "slug": "tirocini-interpretariato-senato",
+      "title": "Dall'Aula al Senato: interpretariato e Intelligenza Artificiale",
+      "subtitle": "Quando la formazione diventa esperienza di valore.",
+      "excerpt": "Esperienze professionali per alcune studentesse della Gregorio VII nell'importante cornice del Senato della Repubblica.",
+      "content": "",
+      "cover_image": "https://wyyfchgdavhkoedyeepb.supabase.co/storage/v1/object/sign/media/1784103171078-le9f6l.jpeg?token=eyJraWQiOiJzdG9yYWdlLXVybC1zaWduaW5nLWtleV82MTdkMmJkNS1iNjc2LTQ4YjAtODk2NC01MDczMDc0OTg0NjciLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJtZWRpYS8xNzg0MTAzMTcxMDc4LWxlOWY2bC5qcGVnIiwic2NvcGUiOiJkb3dubG9hZCIsImlhdCI6MTc4NDEwMzAwMiwiZXhwIjoyMDk5NDYzMDAyfQ.ncqYTxylt8opMluA1VwITpoJ3f3_bQtwb5Dqz6wP6kA",
+      "category": "OPPORTUNITÀ",
+      "published_at": "2026-08-26T09:36:44.316+00:00",
+      "event_date": "2026-03-29T00:00:00+00:00",
+      "featured": false,
+      "sort_order": 120
+    },
+    {
+      "slug": "-comunicazione-politica-social-",
+      "title": "L'Algoritmo Funari: populismo, infotainment, comunicazione politica e social network",
+      "subtitle": "​Quando la comunicazione diventa chiave per leggere il presente",
+      "excerpt": "Da Funari ai giorni nostri cosa è cambiato (e cosa non sarà mai più uguale) nel mondo della tv e dei social.",
+      "content": "<p>La formazione universitaria si arricchisce quando apre le porte al confronto diretto con <strong>autori</strong>, <strong>professionisti</strong> e protagonisti del dibattito culturale contemporaneo. È in questa cornice che la SSML Gregorio VII ha ospitato un incontro dedicato alla presentazione del volume <strong><em>L'algoritmo Funari</em></strong>, scritto da <strong>Andrea Frassoni</strong> e <strong>Marco Falorni</strong>.</p><p>L'evento ha coinvolto studenti dei <strong>corsi di laurea triennale</strong>, <strong>magistrale</strong> e <strong>neolaureati</strong>, trasformando l'aula in uno spazio di dialogo e confronto sui <strong>linguaggi della comunicazione</strong>, sui <strong>media</strong> e sulle dinamiche dell'<strong>informazione nell'era digitale</strong>.</p><p></p><p><strong><em>Gli autori e il racconto di una figura ancora attuale</em></strong></p><p></p><p>Nel corso dell'incontro, Andrea Frassoni e Marco Falorni hanno ripercorso la figura di <strong>Gianfranco Funari</strong>, personaggio spesso divisivo ma capace di anticipare molte delle trasformazioni che caratterizzano la comunicazione contemporanea.</p><p></p><p>Attraverso la sua esperienza televisiva e pubblica, il volume affronta temi oggi più che mai attuali, come <strong>populismo</strong>, <strong>infotainment</strong>, <strong>comunicazione politica</strong>, <strong>costruzione del consenso</strong> e le dinamiche che richiamano il funzionamento dei moderni <strong>algoritmi dei social network</strong>.</p><p>La storia di Funari diventa così una chiave di lettura per comprendere il rapporto tra <strong>televisione</strong>, <strong>informazione</strong>, <strong>media</strong>e <strong>opinione pubblica</strong>, offrendo una riflessione critica sul presente.</p><p></p><p><strong><em>Il confronto con gli studenti</em></strong></p><p></p><p>Uno degli aspetti più significativi dell'incontro è stato il dialogo diretto con gli studenti, protagonisti di un confronto ricco di domande, osservazioni e riflessioni sui temi affrontati nel libro.</p><p></p><p>Il dibattito ha permesso di collegare i contenuti dell'opera alle <strong>competenze linguistiche</strong>, <strong>comunicative</strong> e <strong>culturali</strong>sviluppate durante il percorso accademico, dimostrando come la formazione universitaria possa dialogare costantemente con l'attualità.</p><p></p><p>Presente all'incontro anche la <strong>Direttrice di Sede, Silvia d'Annibale</strong>, che ha sottolineato il valore di iniziative capaci di stimolare il <strong>pensiero critico</strong> e favorire l'incontro tra gli studenti e i professionisti del mondo dell'<strong>informazione</strong>, dell'<strong>editoria</strong> e della <strong>comunicazione</strong>.</p><p></p><p><strong><em>Uno sguardo internazionale sulla comunicazione</em></strong></p><p></p><p>A completare l'iniziativa è stato il <strong>follow-up talk in lingua inglese</strong> con <strong>Paul Nicholas Farrell</strong>, che ha ampliato il dibattito offrendo una prospettiva internazionale sui temi affrontati nel volume.</p><p>L'intervento ha approfondito il ruolo dei <strong>media anglosassoni</strong>, l'evoluzione della <strong>comunicazione politica</strong> e le trasformazioni della <strong>comunicazione digitale</strong> nel panorama globale, offrendo agli studenti l'opportunità di confrontarsi con contenuti specialistici in un contesto autentico e interamente in lingua inglese.</p><p></p><p><strong><em>Una didattica che incontra il mondo della comunicazione</em></strong></p><p></p><p>Incontri come questo rappresentano uno degli elementi distintivi della proposta formativa della SSML Gregorio VII. La didattica si arricchisce attraverso <strong>presentazioni di libri</strong>, <strong>incontri con autori</strong>, <strong>seminari</strong> e occasioni di confronto con professionisti che operano nei settori della comunicazione, del giornalismo e dell'editoria.</p><p></p><p>Il contatto diretto con esperti del settore permette agli studenti di comprendere da vicino le dinamiche del mondo del lavoro, sviluppando una preparazione solida, aggiornata e orientata alla realtà professionale.</p><p></p><p>Alla Gregorio VII, la <strong>formazione linguistica</strong>, la <strong>cultura della comunicazione</strong> e l'<strong>esperienza sul campo</strong> si integrano in un percorso che prepara gli studenti ad affrontare con competenza e spirito critico le sfide di un panorama mediatico in continua evoluzione.</p>",
+      "cover_image": "https://wyyfchgdavhkoedyeepb.supabase.co/storage/v1/object/sign/media/1783544485269-9bbve1.png?token=eyJraWQiOiJzdG9yYWdlLXVybC1zaWduaW5nLWtleV82MTdkMmJkNS1iNjc2LTQ4YjAtODk2NC01MDczMDc0OTg0NjciLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJtZWRpYS8xNzgzNTQ0NDg1MjY5LTliYnZlMS5wbmciLCJzY29wZSI6ImRvd25sb2FkIiwiaWF0IjoxNzgzNTQ0MzI2LCJleHAiOjIwOTg5MDQzMjZ9.oDZ8I_SHQuyXG9lzdC52BjDeoGsQ3pX3geeIzqxisF4",
+      "category": "SPECIAL TALK",
+      "published_at": "2026-07-15T09:42:00+00:00",
+      "event_date": null,
+      "featured": false,
+      "sort_order": 130
+    },
+    {
+      "slug": "ditals-corso-certificazione",
+      "title": "DITALS I Livello — Corso di preparazione",
+      "subtitle": "",
+      "excerpt": "Corso di preparazione alla certificazione DITALS di I livello — Febbraio 2026. Aperte le iscrizioni presso la sede di Roma.",
+      "content": "<p></p>",
+      "cover_image": "https://wyyfchgdavhkoedyeepb.supabase.co/storage/v1/object/sign/media/1784104737021-jbi9fv.png?token=eyJraWQiOiJzdG9yYWdlLXVybC1zaWduaW5nLWtleV82MTdkMmJkNS1iNjc2LTQ4YjAtODk2NC01MDczMDc0OTg0NjciLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJtZWRpYS8xNzg0MTA0NzM3MDIxLWpiaTlmdi5wbmciLCJzY29wZSI6ImRvd25sb2FkIiwiaWF0IjoxNzg0MTA0NTY4LCJleHAiOjIwOTk0NjQ1Njh9.W1gf3kJQedbkL5y-m8EkbWx8Dp77wY26MRcRcfSEIts",
+      "category": "Certificazioni",
+      "published_at": "2026-07-15T08:39:09.436+00:00",
+      "event_date": "2026-01-22T00:00:00+00:00",
+      "featured": false,
+      "sort_order": 140
+    },
+    {
+      "slug": "tirocinio-arabo-roma",
+      "title": "Visita all'Accademia d'Egitto: arte, internazionalizzazione e nuovi tirocini",
+      "subtitle": "Visita culturale all'Accademia d'Egitto di Belle Arti: un'esperienza tra arte, dialogo interculturale e nuove opportunità di tirocinio per gli studenti SSML.",
+      "excerpt": "",
+      "content": "<p>Nelle <strong>scorse</strong> settimane gli studenti della Gregorio VII hanno partecipato numerosi ad una visita culturale presso l’<strong>Accademia d'Egitto di Belle Arti</strong> a Roma, uno dei luoghi più affascinanti e meno conosciuti del panorama culturale romano, immerso nel verde di Villa Borghese.</p><p></p><p>L’iniziativa si è inserita all’interno delle attività formative volte a promuovere una <strong>didattica esperienziale e interdisciplinare</strong>, capace di unire conoscenza teorica e contatto diretto con realtà culturali di <strong>alto profilo internazionale</strong>.</p><p>La giornata ha rappresentato un momento di incontro tra studenti, docenti e istituzioni culturali, rafforzando il valore del dialogo tra lingue, arti e civiltà.</p><p></p><p><strong><em>Un ponte culturale tra Italia ed Egitto</em></strong></p><p></p><p>L’Accademia d’Egitto di Belle Arti rappresenta da decenni un autentico <strong>ponte tra Italia ed Egitto</strong>, un luogo di scambio e confronto dove convivono arte, archeologia, storia e ricerca contemporanea. Durante la visita, gli studenti hanno potuto conoscere da vicino la <strong>missione culturale dell’Accademia</strong>, comprendendo come un’istituzione internazionale possa diventare spazio di dialogo interculturale e cooperazione tra popoli.</p><p></p><p><strong><em>Un percorso tra storia, arte visiva e conoscenza</em></strong></p><p></p><p>Nel corso della visita guidata, gli studenti hanno esplorato diversi ambienti dell’Accademia, entrando in contatto con un patrimonio culturale di grande valore:</p><ol><li><p><strong>- <em>la mostra permanente dedicata a Tutankhamon</em></strong>, con repliche in scala reale dei più celebri reperti del corredo funerario, che ha consentito di approfondire la conoscenza della civiltà egizia attraverso un <strong>approccio visivo e immersivo</strong>;</p></li></ol><ul><li><p>- <strong><em>la galleria espositiva e gli spazi dedicati alle arti visive contemporanee</em></strong>, luogo di sperimentazione artistica e confronto tra linguaggi espressivi differenti;</p></li><li><p>- <strong><em>il teatro dell’Accademia</em></strong>, cuore pulsante delle attività culturali, dove si svolgono eventi, conferenze e spettacoli legati al dialogo tra culture;</p></li><li><p>- <strong><em>la biblioteca multilingue</em></strong>, che conserva oltre 10.000 volumi in italiano, arabo, inglese, francese e tedesco, configurandosi come un centro di studio e ricerca a disposizione di studenti e studiosi.</p></li></ul><p></p><p><strong><em>Esperienza formativa oltre l'aula</em></strong></p><p></p><p>La visita non è stata soltanto un momento culturale, ma una vera e propria esperienza formativa. Attraverso l’osservazione diretta, gli studenti hanno potuto comprendere come le istituzioni culturali operino quotidianamente per <strong>promuovere il dialogo interculturale e la cooperazione internazionale</strong>.</p><p>L’incontro con una realtà così ricca di stimoli ha favorito una riflessione sul valore dell’interdisciplinarità: <strong>arte, storia, archeologia e linguaggi</strong> si sono intrecciati in un percorso capace di arricchire il bagaglio culturale dei partecipanti e di rafforzare la consapevolezza del ruolo delle competenze linguistiche e comunicative nel mondo contemporaneo.</p><p></p><p><strong><em>Nasce una nuova convenzioni per i tirocini</em></strong></p><p></p><p>In occasione della visita, la Gregorio VII ha ufficialmente istituito <strong>una convenzione con l’Accademia d’Egitto di Belle Arti</strong> per l’<strong>attivazione di tirocini formativi di alto valore internazionale</strong> destinati ai propri studenti.</p><p></p><p>I tirocini offriranno agli studenti la possibilità di:</p><ul><li><p>- <strong>operare</strong> all’interno di un contesto culturale internazionale;</p></li><li><p>- <strong>sviluppare competenze</strong> linguistiche, comunicative e organizzative;</p></li><li><p>- partecipare ad attività legate alla <strong>promozione culturale</strong>, agli eventi artistici e alla gestione di progetti interculturali;</p></li><li><p>- <strong>arricchire il proprio curriculum</strong> con un’esperienza qualificante e coerente con il percorso di studi.</p></li></ul><p></p><p><strong><em>Un'impegno costante per una formazione internazionale e orientata al lavoro</em></strong></p><p></p><p>Un’esperienza che non si conclude con la visita, ma che apre <strong>nuove prospettive</strong> grazie alla convenzione per i tirocini, offrendo agli studenti opportunità concrete per trasformare lo studio in pratica e la conoscenza in <strong>crescita personale e professionale</strong>.</p>",
+      "cover_image": "https://wyyfchgdavhkoedyeepb.supabase.co/storage/v1/object/sign/media/1782978143886-lqrhuz.png?token=eyJraWQiOiJzdG9yYWdlLXVybC1zaWduaW5nLWtleV82MTdkMmJkNS1iNjc2LTQ4YjAtODk2NC01MDczMDc0OTg0NjciLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJtZWRpYS8xNzgyOTc4MTQzODg2LWxxcmh1ei5wbmciLCJzY29wZSI6ImRvd25sb2FkIiwiaWF0IjoxNzgyOTc3OTk4LCJleHAiOjIwOTgzMzc5OTh9.IM7viVOYEB_KcnnDsrO3hoi-Mee-9ZodYewC-LLH3Q8",
+      "category": "Internazionalizzazione",
+      "published_at": "2026-07-15T07:59:00+00:00",
+      "event_date": "2026-02-03T00:00:00+00:00",
+      "featured": false,
+      "sort_order": 150
+    },
+    {
+      "slug": "erasmus-2026",
+      "title": "Erasmus+ 2026: aperti i nuovi bandi per mobilità studio e tirocinio",
+      "subtitle": null,
+      "excerpt": "Pubblicato il bando per le mobilità Erasmus+ dell'anno accademico 2026/2027. Oltre 40 destinazioni in Europa e nel mondo.",
+      "content": "Sono ufficialmente aperte le candidature per le mobilità Erasmus+ 2026/2027.",
+      "cover_image": "/news/erasmus.jpg",
+      "category": "Erasmus",
+      "published_at": "2026-06-07T10:32:37.214831+00:00",
+      "event_date": "2025-12-08T00:00:00+00:00",
+      "featured": false,
+      "sort_order": 160
+    }
+  ],
+  "partners": [
+    {
+      "id": "dab46254-e192-461f-a6ff-cc2e6912c32b",
+      "name": "UNED Madrid",
+      "logo_url": null,
+      "description": "Spagna",
+      "website_url": "https://www.uned.es",
+      "sort_order": 10,
+      "active": true,
+      "created_at": "2026-06-20T18:51:49.381326+00:00",
+      "updated_at": "2026-06-20T18:51:49.381326+00:00"
+    },
+    {
+      "id": "58763606-d431-4d4b-928b-e86029189504",
+      "name": "Babeș-Bolyai Cluj",
+      "logo_url": null,
+      "description": "Romania",
+      "website_url": "https://www.ubbcluj.ro",
+      "sort_order": 20,
+      "active": true,
+      "created_at": "2026-06-20T18:51:49.381326+00:00",
+      "updated_at": "2026-06-20T18:51:49.381326+00:00"
+    },
+    {
+      "id": "96585df0-aa57-402d-a5cd-25f622940f57",
+      "name": "SNSPA Bucarest",
+      "logo_url": null,
+      "description": "Romania",
+      "website_url": "https://www.snspa.ro",
+      "sort_order": 30,
+      "active": true,
+      "created_at": "2026-06-20T18:51:49.381326+00:00",
+      "updated_at": "2026-06-20T18:51:49.381326+00:00"
+    },
+    {
+      "id": "1ec1aad4-d16d-46e9-9d40-b09b5114bcd2",
+      "name": "University of Thessaly",
+      "logo_url": null,
+      "description": "Grecia",
+      "website_url": "https://www.uth.gr",
+      "sort_order": 40,
+      "active": true,
+      "created_at": "2026-06-20T18:51:49.381326+00:00",
+      "updated_at": "2026-06-20T18:51:49.381326+00:00"
+    },
+    {
+      "id": "dd0704cd-47f0-45d8-8f25-826996395da2",
+      "name": "IP Guarda",
+      "logo_url": null,
+      "description": "Portogallo",
+      "website_url": "https://www.ipg.pt",
+      "sort_order": 50,
+      "active": true,
+      "created_at": "2026-06-20T18:51:49.381326+00:00",
+      "updated_at": "2026-06-20T18:51:49.381326+00:00"
+    },
+    {
+      "id": "978af506-083a-4f95-b76c-81e3c3172585",
+      "name": "University of Zadar",
+      "logo_url": null,
+      "description": "Croazia",
+      "website_url": "https://www.unizd.hr",
+      "sort_order": 60,
+      "active": true,
+      "created_at": "2026-06-20T18:51:49.381326+00:00",
+      "updated_at": "2026-06-20T18:51:49.381326+00:00"
+    },
+    {
+      "id": "ab2a253e-777e-4b0a-ab76-2f71c1529776",
+      "name": "University of Split",
+      "logo_url": null,
+      "description": "Croazia",
+      "website_url": "https://www.unist.hr",
+      "sort_order": 70,
+      "active": true,
+      "created_at": "2026-06-20T18:51:49.381326+00:00",
+      "updated_at": "2026-06-20T18:51:49.381326+00:00"
+    },
+    {
+      "id": "2c538c7f-e524-4464-a03c-4d3e01b91513",
+      "name": "Necmettin Erbakan Konya",
+      "logo_url": null,
+      "description": "Turchia",
+      "website_url": "https://www.erbakan.edu.tr",
+      "sort_order": 80,
+      "active": true,
+      "created_at": "2026-06-20T18:51:49.381326+00:00",
+      "updated_at": "2026-06-20T18:51:49.381326+00:00"
+    },
+    {
+      "id": "5eee1be1-fa12-47e6-995a-7f4f5d800c15",
+      "name": "Pázmány Péter Budapest",
+      "logo_url": null,
+      "description": "Ungheria",
+      "website_url": "https://www.ppke.hu",
+      "sort_order": 90,
+      "active": true,
+      "created_at": "2026-06-20T18:51:49.381326+00:00",
+      "updated_at": "2026-06-20T18:51:49.381326+00:00"
+    },
+    {
+      "id": "9ae45ecd-7ca0-46d7-bcd3-96a5aa6d4247",
+      "name": "Sorbonne Nouvelle",
+      "logo_url": null,
+      "description": "Francia",
+      "website_url": "https://www.sorbonne-nouvelle.fr",
+      "sort_order": 100,
+      "active": true,
+      "created_at": "2026-06-20T18:51:49.381326+00:00",
+      "updated_at": "2026-06-20T18:51:49.381326+00:00"
+    },
+    {
+      "id": "507bfa4c-b3d0-4c57-bae0-b1bfc2f78d63",
+      "name": "Universität Heidelberg",
+      "logo_url": null,
+      "description": "Germania",
+      "website_url": "https://www.uni-heidelberg.de",
+      "sort_order": 110,
+      "active": true,
+      "created_at": "2026-06-20T18:51:49.381326+00:00",
+      "updated_at": "2026-06-20T18:51:49.381326+00:00"
+    },
+    {
+      "id": "eea62a4f-a40a-47b9-bd69-7264ae3cd643",
+      "name": "KU Leuven",
+      "logo_url": null,
+      "description": "Belgio",
+      "website_url": "https://www.kuleuven.be",
+      "sort_order": 120,
+      "active": true,
+      "created_at": "2026-06-20T18:51:49.381326+00:00",
+      "updated_at": "2026-06-20T18:51:49.381326+00:00"
+    }
+  ],
+  "docenti": [
+    {
+      "id": "6eafda87-a288-428b-ac5e-07654b411b8e",
+      "nome": "Matteo Bruno",
+      "ruolo": "Bruno • Pavlov & Partners",
+      "dipartimento": "master-comunicazione-politica-istituzionale",
+      "materia": "Istituzioni, politica e comunicazione pubblica",
+      "bio": "Founder & Managing \nPartner di Bruno • Pavlov & Partners ",
+      "email": null,
+      "foto_url": "https://wyyfchgdavhkoedyeepb.supabase.co/storage/v1/object/sign/media/1788854563915-piosis.jpg?token=eyJraWQiOiI2MTdkMmJkNS1iNjc2LTQ4YjAtODk2NC01MDczMDc0OTg0NjciLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJtZWRpYS8xNzg4ODU0NTYzOTE1LXBpb3Npcy5qcGciLCJzY29wZSI6ImRvd25sb2FkIiwiaWF0IjoxNzg4ODU0Mzg4LCJleHAiOjIxMDQyMTQzODh9.MmzcjD0gYFJdtfCI8AjvpqBI1iW7OQypTndd8OnZfVA",
+      "cv_url": null,
+      "sort_order": 10,
+      "active": true,
+      "created_at": "2026-07-31T10:33:50.663241+00:00",
+      "updated_at": "2026-09-08T07:59:49.9167+00:00",
+      "telefono": null,
+      "social": {}
+    },
+    {
+      "id": "b57fe839-b89e-4a19-ab06-0ec1ca413fd1",
+      "nome": "Prof. Fabio Matassa",
+      "ruolo": "Docente",
+      "dipartimento": "linguistici",
+      "materia": "Lingua, Civiltà e Cultura Inglese",
+      "bio": "",
+      "email": null,
+      "foto_url": "https://wyyfchgdavhkoedyeepb.supabase.co/storage/v1/object/sign/media/1784024768057-r4cs8m.jpg?token=eyJraWQiOiJzdG9yYWdlLXVybC1zaWduaW5nLWtleV82MTdkMmJkNS1iNjc2LTQ4YjAtODk2NC01MDczMDc0OTg0NjciLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJtZWRpYS8xNzg0MDI0NzY4MDU3LXI0Y3M4bS5qcGciLCJzY29wZSI6ImRvd25sb2FkIiwiaWF0IjoxNzg0MDI0NTk5LCJleHAiOjIwOTkzODQ1OTl9.TloqN-7RpTBxScrjnH2SeY65F0-lcw6kWo03MRlnucM",
+      "cv_url": "https://wyyfchgdavhkoedyeepb.supabase.co/storage/v1/object/sign/media/1784024804154-zhjsb8.pdf?token=eyJraWQiOiJzdG9yYWdlLXVybC1zaWduaW5nLWtleV82MTdkMmJkNS1iNjc2LTQ4YjAtODk2NC01MDczMDc0OTg0NjciLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJtZWRpYS8xNzg0MDI0ODA0MTU0LXpoanNiOC5wZGYiLCJzY29wZSI6ImRvd25sb2FkIiwiaWF0IjoxNzg0MDI0NjM1LCJleHAiOjIwOTkzODQ2MzV9.WG4gwV8vj3TsOvLMc4aZJ_d6eVUv4AqsetI6Sc0bfjE",
+      "sort_order": 10,
+      "active": true,
+      "created_at": "2026-06-20T18:51:49.381326+00:00",
+      "updated_at": "2026-08-25T18:36:43.4911+00:00",
+      "telefono": null,
+      "social": {}
+    },
+    {
+      "id": "ad195250-a73e-4303-891a-c5fcf5bc5795",
+      "nome": "Massimo Cicatiello",
+      "ruolo": "",
+      "dipartimento": "master-comunicazione-politica-istituzionale",
+      "materia": "Istituzioni, politica e comunicazione pubblica",
+      "bio": " Vice Presidente Fortune Italia",
+      "email": null,
+      "foto_url": "https://wyyfchgdavhkoedyeepb.supabase.co/storage/v1/object/sign/media/1788854667714-297ify.jpg?token=eyJraWQiOiI2MTdkMmJkNS1iNjc2LTQ4YjAtODk2NC01MDczMDc0OTg0NjciLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJtZWRpYS8xNzg4ODU0NjY3NzE0LTI5N2lmeS5qcGciLCJzY29wZSI6ImRvd25sb2FkIiwiaWF0IjoxNzg4ODU0NDkxLCJleHAiOjIxMDQyMTQ0OTF9.tSeDRPHCFKEwqyTM1-Wrk4LeryieZqbwQItjvK2ET58",
+      "cv_url": null,
+      "sort_order": 20,
+      "active": true,
+      "created_at": "2026-07-31T10:33:50.663241+00:00",
+      "updated_at": "2026-09-08T08:01:33.477382+00:00",
+      "telefono": null,
+      "social": {}
+    },
+    {
+      "id": "612aab34-20c1-4c07-9348-87f9395c9f9e",
+      "nome": "Prof. Nicholas Toll",
+      "ruolo": "Docente",
+      "dipartimento": "linguistici",
+      "materia": "Lingua, Civiltà e Cultura Inglese",
+      "bio": "",
+      "email": null,
+      "foto_url": "https://wyyfchgdavhkoedyeepb.supabase.co/storage/v1/object/sign/media/1784026414056-cx3qua.jpg?token=eyJraWQiOiJzdG9yYWdlLXVybC1zaWduaW5nLWtleV82MTdkMmJkNS1iNjc2LTQ4YjAtODk2NC01MDczMDc0OTg0NjciLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJtZWRpYS8xNzg0MDI2NDE0MDU2LWN4M3F1YS5qcGciLCJzY29wZSI6ImRvd25sb2FkIiwiaWF0IjoxNzg0MDI2MjQ1LCJleHAiOjIwOTkzODYyNDV9.Mtbzgx6juqVK-8YXqte3wiggwjmZzuz91UpM7CtTIsg",
+      "cv_url": "https://wyyfchgdavhkoedyeepb.supabase.co/storage/v1/object/sign/media/1784026404763-vu0ydt.pdf?token=eyJraWQiOiJzdG9yYWdlLXVybC1zaWduaW5nLWtleV82MTdkMmJkNS1iNjc2LTQ4YjAtODk2NC01MDczMDc0OTg0NjciLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJtZWRpYS8xNzg0MDI2NDA0NzYzLXZ1MHlkdC5wZGYiLCJzY29wZSI6ImRvd25sb2FkIiwiaWF0IjoxNzg0MDI2MjM1LCJleHAiOjIwOTkzODYyMzV9.i0NxCeHBcSi_CAxvBrjO3CFS_1By7AXhBCzOiLhBRHY",
+      "sort_order": 20,
+      "active": true,
+      "created_at": "2026-06-20T18:51:49.381326+00:00",
+      "updated_at": "2026-08-25T18:37:50.42413+00:00",
+      "telefono": null,
+      "social": {}
+    },
+    {
+      "id": "c3913397-964d-4c5d-a441-9e17f4021e58",
+      "nome": "Prof. Paul Nicholas Farrell",
+      "ruolo": "Docente",
+      "dipartimento": "linguistici",
+      "materia": "Lingua, Civiltà e Cultura Inglese",
+      "bio": null,
+      "email": null,
+      "foto_url": null,
+      "cv_url": null,
+      "sort_order": 30,
+      "active": true,
+      "created_at": "2026-07-14T10:45:16.342509+00:00",
+      "updated_at": "2026-07-29T09:14:02.52838+00:00",
+      "telefono": null,
+      "social": {}
+    },
+    {
+      "id": "b4162c52-a6fc-4a7c-a4f8-65611ef20a47",
+      "nome": "Emanuele Migliaccio",
+      "ruolo": "Liberi Network",
+      "dipartimento": "master-comunicazione-politica-istituzionale",
+      "materia": "Comunicazione politica digitale e social media",
+      "bio": "Founding Partner di Liberi Network",
+      "email": null,
+      "foto_url": "https://wyyfchgdavhkoedyeepb.supabase.co/storage/v1/object/sign/media/1788854399515-0742j7.jpeg?token=eyJraWQiOiI2MTdkMmJkNS1iNjc2LTQ4YjAtODk2NC01MDczMDc0OTg0NjciLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJtZWRpYS8xNzg4ODU0Mzk5NTE1LTA3NDJqNy5qcGVnIiwic2NvcGUiOiJkb3dubG9hZCIsImlhdCI6MTc4ODg1NDIyNSwiZXhwIjoyMTA0MjE0MjI1fQ.0vdPKhuBksIwiMQjVRro0_wup2Kfb_T-ZmpVw-opu9Y",
+      "cv_url": null,
+      "sort_order": 30,
+      "active": true,
+      "created_at": "2026-07-31T10:33:50.663241+00:00",
+      "updated_at": "2026-09-08T07:57:06.80251+00:00",
+      "telefono": null,
+      "social": {}
+    },
+    {
+      "id": "e3ac2e54-1e70-41d8-bf05-66dba4b53314",
+      "nome": "Tommaso Longobardi",
+      "ruolo": "Comunicazione Presidenza del Consiglio",
+      "dipartimento": "master-comunicazione-politica-istituzionale",
+      "materia": "Comunicazione politica digitale e social media",
+      "bio": "Responsabile comunicazione del Presidente del Consiglio dei Ministri",
+      "email": null,
+      "foto_url": "https://wyyfchgdavhkoedyeepb.supabase.co/storage/v1/object/sign/media/1788854657482-oj8q8e.jpeg?token=eyJraWQiOiI2MTdkMmJkNS1iNjc2LTQ4YjAtODk2NC01MDczMDc0OTg0NjciLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJtZWRpYS8xNzg4ODU0NjU3NDgyLW9qOHE4ZS5qcGVnIiwic2NvcGUiOiJkb3dubG9hZCIsImlhdCI6MTc4ODg1NDQ4MSwiZXhwIjoyMTA0MjE0NDgxfQ.ud3WTDCMoGk_2Q1ErtAz_MvSpyAJIUwgNECc3UsbwTc",
+      "cv_url": null,
+      "sort_order": 40,
+      "active": true,
+      "created_at": "2026-07-31T10:33:50.663241+00:00",
+      "updated_at": "2026-09-08T08:01:23.296089+00:00",
+      "telefono": null,
+      "social": {}
+    },
+    {
+      "id": "406fb2b3-abed-473b-ad35-271b103014f0",
+      "nome": "Prof.ssa Luciana Cristina Banegas",
+      "ruolo": "Docente",
+      "dipartimento": "linguistici",
+      "materia": "Lingua Spagnola e Culture Ispano-americane",
+      "bio": null,
+      "email": null,
+      "foto_url": "https://wyyfchgdavhkoedyeepb.supabase.co/storage/v1/object/sign/media/1784025071488-lnesa0.png?token=eyJraWQiOiJzdG9yYWdlLXVybC1zaWduaW5nLWtleV82MTdkMmJkNS1iNjc2LTQ4YjAtODk2NC01MDczMDc0OTg0NjciLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJtZWRpYS8xNzg0MDI1MDcxNDg4LWxuZXNhMC5wbmciLCJzY29wZSI6ImRvd25sb2FkIiwiaWF0IjoxNzg0MDI0OTAyLCJleHAiOjIwOTkzODQ5MDJ9.V-Dv--FSPxukHvHPGJVOG5MD_8hnoZTzHnn0lN9ysmE",
+      "cv_url": "https://wyyfchgdavhkoedyeepb.supabase.co/storage/v1/object/sign/media/1788532190200-ommvll.pdf?token=eyJraWQiOiI2MTdkMmJkNS1iNjc2LTQ4YjAtODk2NC01MDczMDc0OTg0NjciLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJtZWRpYS8xNzg4NTMyMTkwMjAwLW9tbXZsbC5wZGYiLCJzY29wZSI6ImRvd25sb2FkIiwiaWF0IjoxNzg4NTMyMDE0LCJleHAiOjIxMDM4OTIwMTR9.E38jq_Wg7lb0rznGKuHeEf1Mi7a0aJ_Y6JNuxALfa2U",
+      "sort_order": 40,
+      "active": true,
+      "created_at": "2026-06-20T18:51:49.381326+00:00",
+      "updated_at": "2026-09-04T14:26:54.767141+00:00",
+      "telefono": null,
+      "social": {}
+    },
+    {
+      "id": "ec23868d-4565-4b66-a63f-ddafaa86b0b3",
+      "nome": "Daniele Cinà",
+      "ruolo": "Roma Capitale",
+      "dipartimento": "master-comunicazione-politica-istituzionale",
+      "materia": "Comunicazione istituzionale e ufficio stampa",
+      "bio": "Capo della comunicazione digitale e social media del Sindaco di Roma Capitale",
+      "email": null,
+      "foto_url": "https://wyyfchgdavhkoedyeepb.supabase.co/storage/v1/object/sign/media/1788854542434-8ig1gp.jpeg?token=eyJraWQiOiI2MTdkMmJkNS1iNjc2LTQ4YjAtODk2NC01MDczMDc0OTg0NjciLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJtZWRpYS8xNzg4ODU0NTQyNDM0LThpZzFncC5qcGVnIiwic2NvcGUiOiJkb3dubG9hZCIsImlhdCI6MTc4ODg1NDM2NiwiZXhwIjoyMTA0MjE0MzY2fQ.rWb18FYLeB5QpWiBykSUxlnsQliVUb-AKZwAOW0Qcsw",
+      "cv_url": null,
+      "sort_order": 50,
+      "active": true,
+      "created_at": "2026-07-31T10:33:50.663241+00:00",
+      "updated_at": "2026-09-08T07:59:28.108807+00:00",
+      "telefono": null,
+      "social": {}
+    },
+    {
+      "id": "b344ff66-fa88-44ea-85ee-e43ab81f10a9",
+      "nome": "Prof. Carlos Medina Delgado ",
+      "ruolo": "Docente",
+      "dipartimento": "linguistici",
+      "materia": "Lingua Spagnola e Culture Ispano-americane",
+      "bio": null,
+      "email": null,
+      "foto_url": null,
+      "cv_url": null,
+      "sort_order": 50,
+      "active": true,
+      "created_at": "2026-07-14T10:57:39.987151+00:00",
+      "updated_at": "2026-08-25T18:38:15.477581+00:00",
+      "telefono": null,
+      "social": {}
+    },
+    {
+      "id": "a3d86298-d20d-4430-a2df-ea236e94535d",
+      "nome": "Jacopo Gasparetti",
+      "ruolo": "Regione Sardegna",
+      "dipartimento": "master-comunicazione-politica-istituzionale",
+      "materia": "Comunicazione istituzionale e ufficio stampa",
+      "bio": "Responsabile della Comunicazione del Presidente Todde",
+      "email": null,
+      "foto_url": "https://wyyfchgdavhkoedyeepb.supabase.co/storage/v1/object/sign/media/1788854650290-it243w.JPG?token=eyJraWQiOiI2MTdkMmJkNS1iNjc2LTQ4YjAtODk2NC01MDczMDc0OTg0NjciLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJtZWRpYS8xNzg4ODU0NjUwMjkwLWl0MjQzdy5KUEciLCJzY29wZSI6ImRvd25sb2FkIiwiaWF0IjoxNzg4ODU0NDc0LCJleHAiOjIxMDQyMTQ0NzR9.FAO6p5-FuLo1WDYhbCQqxgphuX53QbjCv9mYvwfF95c",
+      "cv_url": null,
+      "sort_order": 60,
+      "active": true,
+      "created_at": "2026-07-31T10:33:50.663241+00:00",
+      "updated_at": "2026-09-08T08:01:15.870667+00:00",
+      "telefono": null,
+      "social": {}
+    },
+    {
+      "id": "039c2caf-f010-4c60-8d73-47dd597f654a",
+      "nome": "Prof.ssa Tamara Centurioni ",
+      "ruolo": "Docente",
+      "dipartimento": "linguistici",
+      "materia": "Lingua Spagnola - Linguistica Italiana",
+      "bio": null,
+      "email": null,
+      "foto_url": "https://wyyfchgdavhkoedyeepb.supabase.co/storage/v1/object/sign/media/1788532486127-rwqxt0.png?token=eyJraWQiOiI2MTdkMmJkNS1iNjc2LTQ4YjAtODk2NC01MDczMDc0OTg0NjciLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJtZWRpYS8xNzg4NTMyNDg2MTI3LXJ3cXh0MC5wbmciLCJzY29wZSI6ImRvd25sb2FkIiwiaWF0IjoxNzg4NTMyMzExLCJleHAiOjIxMDM4OTIzMTF9.Nn2h_SWgCxCA3nHm2eLlG9_9n6RyqdU-l0RbEYe8xa8",
+      "cv_url": "https://wyyfchgdavhkoedyeepb.supabase.co/storage/v1/object/sign/media/1784027725262-gf0iv8.pdf?token=eyJraWQiOiJzdG9yYWdlLXVybC1zaWduaW5nLWtleV82MTdkMmJkNS1iNjc2LTQ4YjAtODk2NC01MDczMDc0OTg0NjciLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJtZWRpYS8xNzg0MDI3NzI1MjYyLWdmMGl2OC5wZGYiLCJzY29wZSI6ImRvd25sb2FkIiwiaWF0IjoxNzg0MDI3NTU2LCJleHAiOjIwOTkzODc1NTZ9.Tn0ZXRzURfQZ0nEKP8mpWP3AryAhYCVjX6mLf72uhPc",
+      "sort_order": 60,
+      "active": true,
+      "created_at": "2026-07-14T10:57:39.987151+00:00",
+      "updated_at": "2026-09-04T14:31:54.38983+00:00",
+      "telefono": null,
+      "social": {}
+    },
+    {
+      "id": "de97a47e-d75a-48cc-b978-2f50621eec4c",
+      "nome": "Benedetta Frucci",
+      "ruolo": "Portavoce Matteo Renzi",
+      "dipartimento": "master-comunicazione-politica-istituzionale",
+      "materia": "Leadership politica e campaigning",
+      "bio": "Portavoce e Responsabile Comunicazione di Matteo Renzi",
+      "email": null,
+      "foto_url": "https://wyyfchgdavhkoedyeepb.supabase.co/storage/v1/object/sign/media/1788854640301-y6kvdy.jpeg?token=eyJraWQiOiI2MTdkMmJkNS1iNjc2LTQ4YjAtODk2NC01MDczMDc0OTg0NjciLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJtZWRpYS8xNzg4ODU0NjQwMzAxLXk2a3ZkeS5qcGVnIiwic2NvcGUiOiJkb3dubG9hZCIsImlhdCI6MTc4ODg1NDQ2NCwiZXhwIjoyMTA0MjE0NDY0fQ.W9oi5t4L3Is5WQZK8EcR3diIinXZ2eo3CeykmrVULek",
+      "cv_url": null,
+      "sort_order": 70,
+      "active": true,
+      "created_at": "2026-07-31T10:33:50.663241+00:00",
+      "updated_at": "2026-09-08T08:01:06.40322+00:00",
+      "telefono": null,
+      "social": {}
+    },
+    {
+      "id": "073b65b6-0b45-4086-bb8b-4c8d7812e901",
+      "nome": "Prof.ssa Marie-Françoise Vaneecke ",
+      "ruolo": "Docente",
+      "dipartimento": "linguistici",
+      "materia": "Lingua, letteratura e cultura francese",
+      "bio": null,
+      "email": null,
+      "foto_url": "https://wyyfchgdavhkoedyeepb.supabase.co/storage/v1/object/sign/media/1784025190876-nianq6.jpg?token=eyJraWQiOiJzdG9yYWdlLXVybC1zaWduaW5nLWtleV82MTdkMmJkNS1iNjc2LTQ4YjAtODk2NC01MDczMDc0OTg0NjciLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJtZWRpYS8xNzg0MDI1MTkwODc2LW5pYW5xNi5qcGciLCJzY29wZSI6ImRvd25sb2FkIiwiaWF0IjoxNzg0MDI1MDIxLCJleHAiOjIwOTkzODUwMjF9.E-i5gVows9BeUFYzJHKYc7Ai58H2XfvubCVQIfKID38",
+      "cv_url": "https://wyyfchgdavhkoedyeepb.supabase.co/storage/v1/object/sign/media/1784025255832-j7qkt4.pdf?token=eyJraWQiOiJzdG9yYWdlLXVybC1zaWduaW5nLWtleV82MTdkMmJkNS1iNjc2LTQ4YjAtODk2NC01MDczMDc0OTg0NjciLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJtZWRpYS8xNzg0MDI1MjU1ODMyLWo3cWt0NC5wZGYiLCJzY29wZSI6ImRvd25sb2FkIiwiaWF0IjoxNzg0MDI1MDg2LCJleHAiOjIwOTkzODUwODZ9.bTySjAM91Xm76VpmUpPVw9LBt0TWPoxMuN7fARQS1OE",
+      "sort_order": 70,
+      "active": true,
+      "created_at": "2026-06-20T18:51:49.381326+00:00",
+      "updated_at": "2026-08-25T18:38:30.886378+00:00",
+      "telefono": null,
+      "social": {}
+    },
+    {
+      "id": "4239d5d9-c396-42e7-b046-e0562c6257e9",
+      "nome": "Dario Adamo",
+      "ruolo": "Digital strategy Giuseppe Conte",
+      "dipartimento": "master-comunicazione-politica-istituzionale",
+      "materia": "Leadership politica e campaigning",
+      "bio": "Responsabile social media e digital strategy di Giuseppe Conte",
+      "email": null,
+      "foto_url": "https://wyyfchgdavhkoedyeepb.supabase.co/storage/v1/object/sign/media/1788854631680-hjorqr.jpeg?token=eyJraWQiOiI2MTdkMmJkNS1iNjc2LTQ4YjAtODk2NC01MDczMDc0OTg0NjciLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJtZWRpYS8xNzg4ODU0NjMxNjgwLWhqb3Jxci5qcGVnIiwic2NvcGUiOiJkb3dubG9hZCIsImlhdCI6MTc4ODg1NDQ1NSwiZXhwIjoyMTA0MjE0NDU1fQ.3chOEApF1RcCw6aQBfMV5jx_n0sf2tPmX6qHEwYPkmU",
+      "cv_url": null,
+      "sort_order": 80,
+      "active": true,
+      "created_at": "2026-07-31T10:33:50.663241+00:00",
+      "updated_at": "2026-09-08T08:00:57.480137+00:00",
+      "telefono": null,
+      "social": {}
+    },
+    {
+      "id": "908f86eb-440d-43df-8486-69a7ce8f29ff",
+      "nome": "Prof.ssa Eleonora Canini ",
+      "ruolo": "Docente",
+      "dipartimento": "linguistici",
+      "materia": "Lingua e cultura francese",
+      "bio": null,
+      "email": null,
+      "foto_url": null,
+      "cv_url": null,
+      "sort_order": 80,
+      "active": true,
+      "created_at": "2026-07-14T10:51:06.783494+00:00",
+      "updated_at": "2026-08-25T18:38:36.476788+00:00",
+      "telefono": null,
+      "social": {}
+    },
+    {
+      "id": "ab5f14c1-c2f2-433f-a362-e681da8b4eca",
+      "nome": "Prof.ssa Corinne Petitti ",
+      "ruolo": "Docente",
+      "dipartimento": "linguistici",
+      "materia": "Lingua e cultura francese - PSICOLINGUISTICA",
+      "bio": null,
+      "email": null,
+      "foto_url": null,
+      "cv_url": "https://wyyfchgdavhkoedyeepb.supabase.co/storage/v1/object/sign/media/1788854265309-mlwcr1.pdf?token=eyJraWQiOiI2MTdkMmJkNS1iNjc2LTQ4YjAtODk2NC01MDczMDc0OTg0NjciLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJtZWRpYS8xNzg4ODU0MjY1MzA5LW1sd2NyMS5wZGYiLCJzY29wZSI6ImRvd25sb2FkIiwiaWF0IjoxNzg4ODU0MDkxLCJleHAiOjIxMDQyMTQwOTF9.XNRmVdhDNkFHqS8v7-94Kpk98yRVw5Z_SNSBBVnAvUo",
+      "sort_order": 90,
+      "active": true,
+      "created_at": "2026-07-14T10:51:06.783494+00:00",
+      "updated_at": "2026-09-08T07:54:52.045454+00:00",
+      "telefono": null,
+      "social": {}
+    },
+    {
+      "id": "76d8f7ce-5f22-45c6-8f8d-649d42e56dc3",
+      "nome": "Alessandro Iachetta",
+      "ruolo": "Presidente AICP",
+      "dipartimento": "master-comunicazione-politica-istituzionale",
+      "materia": "Staff politici, segreterie e organizzazione",
+      "bio": "Presidente AICP",
+      "email": null,
+      "foto_url": "https://wyyfchgdavhkoedyeepb.supabase.co/storage/v1/object/sign/media/1788854462147-dd9gck.png?token=eyJraWQiOiI2MTdkMmJkNS1iNjc2LTQ4YjAtODk2NC01MDczMDc0OTg0NjciLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJtZWRpYS8xNzg4ODU0NDYyMTQ3LWRkOWdjay5wbmciLCJzY29wZSI6ImRvd25sb2FkIiwiaWF0IjoxNzg4ODU0Mjg4LCJleHAiOjIxMDQyMTQyODh9.5XWHICQPnD01CT6J4mARqync52-DsRrp4bg8wJUIKmI",
+      "cv_url": null,
+      "sort_order": 90,
+      "active": true,
+      "created_at": "2026-07-31T10:33:50.663241+00:00",
+      "updated_at": "2026-09-08T07:58:10.272889+00:00",
+      "telefono": null,
+      "social": {}
+    },
+    {
+      "id": "e7cd3011-17dd-4a23-8411-1f8366662812",
+      "nome": "Prof. Wolfram Kraus ",
+      "ruolo": "Docente",
+      "dipartimento": "linguistici",
+      "materia": "Lingua e Cultura Tedesca",
+      "bio": null,
+      "email": null,
+      "foto_url": "https://wyyfchgdavhkoedyeepb.supabase.co/storage/v1/object/sign/media/1788532215235-sougjp.png?token=eyJraWQiOiI2MTdkMmJkNS1iNjc2LTQ4YjAtODk2NC01MDczMDc0OTg0NjciLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJtZWRpYS8xNzg4NTMyMjE1MjM1LXNvdWdqcC5wbmciLCJzY29wZSI6ImRvd25sb2FkIiwiaWF0IjoxNzg4NTMyMDM5LCJleHAiOjIxMDM4OTIwMzl9.9kWmUf8BnSgYr1s0dkqWo5dDK4qeqOJcU6SpI2Pcdrk",
+      "cv_url": "https://wyyfchgdavhkoedyeepb.supabase.co/storage/v1/object/sign/media/1784025533226-8z0msc.pdf?token=eyJraWQiOiJzdG9yYWdlLXVybC1zaWduaW5nLWtleV82MTdkMmJkNS1iNjc2LTQ4YjAtODk2NC01MDczMDc0OTg0NjciLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJtZWRpYS8xNzg0MDI1NTMzMjI2LTh6MG1zYy5wZGYiLCJzY29wZSI6ImRvd25sb2FkIiwiaWF0IjoxNzg0MDI1MzY0LCJleHAiOjIwOTkzODUzNjR9.G3atGuGPiEf1QjgaeSP1hcQ6hgD3fLDLDJwlnkITFuk",
+      "sort_order": 100,
+      "active": true,
+      "created_at": "2026-06-20T18:51:49.381326+00:00",
+      "updated_at": "2026-09-04T14:27:54.423725+00:00",
+      "telefono": null,
+      "social": {}
+    },
+    {
+      "id": "c4290743-a175-439a-aa52-5e9178e9ae4a",
+      "nome": "Daniele Bertana",
+      "ruolo": "Organizzazione delle segreterie ministeriali.",
+      "dipartimento": "master-comunicazione-politica-istituzionale",
+      "materia": "Staff politici, segreterie e organizzazione",
+      "bio": "Capo della Segreteria del Ministro delle Infrastrutture e dei Trasporti",
+      "email": null,
+      "foto_url": "https://wyyfchgdavhkoedyeepb.supabase.co/storage/v1/object/sign/media/1788854511550-keef5r.jpeg?token=eyJraWQiOiI2MTdkMmJkNS1iNjc2LTQ4YjAtODk2NC01MDczMDc0OTg0NjciLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJtZWRpYS8xNzg4ODU0NTExNTUwLWtlZWY1ci5qcGVnIiwic2NvcGUiOiJkb3dubG9hZCIsImlhdCI6MTc4ODg1NDMzNSwiZXhwIjoyMTA0MjE0MzM1fQ.fBqwZ8JV5rr9xJnbBQKGUmpCQP9hcnguAw0aZNviafY",
+      "cv_url": null,
+      "sort_order": 100,
+      "active": true,
+      "created_at": "2026-07-31T10:33:50.663241+00:00",
+      "updated_at": "2026-09-08T07:58:58.113592+00:00",
+      "telefono": null,
+      "social": {}
+    },
+    {
+      "id": "7cb74058-2586-4e93-9bd3-b327708c2326",
+      "nome": "Prof.ssa Francesca Terranova",
+      "ruolo": "Docente",
+      "dipartimento": "linguistici",
+      "materia": "Lingua e cultura Tedesca",
+      "bio": null,
+      "email": null,
+      "foto_url": "https://wyyfchgdavhkoedyeepb.supabase.co/storage/v1/object/sign/media/1784275707634-d181t8.jpg?token=eyJraWQiOiJzdG9yYWdlLXVybC1zaWduaW5nLWtleV82MTdkMmJkNS1iNjc2LTQ4YjAtODk2NC01MDczMDc0OTg0NjciLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJtZWRpYS8xNzg0Mjc1NzA3NjM0LWQxODF0OC5qcGciLCJzY29wZSI6ImRvd25sb2FkIiwiaWF0IjoxNzg0Mjc1NTM5LCJleHAiOjIwOTk2MzU1Mzl9.dr0Pa-bgTTfhpmsR8CXbLKYpC_oVPKtrYTqV9kJQIZM",
+      "cv_url": "https://wyyfchgdavhkoedyeepb.supabase.co/storage/v1/object/sign/media/1784544532637-jw411y.pdf?token=eyJraWQiOiJzdG9yYWdlLXVybC1zaWduaW5nLWtleV82MTdkMmJkNS1iNjc2LTQ4YjAtODk2NC01MDczMDc0OTg0NjciLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJtZWRpYS8xNzg0NTQ0NTMyNjM3LWp3NDExeS5wZGYiLCJzY29wZSI6ImRvd25sb2FkIiwiaWF0IjoxNzg0NTQ0MzY0LCJleHAiOjIwOTk5MDQzNjR9.5q38Vuul9oT-eLesvVBL14Cfjmu65mt9x8XQGTM2C6I",
+      "sort_order": 110,
+      "active": true,
+      "created_at": "2026-07-14T10:51:06.783494+00:00",
+      "updated_at": "2026-08-25T18:39:00.815976+00:00",
+      "telefono": null,
+      "social": {}
+    },
+    {
+      "id": "d9f7b750-6b3f-4bb5-acd0-ae5f6201a28c",
+      "nome": "Elisabetta Migliorelli",
+      "ruolo": "Giornalismo televisivo e informazione politica.",
+      "dipartimento": "master-comunicazione-politica-istituzionale",
+      "materia": "Media, opinione pubblica e consenso",
+      "bio": "Vice Direttore del TG2",
+      "email": null,
+      "foto_url": "https://wyyfchgdavhkoedyeepb.supabase.co/storage/v1/object/sign/media/1788854421498-b0powq.jpg?token=eyJraWQiOiI2MTdkMmJkNS1iNjc2LTQ4YjAtODk2NC01MDczMDc0OTg0NjciLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJtZWRpYS8xNzg4ODU0NDIxNDk4LWIwcG93cS5qcGciLCJzY29wZSI6ImRvd25sb2FkIiwiaWF0IjoxNzg4ODU0MjQ2LCJleHAiOjIxMDQyMTQyNDZ9.lJ594Y6jxgRm6MRTNVszA7KSXLSVAnSmoloxIoJ-kpU",
+      "cv_url": null,
+      "sort_order": 110,
+      "active": true,
+      "created_at": "2026-07-31T10:33:50.663241+00:00",
+      "updated_at": "2026-09-08T07:57:28.328811+00:00",
+      "telefono": null,
+      "social": {}
+    },
+    {
+      "id": "5d3569fa-025e-43bf-80a5-49a708c34bbc",
+      "nome": "Prof.ssa Corina Gabualdi",
+      "ruolo": "Docente",
+      "dipartimento": "linguistici",
+      "materia": "Lingua e cultura Tedesca",
+      "bio": null,
+      "email": null,
+      "foto_url": null,
+      "cv_url": null,
+      "sort_order": 120,
+      "active": true,
+      "created_at": "2026-07-14T10:51:06.783494+00:00",
+      "updated_at": "2026-08-25T18:39:07.879664+00:00",
+      "telefono": null,
+      "social": {}
+    },
+    {
+      "id": "5cee85c0-39eb-4552-9c14-239c010daaa4",
+      "nome": "Francesco Giubilei",
+      "ruolo": "Editoria e comunicazione economica.",
+      "dipartimento": "master-comunicazione-politica-istituzionale",
+      "materia": "Media, opinione pubblica e consenso",
+      "bio": "Editore e Presidente Fondazione Tatarella",
+      "email": null,
+      "foto_url": "https://wyyfchgdavhkoedyeepb.supabase.co/storage/v1/object/sign/media/1788854581256-4c6ew0.jpeg?token=eyJraWQiOiI2MTdkMmJkNS1iNjc2LTQ4YjAtODk2NC01MDczMDc0OTg0NjciLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJtZWRpYS8xNzg4ODU0NTgxMjU2LTRjNmV3MC5qcGVnIiwic2NvcGUiOiJkb3dubG9hZCIsImlhdCI6MTc4ODg1NDQwNSwiZXhwIjoyMTA0MjE0NDA1fQ._If42ofJLiJGi7cmwtqNwvs3zEXzgS2_Z5wTuxf_Btc",
+      "cv_url": null,
+      "sort_order": 120,
+      "active": true,
+      "created_at": "2026-07-31T10:33:50.663241+00:00",
+      "updated_at": "2026-09-08T08:00:06.787052+00:00",
+      "telefono": null,
+      "social": {}
+    },
+    {
+      "id": "a92e2641-fb2a-410d-896e-32e71b849942",
+      "nome": "Dott. Francesco Barresi ",
+      "ruolo": "",
+      "dipartimento": "master-doppiaggio",
+      "materia": "La sceneggiatura e il linguaggio cinematografico - Cinema di genere e generi cinematografici",
+      "bio": "Responsabile del Corso - Docente di Sociologia della Comunicazione",
+      "email": null,
+      "foto_url": null,
+      "cv_url": null,
+      "sort_order": 124,
+      "active": true,
+      "created_at": "2026-07-16T08:20:52.532701+00:00",
+      "updated_at": "2026-07-16T10:43:44.294648+00:00",
+      "telefono": null,
+      "social": {}
+    },
+    {
+      "id": "5f072132-4d61-4c28-a141-e5d555810e33",
+      "nome": "Dott.ssa Laura Giordani",
+      "ruolo": "",
+      "dipartimento": "master-doppiaggio",
+      "materia": "Adattamento - sincronismo labiale - dialoghi - audiodescrizione",
+      "bio": "Autrice - dialoghista - audiodescrittrice",
+      "email": null,
+      "foto_url": null,
+      "cv_url": null,
+      "sort_order": 125,
+      "active": true,
+      "created_at": "2026-07-16T08:20:52.532701+00:00",
+      "updated_at": "2026-07-16T10:46:33.044479+00:00",
+      "telefono": null,
+      "social": {}
+    },
+    {
+      "id": "1a92df0d-cb91-411e-9c2a-56bea2e1f132",
+      "nome": "Dott. Francesco Vairano",
+      "ruolo": null,
+      "dipartimento": "master-doppiaggio",
+      "materia": "Arte del doppiaggio",
+      "bio": "Attore - doppiatore - direttore del doppiaggio",
+      "email": null,
+      "foto_url": null,
+      "cv_url": null,
+      "sort_order": 126,
+      "active": true,
+      "created_at": "2026-07-16T10:44:33.36067+00:00",
+      "updated_at": "2026-07-16T10:57:51.75175+00:00",
+      "telefono": null,
+      "social": {}
+    },
+    {
+      "id": "58385670-b2b4-498a-a14a-67b3fdbc0f05",
+      "nome": "Dott. Massimiliano Bruno",
+      "ruolo": null,
+      "dipartimento": "master-doppiaggio",
+      "materia": "Dalla sceneggiatura, alla regia passando per la recitazione",
+      "bio": "Regista - sceneggiatore - attore",
+      "email": null,
+      "foto_url": null,
+      "cv_url": null,
+      "sort_order": 127,
+      "active": true,
+      "created_at": "2026-07-16T10:50:26.549048+00:00",
+      "updated_at": "2026-07-16T10:57:51.752493+00:00",
+      "telefono": null,
+      "social": {}
+    },
+    {
+      "id": "296af504-270f-4d68-9dbc-696063e1cd5f",
+      "nome": "Prof.ssa Faten Abdeltawwab",
+      "ruolo": "Docente",
+      "dipartimento": "linguistici",
+      "materia": "Lingua e cultura Araba",
+      "bio": null,
+      "email": null,
+      "foto_url": "https://wyyfchgdavhkoedyeepb.supabase.co/storage/v1/object/sign/media/1784025657423-llqtmm.jpg?token=eyJraWQiOiJzdG9yYWdlLXVybC1zaWduaW5nLWtleV82MTdkMmJkNS1iNjc2LTQ4YjAtODk2NC01MDczMDc0OTg0NjciLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJtZWRpYS8xNzg0MDI1NjU3NDIzLWxscXRtbS5qcGciLCJzY29wZSI6ImRvd25sb2FkIiwiaWF0IjoxNzg0MDI1NDg4LCJleHAiOjIwOTkzODU0ODh9.YqSbkYyOcgeSGd3s1iqzTwRRvfT3DSqVC_vjVEV9GnE",
+      "cv_url": "https://wyyfchgdavhkoedyeepb.supabase.co/storage/v1/object/sign/media/1784025668571-stayx6.pdf?token=eyJraWQiOiJzdG9yYWdlLXVybC1zaWduaW5nLWtleV82MTdkMmJkNS1iNjc2LTQ4YjAtODk2NC01MDczMDc0OTg0NjciLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJtZWRpYS8xNzg0MDI1NjY4NTcxLXN0YXl4Ni5wZGYiLCJzY29wZSI6ImRvd25sb2FkIiwiaWF0IjoxNzg0MDI1NDk5LCJleHAiOjIwOTkzODU0OTl9.zjuk5d0O1IiLALz2gH2ZghkwtR2mvQ-6K7DhOgJfA1A",
+      "sort_order": 130,
+      "active": true,
+      "created_at": "2026-06-20T18:51:49.381326+00:00",
+      "updated_at": "2026-07-29T09:14:02.580497+00:00",
+      "telefono": null,
+      "social": {}
+    },
+    {
+      "id": "8e3d1263-c1c7-4aaa-9eb2-bb11fa0cc6c7",
+      "nome": "Giuseppe Recchia",
+      "ruolo": "Cronaca politica e agenzie di stampa. ",
+      "dipartimento": "master-comunicazione-politica-istituzionale",
+      "materia": "Informazione politica e sondaggistica",
+      "bio": "Capo servizio politico LaPresse",
+      "email": null,
+      "foto_url": "https://wyyfchgdavhkoedyeepb.supabase.co/storage/v1/object/sign/media/1788854366459-kbvjk6.jpeg?token=eyJraWQiOiI2MTdkMmJkNS1iNjc2LTQ4YjAtODk2NC01MDczMDc0OTg0NjciLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJtZWRpYS8xNzg4ODU0MzY2NDU5LWtidmprNi5qcGVnIiwic2NvcGUiOiJkb3dubG9hZCIsImlhdCI6MTc4ODg1NDE5MSwiZXhwIjoyMTA0MjE0MTkxfQ.dRoJOf0WBDPHS6POEnvDorbMQk80u3kLfvOZW0IU7A4",
+      "cv_url": null,
+      "sort_order": 130,
+      "active": true,
+      "created_at": "2026-07-31T10:33:50.663241+00:00",
+      "updated_at": "2026-09-08T07:56:33.912205+00:00",
+      "telefono": null,
+      "social": {}
+    },
+    {
+      "id": "2871b842-9c7b-4019-8d6a-1a9e6ed4f821",
+      "nome": "Prof.ssa Hadel Azeez",
+      "ruolo": "Docente",
+      "dipartimento": "linguistici",
+      "materia": "Lingua e Cultura Araba",
+      "bio": null,
+      "email": null,
+      "foto_url": "https://wyyfchgdavhkoedyeepb.supabase.co/storage/v1/object/sign/media/1784025777494-mtppij.jpg?token=eyJraWQiOiJzdG9yYWdlLXVybC1zaWduaW5nLWtleV82MTdkMmJkNS1iNjc2LTQ4YjAtODk2NC01MDczMDc0OTg0NjciLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJtZWRpYS8xNzg0MDI1Nzc3NDk0LW10cHBpai5qcGciLCJzY29wZSI6ImRvd25sb2FkIiwiaWF0IjoxNzg0MDI1NjA4LCJleHAiOjIwOTkzODU2MDh9.MtbqySrnUEjB6EGZTgp5z9oIB5P-LV0KBNRveQAY2bg",
+      "cv_url": "https://wyyfchgdavhkoedyeepb.supabase.co/storage/v1/object/sign/media/1784025841355-8wimr8.pdf?token=eyJraWQiOiJzdG9yYWdlLXVybC1zaWduaW5nLWtleV82MTdkMmJkNS1iNjc2LTQ4YjAtODk2NC01MDczMDc0OTg0NjciLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJtZWRpYS8xNzg0MDI1ODQxMzU1LTh3aW1yOC5wZGYiLCJzY29wZSI6ImRvd25sb2FkIiwiaWF0IjoxNzg0MDI1NjcyLCJleHAiOjIwOTkzODU2NzJ9.iLP8uVM0iXjXARNpE9gchzA_fLsdcyai2QXvTh9cPk8",
+      "sort_order": 140,
+      "active": true,
+      "created_at": "2026-06-20T18:51:49.381326+00:00",
+      "updated_at": "2026-07-29T09:14:02.579953+00:00",
+      "telefono": null,
+      "social": {}
+    },
+    {
+      "id": "bee53a23-5488-4fa2-822c-af49739d0fd5",
+      "nome": "Livio Gigliuto",
+      "ruolo": "Sondaggi e analisi dell'opinione pubblica",
+      "dipartimento": "master-comunicazione-politica-istituzionale",
+      "materia": "Informazione politica e sondaggistica",
+      "bio": " Presidente Istituto Piepoli",
+      "email": null,
+      "foto_url": "https://wyyfchgdavhkoedyeepb.supabase.co/storage/v1/object/sign/media/1788854618268-ltsqu1.jpeg?token=eyJraWQiOiI2MTdkMmJkNS1iNjc2LTQ4YjAtODk2NC01MDczMDc0OTg0NjciLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJtZWRpYS8xNzg4ODU0NjE4MjY4LWx0c3F1MS5qcGVnIiwic2NvcGUiOiJkb3dubG9hZCIsImlhdCI6MTc4ODg1NDQ0MiwiZXhwIjoyMTA0MjE0NDQyfQ.98KaSod8fIPHSh1s1TcmMdSrFGXjmq47CTWm05av1lI",
+      "cv_url": null,
+      "sort_order": 140,
+      "active": true,
+      "created_at": "2026-07-31T10:33:50.663241+00:00",
+      "updated_at": "2026-09-08T08:00:45.069177+00:00",
+      "telefono": null,
+      "social": {}
+    },
+    {
+      "id": "a7165c7e-864b-486c-b2bd-351e97ee24fb",
+      "nome": "Maestro Aldo Azzaro",
+      "ruolo": "",
+      "dipartimento": "master-doppiaggio",
+      "materia": "Laboratori in Sala di doppiaggio",
+      "bio": "Compositore musicista ed editore (BMI) - Produttore e consulente musicale - Owner North2North",
+      "email": null,
+      "foto_url": null,
+      "cv_url": null,
+      "sort_order": 144,
+      "active": true,
+      "created_at": "2026-07-16T08:20:52.532701+00:00",
+      "updated_at": "2026-07-16T10:57:48.654098+00:00",
+      "telefono": null,
+      "social": {}
+    },
+    {
+      "id": "fa331429-d55f-4be9-bc2d-e9c65f1ec95f",
+      "nome": "Dott. Mario Grossi",
+      "ruolo": "",
+      "dipartimento": "master-doppiaggio",
+      "materia": "Mimetica del linguaggio: l’arte della recitazione",
+      "bio": "Attore",
+      "email": null,
+      "foto_url": null,
+      "cv_url": null,
+      "sort_order": 145,
+      "active": true,
+      "created_at": "2026-07-16T08:20:52.532701+00:00",
+      "updated_at": "2026-07-16T10:57:45.724249+00:00",
+      "telefono": null,
+      "social": {
+        "website": ""
+      }
+    },
+    {
+      "id": "c898b164-829b-4e9b-917f-a43ea3692062",
+      "nome": "Prof.ssa Tian Xu ",
+      "ruolo": "Docente",
+      "dipartimento": "linguistici",
+      "materia": "Lingua e cultura Cinese",
+      "bio": null,
+      "email": null,
+      "foto_url": "https://wyyfchgdavhkoedyeepb.supabase.co/storage/v1/object/sign/media/1784025574056-bjztq6.PNG?token=eyJraWQiOiJzdG9yYWdlLXVybC1zaWduaW5nLWtleV82MTdkMmJkNS1iNjc2LTQ4YjAtODk2NC01MDczMDc0OTg0NjciLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJtZWRpYS8xNzg0MDI1NTc0MDU2LWJqenRxNi5QTkciLCJzY29wZSI6ImRvd25sb2FkIiwiaWF0IjoxNzg0MDI1NDA1LCJleHAiOjIwOTkzODU0MDV9.K2fJYBndCW5Yf3yTMd3gLjZJmrpHth0Cm6DbchjnO9w",
+      "cv_url": "https://wyyfchgdavhkoedyeepb.supabase.co/storage/v1/object/sign/media/1784025628234-relbdv.pdf?token=eyJraWQiOiJzdG9yYWdlLXVybC1zaWduaW5nLWtleV82MTdkMmJkNS1iNjc2LTQ4YjAtODk2NC01MDczMDc0OTg0NjciLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJtZWRpYS8xNzg0MDI1NjI4MjM0LXJlbGJkdi5wZGYiLCJzY29wZSI6ImRvd25sb2FkIiwiaWF0IjoxNzg0MDI1NDU5LCJleHAiOjIwOTkzODU0NTl9.N_8IT_JoFmvFIuiUDkNKJrBvy6OmHRASiDYL-QnfuSI",
+      "sort_order": 150,
+      "active": true,
+      "created_at": "2026-06-20T18:51:49.381326+00:00",
+      "updated_at": "2026-07-29T09:14:02.581064+00:00",
+      "telefono": null,
+      "social": {}
+    },
+    {
+      "id": "68c1902b-4344-4a13-ad6d-3726931d8f49",
+      "nome": "Dott. Martin Maguires",
+      "ruolo": null,
+      "dipartimento": "master-doppiaggio",
+      "materia": "Sottotitolaggio",
+      "bio": "Adattatore - esperto di sottotitolaggio - traduzione audiovisiva",
+      "email": null,
+      "foto_url": null,
+      "cv_url": null,
+      "sort_order": 155,
+      "active": true,
+      "created_at": "2026-07-16T10:44:33.36067+00:00",
+      "updated_at": "2026-07-16T10:57:30.33099+00:00",
+      "telefono": null,
+      "social": {}
+    },
+    {
+      "id": "43c6e254-c3d9-4e93-9b42-923957b94c14",
+      "nome": "Prof.ssa Yoko Misumi",
+      "ruolo": "Docente",
+      "dipartimento": "linguistici",
+      "materia": "Lingua e Cultura Giapponese",
+      "bio": null,
+      "email": null,
+      "foto_url": null,
+      "cv_url": "https://wyyfchgdavhkoedyeepb.supabase.co/storage/v1/object/sign/media/1784025991712-r4ridj.pdf?token=eyJraWQiOiJzdG9yYWdlLXVybC1zaWduaW5nLWtleV82MTdkMmJkNS1iNjc2LTQ4YjAtODk2NC01MDczMDc0OTg0NjciLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJtZWRpYS8xNzg0MDI1OTkxNzEyLXI0cmlkai5wZGYiLCJzY29wZSI6ImRvd25sb2FkIiwiaWF0IjoxNzg0MDI1ODIyLCJleHAiOjIwOTkzODU4MjJ9.56YV8aLLkSZzVptvjm2Am6IKiGDbm2ygQLpxfMxBNH8",
+      "sort_order": 160,
+      "active": true,
+      "created_at": "2026-07-14T10:43:21.964156+00:00",
+      "updated_at": "2026-07-29T09:14:02.550629+00:00",
+      "telefono": null,
+      "social": {}
+    },
+    {
+      "id": "739b2133-9303-4d3b-afc6-aac889229cb3",
+      "nome": "Prof. Paul Farrell",
+      "ruolo": null,
+      "dipartimento": "master-doppiaggio",
+      "materia": "Modulo avanzato di traduzione e adattamento cinetelevisivo dall'INGLESE all'ITALIANO",
+      "bio": "Interprete professionista - Traduttore - Docente di Interpretariato e Traduzione",
+      "email": null,
+      "foto_url": null,
+      "cv_url": null,
+      "sort_order": 165,
+      "active": true,
+      "created_at": "2026-07-16T10:48:19.382668+00:00",
+      "updated_at": "2026-07-16T10:57:29.207209+00:00",
+      "telefono": null,
+      "social": {}
+    },
+    {
+      "id": "8e84e8e5-3d01-409d-bc86-067913ec72a8",
+      "nome": "Prof.ssa Patrizia Giampieri",
+      "ruolo": null,
+      "dipartimento": "master-doppiaggio",
+      "materia": "Adattamento e censura nella traduzione cinematografica",
+      "bio": "Professore associato di lingua, traduzione e linguistica inglese",
+      "email": null,
+      "foto_url": null,
+      "cv_url": null,
+      "sort_order": 166,
+      "active": true,
+      "created_at": "2026-07-16T10:50:26.549048+00:00",
+      "updated_at": "2026-07-29T09:26:25.822103+00:00",
+      "telefono": null,
+      "social": {}
+    },
+    {
+      "id": "9d03aee2-d6a7-43bc-8e17-59827014cb98",
+      "nome": "Dott. Alessio Cigliano",
+      "ruolo": null,
+      "dipartimento": "master-doppiaggio",
+      "materia": "Tecniche di doppiaggio",
+      "bio": "Attore - doppiatore - direttore del doppiaggio",
+      "email": null,
+      "foto_url": null,
+      "cv_url": null,
+      "sort_order": 167,
+      "active": true,
+      "created_at": "2026-07-16T10:50:26.549048+00:00",
+      "updated_at": "2026-07-16T10:57:24.628256+00:00",
+      "telefono": null,
+      "social": {}
+    },
+    {
+      "id": "db079532-0a5f-43cb-bb74-3e406c9583c1",
+      "nome": "Dott. Luigi Cozzi",
+      "ruolo": null,
+      "dipartimento": "master-doppiaggio",
+      "materia": "Regia e sceneggiature dei film di genere",
+      "bio": "Regista - sceneggiatore",
+      "email": null,
+      "foto_url": null,
+      "cv_url": null,
+      "sort_order": 168,
+      "active": true,
+      "created_at": "2026-07-16T10:50:26.549048+00:00",
+      "updated_at": "2026-07-16T10:57:23.511307+00:00",
+      "telefono": null,
+      "social": {}
+    },
+    {
+      "id": "bc3b2c8d-2eed-40fe-9aee-49106f0400ac",
+      "nome": "Dott.ssa Tiziana Avarista",
+      "ruolo": null,
+      "dipartimento": "master-doppiaggio",
+      "materia": "Tecniche di doppiaggio",
+      "bio": "Attrice",
+      "email": null,
+      "foto_url": null,
+      "cv_url": null,
+      "sort_order": 169,
+      "active": true,
+      "created_at": "2026-07-16T10:50:26.549048+00:00",
+      "updated_at": "2026-07-16T10:57:21.543743+00:00",
+      "telefono": null,
+      "social": {}
+    },
+    {
+      "id": "3cbe23ab-3f61-4d3d-b95b-7f198c1a9298",
+      "nome": "Prof.ssa Naomi Hayashi",
+      "ruolo": "Docente",
+      "dipartimento": "linguistici",
+      "materia": "Lingua e Cultura Giapponese",
+      "bio": null,
+      "email": null,
+      "foto_url": null,
+      "cv_url": "https://wyyfchgdavhkoedyeepb.supabase.co/storage/v1/object/sign/media/1784025991712-r4ridj.pdf?token=eyJraWQiOiJzdG9yYWdlLXVybC1zaWduaW5nLWtleV82MTdkMmJkNS1iNjc2LTQ4YjAtODk2NC01MDczMDc0OTg0NjciLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJtZWRpYS8xNzg0MDI1OTkxNzEyLXI0cmlkai5wZGYiLCJzY29wZSI6ImRvd25sb2FkIiwiaWF0IjoxNzg0MDI1ODIyLCJleHAiOjIwOTkzODU4MjJ9.56YV8aLLkSZzVptvjm2Am6IKiGDbm2ygQLpxfMxBNH8",
+      "sort_order": 170,
+      "active": true,
+      "created_at": "2026-07-14T10:43:21.964156+00:00",
+      "updated_at": "2026-07-29T09:14:02.555428+00:00",
+      "telefono": null,
+      "social": {}
+    },
+    {
+      "id": "45e6f505-65fc-42ef-bc75-ef3043c5be18",
+      "nome": "Prof.ssa Patricia Fortunato",
+      "ruolo": null,
+      "dipartimento": "linguistici",
+      "materia": "Lingua e Cultura Portoghese",
+      "bio": null,
+      "email": null,
+      "foto_url": null,
+      "cv_url": null,
+      "sort_order": 180,
+      "active": true,
+      "created_at": "2026-07-14T11:00:46.812839+00:00",
+      "updated_at": "2026-08-25T18:39:24.704199+00:00",
+      "telefono": null,
+      "social": {}
+    }
+  ],
+  "dipartimenti": [
+    {
+      "id": "3edac5c8-1922-4751-8dfd-43b50b046fed",
+      "slug": "linguistici",
+      "label": "Dipartimenti linguistici",
+      "descrizione": null,
+      "sort_order": 10,
+      "active": true,
+      "created_at": "2026-07-12T06:19:46.293858+00:00",
+      "updated_at": "2026-07-20T09:49:26.147272+00:00"
+    },
+    {
+      "id": "261558ed-a383-4169-abcc-90329e0754aa",
+      "slug": "master-doppiaggio",
+      "label": "Master Doppiaggio",
+      "descrizione": null,
+      "sort_order": 110,
+      "active": true,
+      "created_at": "2026-07-15T10:16:56.716005+00:00",
+      "updated_at": "2026-08-26T12:40:47.115638+00:00"
+    },
+    {
+      "id": "03fc369a-5421-4579-a258-4e1583730283",
+      "slug": "master-comunicazione-politica-istituzionale",
+      "label": "Master Comunicazione Politica",
+      "descrizione": null,
+      "sort_order": 130,
+      "active": true,
+      "created_at": "2026-07-30T06:54:00.293015+00:00",
+      "updated_at": "2026-08-26T12:40:50.767153+00:00"
+    }
+  ],
+  "tables": [],
+  "eventi": [
+    {
+      "id": "6aaa2067-c5f2-4776-ada0-d18372b1a29d",
+      "titolo": "O CAPITÀNO, MIO CAPITÀNO",
+      "data_evento": "28 MAGGIO 2026",
+      "luogo": "Aula Magna - Online",
+      "image_url": "https://wyyfchgdavhkoedyeepb.supabase.co/storage/v1/object/sign/media/1784115571836-lhjoz5.png?token=eyJraWQiOiJzdG9yYWdlLXVybC1zaWduaW5nLWtleV82MTdkMmJkNS1iNjc2LTQ4YjAtODk2NC01MDczMDc0OTg0NjciLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJtZWRpYS8xNzg0MTE1NTcxODM2LWxoam96NS5wbmciLCJzY29wZSI6ImRvd25sb2FkIiwiaWF0IjoxNzg0MTE1NDAyLCJleHAiOjIwOTk0NzU0MDJ9.pTVMihoA77YRkS-OLzuhnsv3doOmsDtgPeprbqrCUJ0",
+      "tipo": "talk",
+      "sort_order": 10,
+      "created_at": "2026-07-07T11:51:44.693125+00:00",
+      "updated_at": "2026-07-16T07:34:27.571804+00:00",
+      "iscrizione_url": null,
+      "iscrizione_label": "PRENOTA IL TUO POSTO"
+    },
+    {
+      "id": "0cdffa3e-cecb-40a7-862c-4a4431eccb66",
+      "titolo": "Open Day Master Fashion co ILA.",
+      "data_evento": "14 Settembre 2026 - 17:00",
+      "luogo": "In Sede (Aula Magna) - Online",
+      "image_url": "https://wyyfchgdavhkoedyeepb.supabase.co/storage/v1/object/sign/media/1787663973753-lxg5zu.jpg?token=eyJraWQiOiI2MTdkMmJkNS1iNjc2LTQ4YjAtODk2NC01MDczMDc0OTg0NjciLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJtZWRpYS8xNzg3NjYzOTczNzUzLWx4ZzV6dS5qcGciLCJzY29wZSI6ImRvd25sb2FkIiwiaWF0IjoxNzg3NjYzNzk5LCJleHAiOjIxMDMwMjM3OTl9.DapUG9sEODq4hedIY_CzRcAjjMwFQg7RhcB_RO8FAno",
+      "tipo": "openday",
+      "sort_order": 10,
+      "created_at": "2026-07-07T11:51:44.693125+00:00",
+      "updated_at": "2026-08-25T13:16:41.387087+00:00",
+      "iscrizione_url": "https://internationalluxuryacademy.com/open-day",
+      "iscrizione_label": "PRENOTA IL TUO POSTO"
+    },
+    {
+      "id": "664eb3a8-d234-46bd-a624-507f93612cc3",
+      "titolo": "Open Day Triennale",
+      "data_evento": "15 Settembre 2026 - 15:30",
+      "luogo": "In Sede (Aula Magna) - Online",
+      "image_url": "https://wyyfchgdavhkoedyeepb.supabase.co/storage/v1/object/sign/media/1787663985476-6976f9.jpg?token=eyJraWQiOiI2MTdkMmJkNS1iNjc2LTQ4YjAtODk2NC01MDczMDc0OTg0NjciLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJtZWRpYS8xNzg3NjYzOTg1NDc2LTY5NzZmOS5qcGciLCJzY29wZSI6ImRvd25sb2FkIiwiaWF0IjoxNzg3NjYzODExLCJleHAiOjIxMDMwMjM4MTF9.FfBMBWROy6gErmsWVZ6JEzTvAFMKfVdqaOdP_hMH0mw",
+      "tipo": "openday",
+      "sort_order": 20,
+      "created_at": "2026-07-07T11:51:44.693125+00:00",
+      "updated_at": "2026-08-25T13:16:55.646173+00:00",
+      "iscrizione_url": "https://forms.gle/G3dR8uWy341qn8pG9",
+      "iscrizione_label": "PRENOTA IL TUO POSTO"
+    },
+    {
+      "id": "2ae2dfcb-e308-42d6-bebe-1bbfb6b3cb87",
+      "titolo": "SIAMO LIBERI DI NON PENSARE?",
+      "data_evento": "27 APRILE 2026",
+      "luogo": "Aula Magna - Online",
+      "image_url": "https://wyyfchgdavhkoedyeepb.supabase.co/storage/v1/object/sign/media/1784115577420-1rajdj.png?token=eyJraWQiOiJzdG9yYWdlLXVybC1zaWduaW5nLWtleV82MTdkMmJkNS1iNjc2LTQ4YjAtODk2NC01MDczMDc0OTg0NjciLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJtZWRpYS8xNzg0MTE1NTc3NDIwLTFyYWpkai5wbmciLCJzY29wZSI6ImRvd25sb2FkIiwiaWF0IjoxNzg0MTE1NDA4LCJleHAiOjIwOTk0NzU0MDh9.HZiBsCHT5hsp3xc-v3Nmvu-Yzhe4ZpKf1Ue07BuGYS0",
+      "tipo": "talk",
+      "sort_order": 20,
+      "created_at": "2026-07-07T11:51:44.693125+00:00",
+      "updated_at": "2026-07-16T07:34:30.686468+00:00",
+      "iscrizione_url": null,
+      "iscrizione_label": "PRENOTA IL TUO POSTO"
+    },
+    {
+      "id": "7432da8b-d8ef-4e5b-b5b8-74c66dfcc8ee",
+      "titolo": "DAL CONCEPT ALLO SCHERMO",
+      "data_evento": "27 APRILE 2026",
+      "luogo": "Aula Magna - Online",
+      "image_url": "https://wyyfchgdavhkoedyeepb.supabase.co/storage/v1/object/sign/media/1784116041810-kjm2u3.png?token=eyJraWQiOiJzdG9yYWdlLXVybC1zaWduaW5nLWtleV82MTdkMmJkNS1iNjc2LTQ4YjAtODk2NC01MDczMDc0OTg0NjciLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJtZWRpYS8xNzg0MTE2MDQxODEwLWtqbTJ1My5wbmciLCJzY29wZSI6ImRvd25sb2FkIiwiaWF0IjoxNzg0MTE1ODcyLCJleHAiOjIwOTk0NzU4NzJ9.4KqaLjhV6fRaWz76On1J3rjRDNvfq3Z4agEo4hRgg_E",
+      "tipo": "seminari",
+      "sort_order": 20,
+      "created_at": "2026-07-07T11:51:44.693125+00:00",
+      "updated_at": "2026-07-16T07:34:35.021517+00:00",
+      "iscrizione_url": null,
+      "iscrizione_label": "PRENOTA IL TUO POSTO"
+    },
+    {
+      "id": "87a96729-25ba-483a-a80a-c9914f04318a",
+      "titolo": "Open Day Magistrale",
+      "data_evento": "16 Settembre 2026 - 15:30",
+      "luogo": "In Sede (Aula Magna) - Online",
+      "image_url": "https://wyyfchgdavhkoedyeepb.supabase.co/storage/v1/object/sign/media/1787664004874-h8ew0v.jpg?token=eyJraWQiOiI2MTdkMmJkNS1iNjc2LTQ4YjAtODk2NC01MDczMDc0OTg0NjciLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJtZWRpYS8xNzg3NjY0MDA0ODc0LWg4ZXcwdi5qcGciLCJzY29wZSI6ImRvd25sb2FkIiwiaWF0IjoxNzg3NjYzODMxLCJleHAiOjIxMDMwMjM4MzF9.WiCEEasUG1BRZbibxkEDn0m_bJXAxAFVZW2aMshsjH8",
+      "tipo": "openday",
+      "sort_order": 30,
+      "created_at": "2026-07-07T11:51:44.693125+00:00",
+      "updated_at": "2026-08-25T13:17:15.09375+00:00",
+      "iscrizione_url": "https://forms.gle/GUh9ymtWEjMZENUZ7",
+      "iscrizione_label": "PRENOTA IL TUO POSTO"
+    },
+    {
+      "id": "49891b46-dee1-481e-92b6-db7f1a038303",
+      "titolo": "LA SCENA DEL CRIMINE",
+      "data_evento": "8 MAGGIO 2026",
+      "luogo": "Aula Magna - Online",
+      "image_url": "https://wyyfchgdavhkoedyeepb.supabase.co/storage/v1/object/sign/media/1784116224154-fztrd0.png?token=eyJraWQiOiJzdG9yYWdlLXVybC1zaWduaW5nLWtleV82MTdkMmJkNS1iNjc2LTQ4YjAtODk2NC01MDczMDc0OTg0NjciLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJtZWRpYS8xNzg0MTE2MjI0MTU0LWZ6dHJkMC5wbmciLCJzY29wZSI6ImRvd25sb2FkIiwiaWF0IjoxNzg0MTE2MDU1LCJleHAiOjIwOTk0NzYwNTV9.4TjD09OmLxdR-FJYeY6Gh45JYFoDFUVweXKlu6pUsEE",
+      "tipo": "seminari",
+      "sort_order": 30,
+      "created_at": "2026-07-07T11:51:44.693125+00:00",
+      "updated_at": "2026-07-16T07:34:37.780202+00:00",
+      "iscrizione_url": null,
+      "iscrizione_label": "PRENOTA IL TUO POSTO"
+    },
+    {
+      "id": "9b50d30e-7b8a-49ff-b1c5-fb9b64125181",
+      "titolo": "EVOLUTION OR REVOLUTION?",
+      "data_evento": "9 APRILE 2026",
+      "luogo": "Aula Magna - Online",
+      "image_url": "https://wyyfchgdavhkoedyeepb.supabase.co/storage/v1/object/sign/media/1784115898387-5v2491.png?token=eyJraWQiOiJzdG9yYWdlLXVybC1zaWduaW5nLWtleV82MTdkMmJkNS1iNjc2LTQ4YjAtODk2NC01MDczMDc0OTg0NjciLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJtZWRpYS8xNzg0MTE1ODk4Mzg3LTV2MjQ5MS5wbmciLCJzY29wZSI6ImRvd25sb2FkIiwiaWF0IjoxNzg0MTE1NzI5LCJleHAiOjIwOTk0NzU3Mjl9.9kM5n-OZ7xTih4x-iVOeiH9uZtt3fBvcnOVMSiDfDjM",
+      "tipo": "seminari",
+      "sort_order": 30,
+      "created_at": "2026-07-07T11:51:44.693125+00:00",
+      "updated_at": "2026-07-16T07:34:40.828535+00:00",
+      "iscrizione_url": null,
+      "iscrizione_label": "PRENOTA IL TUO POSTO"
+    }
+  ],
+  "bandi": [
+    {
+      "id": "3798312b-235e-46dd-93ed-17cf7dab8ea7",
+      "title": "Bando Mobilità Erasmus+ 2026/2027",
+      "description": "Bando annuale per la partecipazione al programma Erasmus+ — anno accademico 2026/2027.",
+      "category": "erasmus_bando",
+      "pdf_url": null,
+      "pdf_path": null,
+      "pdf_filename": null,
+      "published_at": "2026-01-15",
+      "sort_order": 10,
+      "active": true,
+      "created_at": "2026-06-20T19:11:46.442792+00:00",
+      "updated_at": "2026-07-30T07:05:22.086767+00:00"
+    },
+    {
+      "id": "d2bc4f4e-c725-494f-8200-fa315d114a03",
+      "title": "Richiesta certificati",
+      "description": "Modulo per la richiesta di certificati di iscrizione, frequenza e laurea.",
+      "category": "modulistica",
+      "pdf_url": null,
+      "pdf_path": null,
+      "pdf_filename": null,
+      "published_at": "2025-09-01",
+      "sort_order": 50,
+      "active": true,
+      "created_at": "2026-06-20T19:11:46.442792+00:00",
+      "updated_at": "2026-06-20T19:11:46.442792+00:00"
+    },
+    {
+      "id": "abc81602-95ed-4807-97f6-c8307dcca927",
+      "title": "Certificate of Stay",
+      "description": "Modello Certificate of Stay per attestare la permanenza presso l'ateneo ospitante.",
+      "category": "erasmus_modulistica",
+      "pdf_url": null,
+      "pdf_path": null,
+      "pdf_filename": null,
+      "published_at": "2025-09-01",
+      "sort_order": 30,
+      "active": true,
+      "created_at": "2026-06-20T19:11:46.442792+00:00",
+      "updated_at": "2026-07-30T07:05:22.086767+00:00"
+    },
+    {
+      "id": "1f413113-9d6e-4e0c-b1b7-d833977ed39d",
+      "title": "Online Learning Agreement (OLA)",
+      "description": "Modello di Learning Agreement online per la mobilità Erasmus+.",
+      "category": "erasmus_modulistica",
+      "pdf_url": null,
+      "pdf_path": null,
+      "pdf_filename": null,
+      "published_at": "2025-09-01",
+      "sort_order": 10,
+      "active": true,
+      "created_at": "2026-06-20T19:11:46.442792+00:00",
+      "updated_at": "2026-07-30T07:05:22.086767+00:00"
+    },
+    {
+      "id": "fc9ed6e4-2696-42e6-962f-406467dbefe4",
+      "title": "Transcript of Records",
+      "description": "Modello Transcript of Records per il riconoscimento degli esami sostenuti all'estero.",
+      "category": "erasmus_modulistica",
+      "pdf_url": null,
+      "pdf_path": null,
+      "pdf_filename": null,
+      "published_at": "2025-09-01",
+      "sort_order": 20,
+      "active": true,
+      "created_at": "2026-06-20T19:11:46.442792+00:00",
+      "updated_at": "2026-07-30T07:05:22.086767+00:00"
+    },
+    {
+      "id": "a73f4212-5d0c-4989-a6de-7114bd321677",
+      "title": "Modulo iscrizione esami",
+      "description": "Modulo per l'iscrizione agli appelli d'esame.",
+      "category": "modulistica",
+      "pdf_url": null,
+      "pdf_path": null,
+      "pdf_filename": null,
+      "published_at": "2025-09-01",
+      "sort_order": 40,
+      "active": true,
+      "created_at": "2026-06-20T19:11:46.442792+00:00",
+      "updated_at": "2026-06-20T19:11:46.442792+00:00"
+    },
+    {
+      "id": "df4392b2-4de7-435a-bccb-71b6efb21e91",
+      "title": "Regolamento didattico",
+      "description": "Regolamento didattico dei corsi di studio.",
+      "category": "atto",
+      "pdf_url": null,
+      "pdf_path": null,
+      "pdf_filename": null,
+      "published_at": "2024-09-01",
+      "sort_order": 20,
+      "active": true,
+      "created_at": "2026-06-20T19:11:46.442792+00:00",
+      "updated_at": "2026-06-20T19:11:46.442792+00:00"
+    },
+    {
+      "id": "f0077816-e8fe-4661-b3ae-7127610f37c8",
+      "title": "Carta dei servizi",
+      "description": "Carta dei servizi offerti agli studenti.",
+      "category": "atto",
+      "pdf_url": null,
+      "pdf_path": null,
+      "pdf_filename": null,
+      "published_at": "2024-09-01",
+      "sort_order": 40,
+      "active": true,
+      "created_at": "2026-06-20T19:11:46.442792+00:00",
+      "updated_at": "2026-06-20T19:11:46.442792+00:00"
+    },
+    {
+      "id": "ada6a6f2-d395-4120-8a7a-fbbc6baec1f7",
+      "title": "Statuto SSML Gregorio VII",
+      "description": "Statuto ufficiale della Scuola Superiore per Mediatori Linguistici Gregorio VII.",
+      "category": "atto",
+      "pdf_url": null,
+      "pdf_path": null,
+      "pdf_filename": null,
+      "published_at": "2024-01-01",
+      "sort_order": 10,
+      "active": true,
+      "created_at": "2026-06-20T19:11:46.442792+00:00",
+      "updated_at": "2026-06-20T19:11:46.442792+00:00"
+    },
+    {
+      "id": "cc6c97b6-fef3-48af-8a00-203dfe73f801",
+      "title": "Codice etico",
+      "description": "Codice etico e di comportamento della Scuola.",
+      "category": "atto",
+      "pdf_url": null,
+      "pdf_path": null,
+      "pdf_filename": null,
+      "published_at": "2024-01-01",
+      "sort_order": 30,
+      "active": true,
+      "created_at": "2026-06-20T19:11:46.442792+00:00",
+      "updated_at": "2026-06-20T19:11:46.442792+00:00"
+    },
+    {
+      "id": "9fc72ea9-aa14-4f3b-9f89-4d457299ea04",
+      "title": "Erasmus Policy Statement (EPS) 2021-2027",
+      "description": "Dichiarazione di politica Erasmus della SSML Gregorio VII per il settennio 2021-2027.",
+      "category": "erasmus_bando",
+      "pdf_url": null,
+      "pdf_path": null,
+      "pdf_filename": null,
+      "published_at": "2021-03-01",
+      "sort_order": 20,
+      "active": true,
+      "created_at": "2026-06-20T19:11:46.442792+00:00",
+      "updated_at": "2026-07-30T07:05:22.086767+00:00"
+    },
+    {
+      "id": "6134ede6-4581-4109-b925-5462c3bb845c",
+      "title": "ECHE — Erasmus Charter for Higher Education",
+      "description": "Carta Erasmus per l'Istruzione Superiore rilasciata dalla Commissione Europea.",
+      "category": "erasmus_bando",
+      "pdf_url": "https://wyyfchgdavhkoedyeepb.supabase.co/storage/v1/object/sign/media/1782900185266-o1yz3q.pdf?token=eyJraWQiOiJzdG9yYWdlLXVybC1zaWduaW5nLWtleV82MTdkMmJkNS1iNjc2LTQ4YjAtODk2NC01MDczMDc0OTg0NjciLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJtZWRpYS8xNzgyOTAwMTg1MjY2LW8xeXozcS5wZGYiLCJzY29wZSI6ImRvd25sb2FkIiwiaWF0IjoxNzgyOTAwMTg2LCJleHAiOjIwOTgyNjAxODZ9.e0qG-Kt9sHkEbIvVhannSut_rjxIMYzLxx6Sh6MHQkM",
+      "pdf_path": "1782900185266-o1yz3q.pdf",
+      "pdf_filename": "SSML Gregorio VII  ECHE-LP-2020.pdf",
+      "published_at": "2021-03-01",
+      "sort_order": 30,
+      "active": true,
+      "created_at": "2026-06-20T19:11:46.442792+00:00",
+      "updated_at": "2026-07-30T07:05:22.086767+00:00"
+    }
+  ],
+  "siteSettings": [
+    {
+      "key": "theme",
+      "value": {
+        "brandSoft": "#dae5ff"
+      }
+    },
+    {
+      "key": "logo_url",
+      "value": "https://wyyfchgdavhkoedyeepb.supabase.co/storage/v1/object/sign/media/1784022799696-6xjd4x.jpeg?token=eyJraWQiOiJzdG9yYWdlLXVybC1zaWduaW5nLWtleV82MTdkMmJkNS1iNjc2LTQ4YjAtODk2NC01MDczMDc0OTg0NjciLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJtZWRpYS8xNzg0MDIyNzk5Njk2LTZ4amQ0eC5qcGVnIiwic2NvcGUiOiJkb3dubG9hZCIsImlhdCI6MTc4NDAyMjc5OSwiZXhwIjoyMDk5MzgyNzk5fQ.ZLc-tncbk79O6ChbCxT6A3UcaG_SKTuk_392mMHA1Qc"
+    },
+    {
+      "key": "favicon_url",
+      "value": "https://wyyfchgdavhkoedyeepb.supabase.co/storage/v1/object/sign/media/1784022799696-6xjd4x.jpeg?token=eyJraWQiOiJzdG9yYWdlLXVybC1zaWduaW5nLWtleV82MTdkMmJkNS1iNjc2LTQ4YjAtODk2NC01MDczMDc0OTg0NjciLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJtZWRpYS8xNzg0MDIyNzk5Njk2LTZ4amQ0eC5qcGVnIiwic2NvcGUiOiJkb3dubG9hZCIsImlhdCI6MTc4NDAyMjc5OSwiZXhwIjoyMDk5MzgyNzk5fQ.ZLc-tncbk79O6ChbCxT6A3UcaG_SKTuk_392mMHA1Qc"
+    }
+  ],
+  "pages": [
+    {
+      "slug": "offerta-formativa",
+      "sections": {}
+    },
+    {
+      "slug": "magistrale",
+      "sections": {
+        "kh_eyebrow": "KNOWHOW"
+      }
+    },
+    {
+      "slug": "convenzioni",
+      "sections": {}
+    },
+    {
+      "slug": "info-utili",
+      "sections": {}
+    },
+    {
+      "slug": "master_doppiaggio",
+      "sections": {
+        "hero_title_1": "Adattamento e Traduzione per il",
+        "stage_eyebrow": "TIROCINIO"
+      }
+    },
+    {
+      "slug": "tirocini",
+      "sections": {
+        "s1_text": "L'Istituto Universitario Gregorio VII attiva ogni anno numerose convenzioni con Istituzioni, aziende, Enti e Organizzazioni in Italia e all'estero. I tirocini sono parte integrante del percorso formativo e contribuiscono in modo decisivo all'inserimento dei nostri laureati nel mondo del lavoro.",
+        "s3_title": "Lega del Mondo Islamico",
+        "s3_eyebrow": "COLLABORAZIONE INTERNAZIONALE",
+        "hero_eyebrow": "PONTE VERSO IL LAVORO",
+        "convenzioni_json": "[\"Ministero del Turismo\",\"Ministero dell'Interno — Polizia di Stato\",\"Roma Capitale\",\"Ambasciata dell'Ecuador\",\"Accademia d'Egitto\",\"Confassociazioni\",\"CPIA 3 Roma\",\"CPIA 1 Roma\",\"Federterme\",\"ACSI — Ente di Promozione Sportiva\",\"Federazione Italiana Nuoto\",\"Federazione Italiana Rugby\",\"Federazione Italiana Pentathlon\",\"Globart S.r.l.\",\"Italia Asean\",\"Language Academy\",\"Temple University\",\"Rome Business School\",\"British School International S.r.l.\",\"Centro Studi Americani\",\"KIM ETS\",\"CPIA 4 Roma\",\"Esercito Italiano\"]"
+      }
+    },
+    {
+      "slug": "offerta",
+      "sections": {
+        "master_img": "https://wyyfchgdavhkoedyeepb.supabase.co/storage/v1/object/sign/media/1787741558009-2bfs58.jpg?token=eyJraWQiOiI2MTdkMmJkNS1iNjc2LTQ4YjAtODk2NC01MDczMDc0OTg0NjciLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJtZWRpYS8xNzg3NzQxNTU4MDA5LTJiZnM1OC5qcGciLCJzY29wZSI6ImRvd25sb2FkIiwiaWF0IjoxNzg3NzQxMzg1LCJleHAiOjIxMDMxMDEzODV9.KDCnk8g78JZzij7VhL4HKDqLGSTwx6bnhDtxiyxzhGo",
+        "hero_title_1": "Tre livelli di formazione. Una stessa esigenza di",
+        "hero_title_2": " eccellenza",
+        "triennale_img": "https://wyyfchgdavhkoedyeepb.supabase.co/storage/v1/object/sign/media/1787740997929-wnze75.jpg?token=eyJraWQiOiI2MTdkMmJkNS1iNjc2LTQ4YjAtODk2NC01MDczMDc0OTg0NjciLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJtZWRpYS8xNzg3NzQwOTk3OTI5LXduemU3NS5qcGciLCJzY29wZSI6ImRvd25sb2FkIiwiaWF0IjoxNzg3NzQwODIzLCJleHAiOjIxMDMxMDA4MjN9.j1U1CJyTdT3ATIeITbt0hDhCDzjHWmpqpK5AshujVa8",
+        "magistrale_img": "https://wyyfchgdavhkoedyeepb.supabase.co/storage/v1/object/sign/media/1784110658111-yxz8is.png?token=eyJraWQiOiJzdG9yYWdlLXVybC1zaWduaW5nLWtleV82MTdkMmJkNS1iNjc2LTQ4YjAtODk2NC01MDczMDc0OTg0NjciLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJtZWRpYS8xNzg0MTEwNjU4MTExLXl4ejhpcy5wbmciLCJzY29wZSI6ImRvd25sb2FkIiwiaWF0IjoxNzg0MTEwNDg5LCJleHAiOjIwOTk0NzA0ODl9.SQpE8xbBRKfreHknBd7QwXaBj1DSFrdGwxiBBBtIfHM",
+        "certificazioni_img": "https://wyyfchgdavhkoedyeepb.supabase.co/storage/v1/object/sign/media/1784104737021-jbi9fv.png?token=eyJraWQiOiJzdG9yYWdlLXVybC1zaWduaW5nLWtleV82MTdkMmJkNS1iNjc2LTQ4YjAtODk2NC01MDczMDc0OTg0NjciLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJtZWRpYS8xNzg0MTA0NzM3MDIxLWpiaTlmdi5wbmciLCJzY29wZSI6ImRvd25sb2FkIiwiaWF0IjoxNzg0MTA0NTY4LCJleHAiOjIwOTk0NjQ1Njh9.W1gf3kJQedbkL5y-m8EkbWx8Dp77wY26MRcRcfSEIts"
+      }
+    },
+    {
+      "slug": "docenti",
+      "sections": {
+        "intl_title": "INTERNATIONAL RELATIONS AND MEDIATION STUDIES",
+        "sport_title": "SPORT MANAGEMENT",
+        "INTERNATIONAL TOURISM AND HOSPITALITY MANAGEMENT": "INTERNATIONAL TOURISM AND HOSPITALITY MANAGEMENT"
+      }
+    },
+    {
+      "slug": "eventi",
+      "sections": {
+        "hero_title": "La Gregorio VII che vive. Eventi, talk e seminari.",
+        "hero_subtitle": "Una rassegna di incontri, dibattiti, lectio magistralis e giornate aperte per vivere in prima persona la realtà accademica.",
+        "seminari_title": "Seminari / Masterclass",
+        "openday_eyebrow": "EVENTI"
+      }
+    },
+    {
+      "slug": "info_utili",
+      "sections": {
+        "cont_hours": "I nostri responsabili e tutor sono a disposizione dal lunedì al venerdì, dalle 08:30 alle 18:00.",
+        "cont_email_value": "orientamento@gregoriosettimo.eu",
+        "cont_orari_value": "Lun–Ven · 08:30–18:00"
+      }
+    },
+    {
+      "slug": "contatti",
+      "sections": {
+        "contact_tel_value": "",
+        "contact_sede_value": "Via Stanislao Mancini, 2 — Quartiere Flaminio, Roma",
+        "contact_email_label": "EMAIL",
+        "contact_email_value": "orientamento@gregoriosettimo.eu",
+        "contact_orari_value": "Lun–Ven · 08:30–18:00"
+      }
+    },
+    {
+      "slug": "home",
+      "sections": {
+        "stat_2_l": "LINGUE EUROPEE ED EXTRAEUROPEE",
+        "hero_image": "https://wyyfchgdavhkoedyeepb.supabase.co/storage/v1/object/sign/media/1784646260212-43r4xw.png?token=eyJraWQiOiJzdG9yYWdlLXVybC1zaWduaW5nLWtleV82MTdkMmJkNS1iNjc2LTQ4YjAtODk2NC01MDczMDc0OTg0NjciLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJtZWRpYS8xNzg0NjQ2MjYwMjEyLTQzcjR4dy5wbmciLCJzY29wZSI6ImRvd25sb2FkIiwiaWF0IjoxNzg0NjQ2MTA1LCJleHAiOjIxMDAwMDYxMDV9.ZBKw3NadBltW5sEibnyF4fY4HUbcJQcl0hFZgEj-t6Y",
+        "corso_0_img": "https://wyyfchgdavhkoedyeepb.supabase.co/storage/v1/object/sign/media/1787663985476-6976f9.jpg?token=eyJraWQiOiI2MTdkMmJkNS1iNjc2LTQ4YjAtODk2NC01MDczMDc0OTg0NjciLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJtZWRpYS8xNzg3NjYzOTg1NDc2LTY5NzZmOS5qcGciLCJzY29wZSI6ImRvd25sb2FkIiwiaWF0IjoxNzg3NjYzODExLCJleHAiOjIxMDMwMjM4MTF9.FfBMBWROy6gErmsWVZ6JEzTvAFMKfVdqaOdP_hMH0mw",
+        "corso_1_img": "https://wyyfchgdavhkoedyeepb.supabase.co/storage/v1/object/sign/media/1787735374196-eug81l.jpg?token=eyJraWQiOiI2MTdkMmJkNS1iNjc2LTQ4YjAtODk2NC01MDczMDc0OTg0NjciLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJtZWRpYS8xNzg3NzM1Mzc0MTk2LWV1ZzgxbC5qcGciLCJzY29wZSI6ImRvd25sb2FkIiwiaWF0IjoxNzg3NzM1MTk5LCJleHAiOjIxMDMwOTUxOTl9.XRtXvSCacD5l007AHDl223_hqMBcCc9bUkFmoEUYxm0",
+        "corso_2_img": "https://wyyfchgdavhkoedyeepb.supabase.co/storage/v1/object/sign/media/1787663973753-lxg5zu.jpg?token=eyJraWQiOiI2MTdkMmJkNS1iNjc2LTQ4YjAtODk2NC01MDczMDc0OTg0NjciLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJtZWRpYS8xNzg3NjYzOTczNzUzLWx4ZzV6dS5qcGciLCJzY29wZSI6ImRvd25sb2FkIiwiaWF0IjoxNzg3NjYzNzk5LCJleHAiOjIxMDMwMjM3OTl9.DapUG9sEODq4hedIY_CzRcAjjMwFQg7RhcB_RO8FAno",
+        "corso_3_img": "https://wyyfchgdavhkoedyeepb.supabase.co/storage/v1/object/sign/media/1784646491473-j0kcjh.png?token=eyJraWQiOiJzdG9yYWdlLXVybC1zaWduaW5nLWtleV82MTdkMmJkNS1iNjc2LTQ4YjAtODk2NC01MDczMDc0OTg0NjciLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJtZWRpYS8xNzg0NjQ2NDkxNDczLWowa2NqaC5wbmciLCJzY29wZSI6ImRvd25sb2FkIiwiaWF0IjoxNzg0NjQ2MzI1LCJleHAiOjIxMDAwMDYzMjV9.eyK0Tc45c5UufrvOaeX7LMqNUkTFsHW1D7UR8Df04nU",
+        "erasmus_img": "https://wyyfchgdavhkoedyeepb.supabase.co/storage/v1/object/sign/media/1784646167292-ucq46f.jpg?token=eyJraWQiOiJzdG9yYWdlLXVybC1zaWduaW5nLWtleV82MTdkMmJkNS1iNjc2LTQ4YjAtODk2NC01MDczMDc0OTg0NjciLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJtZWRpYS8xNzg0NjQ2MTY3MjkyLXVjcTQ2Zi5qcGciLCJzY29wZSI6ImRvd25sb2FkIiwiaWF0IjoxNzg0NjQ2MDIyLCJleHAiOjIxMDAwMDYwMjJ9.u88snx_8aWWfiPLWTS8E8UVZDdW0jIxZKikT0pdLdaY",
+        "geo_eyebrow": "CORSO DI ALTA FORMAZIONE",
+        "hero_eyebrow": "ROMA · DAL 1986 · RICONOSCIUTA DAL MUR",
+        "tirocini_img": "https://wyyfchgdavhkoedyeepb.supabase.co/storage/v1/object/sign/media/1784209162401-mo1fav.jpg?token=eyJraWQiOiJzdG9yYWdlLXVybC1zaWduaW5nLWtleV82MTdkMmJkNS1iNjc2LTQ4YjAtODk2NC01MDczMDc0OTg0NjciLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJtZWRpYS8xNzg0MjA5MTYyNDAxLW1vMWZhdi5qcGciLCJzY29wZSI6ImRvd25sb2FkIiwiaWF0IjoxNzg0MjA4OTkzLCJleHAiOjIwOTk1Njg5OTN9.LFwSpYBYbdMQB091PYkIWTXYpQPtWL5QG06vMIpZCRA",
+        "offerta_eyebrow": "OFFERTA FORMATIVA",
+        "cta_primary_href": "/offerta-formativa"
+      }
+    },
+    {
+      "slug": "orientamento",
+      "sections": {
+        "s2_text": "I nostri responsabili di orientamento sono a disposizione tutti i giorni, dal lunedì al venerdì su appuntamento, per un incontro personalizzato — in presenza o online — durante il quale potrai approfondire i percorsi accademici e trovare risposta ad ogni tuo quesito.",
+        "s2_item_0": "Specificità e piani di studio delle specializzazioni",
+        "s2_item_1": "Assistenza nella scelta di lingue e indirizzi",
+        "hero_title": "Scegli con consapevolezza. Tre modi per conoscerci.",
+        "s2_eyebrow": "02 — COLLOQUIO INDIVIDUALE",
+        "s2_box_title": "Perchè partecipare?",
+        "openday_0_ora": "15 SETTEMBRE 2026 - 15:30",
+        "openday_1_ora": "16 SETTEMBRE 2026 - 15:30",
+        "openday_2_ora": "14 SETTEMBRE 2026 - 17:00",
+        "openday_3_cta": "Chiedi quando",
+        "openday_3_ora": "work in progress",
+        "openday_0_data": "Open Day Triennale",
+        "openday_0_link": "https://forms.gle/G3dR8uWy341qn8pG9",
+        "openday_1_data": "Open Day Magistrale",
+        "openday_1_link": "https://forms.gle/GUh9ymtWEjMZENUZ7",
+        "openday_2_data": "Open Day Master Fashion",
+        "openday_2_link": "https://internationalluxuryacademy.com/open-day",
+        "openday_3_data": "NEXT >",
+        "openday_0_luogo": "Sede di Via Mancini, Roma - Online",
+        "openday_1_luogo": "Sede di Via Mancini, Roma - Online",
+        "openday_2_luogo": "Sede di Via Mancini, Roma - Online",
+        "openday_3_luogo": "Sede di Via Mancini, Roma - Online"
+      }
+    },
+    {
+      "slug": "chi-siamo",
+      "sections": {
+        "tappa_2_t": "EQUIPOLLENZA UNIVERSITARIA",
+        "tappa_5_t": "LOGOS",
+        "dove_image": "https://wyyfchgdavhkoedyeepb.supabase.co/storage/v1/object/sign/media/1784104493014-bkita1.jpg?token=eyJraWQiOiJzdG9yYWdlLXVybC1zaWduaW5nLWtleV82MTdkMmJkNS1iNjc2LTQ4YjAtODk2NC01MDczMDc0OTg0NjciLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJtZWRpYS8xNzg0MTA0NDkzMDE0LWJraXRhMS5qcGciLCJzY29wZSI6ImRvd25sb2FkIiwiaWF0IjoxNzg0MTA0MzI0LCJleHAiOjIwOTk0NjQzMjR9.w1GcpcUNxDsRMFd-BCittddUEnI1zKgtH9XMzOBrW_Q",
+        "org_2_nome": "Federico Alfani",
+        "storia_sub": "Quarant'anni di formazione universitaria d'eccellenza, costruita anno dopo anno attorno alle esigenze degli studenti e del mondo del lavoro.",
+        "hero_eyebrow": "L'UNIVERSITÀ",
+        "storia_title": "Dal 1986, una storia di crescita continua.",
+        "mission_eyebrow": "IDENTITÀ",
+        "organigramma_json": "[{\"ruolo\":\"Direzione\",\"nome\":\"Silvia D'Annibale\",\"email\":\"direzionessml@gregoriosettimo.eu\"},{\"ruolo\":\"Responsabile Didattica\",\"nome\":\"Barbara Centra\",\"email\":\"segreteriadidattica@gregoriosettimo.eu\"},{\"ruolo\":\"Amministrazione\",\"nome\":\"Federico Alfani\\n\",\"email\":\"assistenza@gregoriosettimo.eu\"},{\"ruolo\":\"amministrazione\",\"nome\":\"Andrea Cuneghi\",\"email\":\"amministrazionessml@gregoriosettimo.eu\"},{\"ruolo\":\"Responsabile Orientamento\",\"nome\":\"Eleonora Tocci\",\"email\":\"orientamento@gregoriosettimo.eu\"},{\"ruolo\":\"Responsabile Comunicazione\",\"nome\":\"Matteo Cicerano\",\"email\":\"cicerano.matteo@gregoriosettimo.eu\"},{\"ruolo\":\"Responsabile Erasmus\",\"nome\":\"Cinzia Pierantonelli\",\"email\":\"pierantonelli@gregoriosettimo.eu \"}]",
+        "storia_tappe_json": "[{\"anno\":\"1986\",\"t\":\"Fondazione\",\"d\":\"Nasce a Roma la prima Scuola Superiore per Interpreti e Traduttori, la Gregorio VII.\"},{\"anno\":\"2003\",\"t\":\"Triennale L-12\",\"d\":\"La GREGORIO VII diventa Istituto ad Ordinamento Universitario con introduzione della Laurea Triennale L-12.\"},{\"anno\":\"2010\",\"t\":\"Master Doppiaggio\",\"d\":\"Nasce il Master in Adattamento e Traduzione per il Doppiaggio Cine-televisivo.\"},{\"anno\":\"2018\",\"t\":\"Magistrale LM-94\",\"d\":\"Attivazione del ciclo Magistrale LM-94 — Interpretariato di Conferenza e Traduzione Specialistica.\"},{\"anno\":\"2025\",\"t\":\"Logos\",\"d\":\"La Gregorio VII entra a far parte del Network Universitario nazionale Logos New Educational.\"}]",
+        "mission_gallery_json": "[\"https://wyyfchgdavhkoedyeepb.supabase.co/storage/v1/object/sign/media/1784110170788-p5pr6a.jpeg?token=eyJraWQiOiJzdG9yYWdlLXVybC1zaWduaW5nLWtleV82MTdkMmJkNS1iNjc2LTQ4YjAtODk2NC01MDczMDc0OTg0NjciLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJtZWRpYS8xNzg0MTEwMTcwNzg4LXA1cHI2YS5qcGVnIiwic2NvcGUiOiJkb3dubG9hZCIsImlhdCI6MTc4NDExMDAwMSwiZXhwIjoyMDk5NDcwMDAxfQ.CPz-u2GWFEbn8-1LcN_TqG0jxuvvKIBsjpZqpCUqw78\",\"https://wyyfchgdavhkoedyeepb.supabase.co/storage/v1/object/sign/media/1784110321710-wmfp4w.png?token=eyJraWQiOiJzdG9yYWdlLXVybC1zaWduaW5nLWtleV82MTdkMmJkNS1iNjc2LTQ4YjAtODk2NC01MDczMDc0OTg0NjciLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJtZWRpYS8xNzg0MTEwMzIxNzEwLXdtZnA0dy5wbmciLCJzY29wZSI6ImRvd25sb2FkIiwiaWF0IjoxNzg0MTEwMTUzLCJleHAiOjIwOTk0NzAxNTN9.z8V6YzjBA0HcTuTDA3elPc2DPzwO_R1bTKzIeGUhdK8\",\"https://wyyfchgdavhkoedyeepb.supabase.co/storage/v1/object/sign/media/1784110337548-tjn9gp.png?token=eyJraWQiOiJzdG9yYWdlLXVybC1zaWduaW5nLWtleV82MTdkMmJkNS1iNjc2LTQ4YjAtODk2NC01MDczMDc0OTg0NjciLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJtZWRpYS8xNzg0MTEwMzM3NTQ4LXRqbjlncC5wbmciLCJzY29wZSI6ImRvd25sb2FkIiwiaWF0IjoxNzg0MTEwMTY4LCJleHAiOjIwOTk0NzAxNjh9.eRlyyXVUUJMfU77jczwvr1TJTVL_LKH9HEOqEhlhAOI\",\"https://wyyfchgdavhkoedyeepb.supabase.co/storage/v1/object/sign/media/1784110435044-3nblte.png?token=eyJraWQiOiJzdG9yYWdlLXVybC1zaWduaW5nLWtleV82MTdkMmJkNS1iNjc2LTQ4YjAtODk2NC01MDczMDc0OTg0NjciLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJtZWRpYS8xNzg0MTEwNDM1MDQ0LTNuYmx0ZS5wbmciLCJzY29wZSI6ImRvd25sb2FkIiwiaWF0IjoxNzg0MTEwMjY2LCJleHAiOjIwOTk0NzAyNjZ9.KSv0bFGEAMCM8tHqHqofgYAp6i3Bw4U1eaPVnBcQ5Hk\",\"https://wyyfchgdavhkoedyeepb.supabase.co/storage/v1/object/sign/media/1784110547820-bsr3lc.jpg?token=eyJraWQiOiJzdG9yYWdlLXVybC1zaWduaW5nLWtleV82MTdkMmJkNS1iNjc2LTQ4YjAtODk2NC01MDczMDc0OTg0NjciLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJtZWRpYS8xNzg0MTEwNTQ3ODIwLWJzcjNsYy5qcGciLCJzY29wZSI6ImRvd25sb2FkIiwiaWF0IjoxNzg0MTEwMzc5LCJleHAiOjIwOTk0NzAzNzl9.hnTyBW_N8qf__b2vsbXx92YQDFpfDMOC15RcZr993iE\",\"https://wyyfchgdavhkoedyeepb.supabase.co/storage/v1/object/sign/media/1784110658111-yxz8is.png?token=eyJraWQiOiJzdG9yYWdlLXVybC1zaWduaW5nLWtleV82MTdkMmJkNS1iNjc2LTQ4YjAtODk2NC01MDczMDc0OTg0NjciLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJtZWRpYS8xNzg0MTEwNjU4MTExLXl4ejhpcy5wbmciLCJzY29wZSI6ImRvd25sb2FkIiwiaWF0IjoxNzg0MTEwNDg5LCJleHAiOjIwOTk0NzA0ODl9.SQpE8xbBRKfreHknBd7QwXaBj1DSFrdGwxiBBBtIfHM\"]"
+      }
+    },
+    {
+      "slug": "_header",
+      "sections": {
+        "topbar_email": "segreteriadidattica@gregoriosettimo.eu",
+        "topbar_phone": "(+39) 06 63.90.300 anche Whatsapp"
+      }
+    },
+    {
+      "slug": "internazionale",
+      "sections": {
+        "hero_title": "Studia, viaggia, lavora all'estero con la Gregorio VII.",
+        "acc_eyebrow": "ACCORDI INTERISTITUZIONALI",
+        "acc_paese_0": "ROMANIA",
+        "acc_paese_1": "POLONIA",
+        "acc_paese_2": "LETTONIA",
+        "acc_paese_3": "SPAGNA",
+        "acc_paese_4": "CIPRO",
+        "acc_paese_5": "IRLANDA",
+        "acc_paese_6": "GERMANIA",
+        "acc_paese_7": "TURCHIA",
+        "acc_paese_8": "CROAZIA",
+        "acc_paese_9": "UNGHERIA",
+        "doc_eyebrow": "DOCUMENTAZIONE UFFICIALE",
+        "mob_eyebrow": "TIPOLOGIE DI MOBILITÀ",
+        "ola_eyebrow": "ONLINE LEARNING AGREEMENT (OLA)",
+        "acc_paese_10": "PORTOGALLO",
+        "acc_paese_11": "AUSTRIA",
+        "acc_paese_12": "FRANCIA",
+        "acc_paese_13": "GRECIA",
+        "eche_eyebrow": "ECHE & ERASMUS POLICY STATEMENT",
+        "hero_eyebrow": "ERASMUS+",
+        "info_eyebrow": "IL PROGRAMMA",
+        "resp_eyebrow": "RESPONSABILE ERASMUS",
+        "paesi_eyebrow": "PAESI ADERENTI AL PROGRAMMA ERASMUS+",
+        "benefici_title": "PARTECIPANDO AL PROGRAMMA ERASMUS GLI STUDENTI:",
+        "ola_card_eyebrow": "ACCEDI ALLA PIATTAFORMA",
+        "mob_studio_durata": "TESI: 3 MESI · STUDIO: 1–2 SEMESTRI",
+        "mob_traineeship_durata": "DA 2 A 12 MESI",
+        "mob_breve_studio_durata": "DA 5 A 30 GIORNI",
+        "mob_breve_tirocinio_durata": "DA 5 A 30 GIORNI"
+      }
+    }
+  ]
+}

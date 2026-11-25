@@ -1,0 +1,201 @@
+@import "tailwindcss" source(none);
+@source "../src";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-brand: var(--brand);
+  --color-brand-foreground: var(--brand-foreground);
+  --color-brand-deep: var(--brand-deep);
+  --color-brand-soft: var(--brand-soft);
+  --color-gold: var(--gold);
+  --font-display: "Cormorant Garamond", Georgia, serif;
+  --font-serif: "Source Serif 4", Georgia, serif;
+  --font-sans: "Inter", system-ui, sans-serif;
+}
+
+:root {
+  --radius: 0.25rem;
+  --background: oklch(1 0 0);
+  --foreground: oklch(0.18 0.04 255);
+  --card: oklch(1 0 0);
+  --card-foreground: oklch(0.18 0.04 255);
+  --popover: oklch(1 0 0);
+  --popover-foreground: oklch(0.18 0.04 255);
+
+  /* Institutional blue matched to SSML Gregorio VII logo (#163B67) */
+  --brand: oklch(0.30 0.09 255);
+  --brand-foreground: oklch(0.99 0 0);
+  --brand-deep: oklch(0.20 0.07 255);
+  --brand-soft: oklch(0.96 0.02 255);
+  --gold: oklch(0.72 0.13 78);
+
+  --primary: oklch(0.30 0.09 255);
+  --primary-foreground: oklch(0.99 0 0);
+  --secondary: oklch(0.96 0.02 255);
+  --secondary-foreground: oklch(0.20 0.07 255);
+  --muted: oklch(0.97 0.01 255);
+  --muted-foreground: oklch(0.38 0.03 255);
+  --accent: oklch(0.94 0.03 255);
+  --accent-foreground: oklch(0.20 0.07 255);
+  --destructive: oklch(0.55 0.22 27);
+  --destructive-foreground: oklch(0.99 0 0);
+  --border: oklch(0.90 0.02 255);
+  --input: oklch(0.90 0.02 255);
+  --ring: oklch(0.30 0.09 255);
+
+  --chart-1: oklch(0.34 0.13 258);
+  --chart-2: oklch(0.55 0.13 258);
+  --chart-3: oklch(0.72 0.13 78);
+  --chart-4: oklch(0.45 0.10 258);
+  --chart-5: oklch(0.22 0.10 258);
+
+  --sidebar: oklch(0.99 0 0);
+  --sidebar-foreground: oklch(0.18 0.04 255);
+  --sidebar-primary: oklch(0.34 0.13 258);
+  --sidebar-primary-foreground: oklch(0.99 0 0);
+  --sidebar-accent: oklch(0.96 0.02 258);
+  --sidebar-accent-foreground: oklch(0.22 0.10 258);
+  --sidebar-border: oklch(0.90 0.02 258);
+  --sidebar-ring: oklch(0.34 0.13 258);
+}
+
+@layer base {
+  * {
+    border-color: var(--color-border);
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: var(--color-background);
+    color: var(--color-foreground);
+    font-family: var(--font-sans);
+    font-feature-settings: "ss01", "cv11";
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+    font-weight: 500;
+    letter-spacing: -0.015em;
+    line-height: 1.1;
+    color: var(--color-brand-deep);
+    text-wrap: balance;
+  }
+
+  .text-brand-foreground :is(h1, h2, h3, h4),
+  .bg-brand-deep :is(h1, h2, h3, h4),
+  .bg-brand :is(h1, h2, h3, h4) {
+    color: var(--color-brand-foreground);
+  }
+
+  p { text-wrap: pretty; }
+}
+
+@layer components {
+  .container-x {
+    width: 100%;
+    max-width: 80rem;
+    margin-inline: auto;
+    padding-inline: 1.25rem;
+  }
+  @media (min-width: 768px) {
+    .container-x { padding-inline: 2rem; }
+  }
+
+  .eyebrow {
+    font-family: var(--font-sans);
+    font-size: 0.75rem;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    font-weight: 600;
+    color: var(--color-brand);
+  }
+
+  .gold-rule {
+    display: inline-block;
+    width: 2.5rem;
+    height: 2px;
+    background: var(--color-gold);
+    vertical-align: middle;
+    margin-right: 0.75rem;
+  }
+
+  .link-underline {
+    position: relative;
+    transition: color .2s ease;
+  }
+  .link-underline::after {
+    content: "";
+    position: absolute;
+    left: 0; right: 100%;
+    bottom: -2px;
+    height: 1px;
+    background: currentColor;
+    transition: right .25s ease;
+  }
+  .link-underline:hover::after { right: 0; }
+}
+
+@keyframes marquee {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+.animate-marquee {
+  animation: marquee 45s linear infinite;
+  will-change: transform;
+}
+@media (max-width: 768px) {
+  .animate-marquee { animation-duration: 30s; }
+}
+.animate-marquee:hover { animation-play-state: paused; }
+@media (prefers-reduced-motion: reduce) {
+  .animate-marquee { animation: none; }
+}
+
+
+/* Preserve empty paragraphs (blank lines) authored in the rich text editor */
+.prose p:empty::before,
+.ProseMirror p:empty::before {
+  content: "\00a0";
+  display: inline-block;
+}
+.prose p:empty,
+.ProseMirror p:empty {
+  min-height: 1em;
+}
+/* Preserve consecutive spaces typed by the author */
+.prose p,
+.ProseMirror p {
+  white-space: pre-wrap;
+}
+
+/* Mobile: prevent horizontal overflow site-wide */
+html, body { overflow-x: hidden; max-width: 100vw; }

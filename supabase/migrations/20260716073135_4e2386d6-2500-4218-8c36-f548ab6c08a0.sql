@@ -1,0 +1,1 @@
+ALTER TABLE public.eventi ADD COLUMN IF NOT EXISTS iscrizione_url text, ADD COLUMN IF NOT EXISTS iscrizione_label text;

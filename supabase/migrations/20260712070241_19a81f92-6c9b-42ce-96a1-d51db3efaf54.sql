@@ -1,0 +1,1 @@
+ALTER TABLE public.courses ADD COLUMN IF NOT EXISTS tirocinio_eyebrow text, ADD COLUMN IF NOT EXISTS tirocinio_badge text, ADD COLUMN IF NOT EXISTS cta_eyebrow text, ADD COLUMN IF NOT EXISTS cta_title text, ADD COLUMN IF NOT EXISTS cta_text text;
