@@ -9,6 +9,7 @@ import { useQueryClient } from "@tanstack/react-query";
 import { readCacheFresh, writeCache, snapshotPages, setCmsForceFresh, ensureCmsVersion } from "@/lib/cmsFallback";
 
 type Sections = Record<string, string>;
+type SaveOptions = { reportErrors?: boolean };
 type PageCache = Record<string, Sections>; // slug -> sections
 
 type Ctx = {
@@ -16,7 +17,7 @@ type Ctx = {
   setEditMode: (b: boolean) => void;
   pages: PageCache;
   get: (slug: string, key: string, fallback: string) => string;
-  save: (slug: string, key: string, value: string) => Promise<void>;
+  save: (slug: string, key: string, value: string, options?: SaveOptions) => Promise<void>;
   saving: boolean;
   savedAt: number | null;
   openMediaPicker: (cb: (url: string) => void) => void;
@@ -90,18 +91,25 @@ export function EditableContentProvider({ children }: { children: ReactNode }) {
     [pages]
   );
 
-  const save = useCallback(async (slug: string, key: string, value: string) => {
+  const save = useCallback(async (slug: string, key: string, value: string, options?: SaveOptions) => {
     setSaving(true);
-    setPages((p) => ({ ...p, [slug]: { ...(p[slug] ?? {}), [key]: value } }));
-    const { data: existing } = await supabase.from("pages").select("id, sections").eq("slug", slug).maybeSingle();
-    const nextSections = { ...((existing?.sections as Sections) ?? {}), [key]: value };
-    if (existing) {
-      await supabase.from("pages").update({ sections: nextSections }).eq("id", existing.id);
-    } else {
-      await supabase.from("pages").insert({ slug, title: slug, sections: nextSections });
+    const applyValue = (p: PageCache) => ({ ...p, [slug]: { ...(p[slug] ?? {}), [key]: value } });
+    if (!options?.reportErrors) setPages(applyValue);
+    try {
+      const { data: existing, error: readError } = await supabase.from("pages").select("id, sections").eq("slug", slug).maybeSingle();
+      if (readError) throw readError;
+      const nextSections = { ...((existing?.sections as Sections) ?? {}), [key]: value };
+      const { error } = existing
+        ? await supabase.from("pages").update({ sections: nextSections }).eq("id", existing.id)
+        : await supabase.from("pages").insert({ slug, title: slug, sections: nextSections });
+      if (error) throw error;
+      if (options?.reportErrors) setPages(applyValue);
+      setSavedAt(Date.now());
+    } catch {
+      if (options?.reportErrors) throw new Error("Impossibile salvare la modifica nel CMS. Riprova.");
+    } finally {
+      setSaving(false);
     }
-    setSaving(false);
-    setSavedAt(Date.now());
   }, []);
 
   const openMediaPicker = useCallback((cb: (url: string) => void) => {
@@ -133,7 +141,7 @@ export function usePageContent(slug: string) {
   return {
     editMode,
     t: (key: string, fallback: string) => get(slug, key, fallback),
-    set: (key: string, value: string) => save(slug, key, value),
+    set: (key: string, value: string, options?: SaveOptions) => save(slug, key, value, options),
   };
 }
 

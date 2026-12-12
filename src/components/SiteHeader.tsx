@@ -6,13 +6,15 @@ import { Editable } from "@/hooks/useEditableContent";
 import { useSiteSettings } from "@/hooks/useSiteSettings";
 import { LanguageSwitcher } from "@/components/LanguageSwitcher";
 
+import { useLanguage } from "@/hooks/useLanguage";
+
 const SLUG = "_header";
 
 type NavItem = {
   to: string;
   label: string;
   highlight?: boolean;
-  children?: { to: string; label: string; desc?: string }[];
+  children?: { to: string; label: string; desc?: string; en?: string }[];
 };
 
 export const navigation: NavItem[] = [
@@ -35,6 +37,16 @@ export const navigation: NavItem[] = [
       { to: "/offerta-formativa/magistrale", label: "Magistrale LM-94" },
       { to: "/offerta-formativa/master", label: "Master e Alta Formazione" },
       { to: "/offerta-formativa/certificazioni", label: "Certificazioni e altri corsi" },
+    ],
+  },
+  {
+    to: "/iccd",
+    label: "ICCD",
+    children: [
+      { to: "/iccd#chi-siamo", label: "Chi siamo", en: "Who we are" },
+      { to: "/iccd#progetto", label: "Progetto", en: "Project" },
+      { to: "/iccd#mission", label: "Mission", en: "Mission" },
+      { to: "/iccd#comitato-scientifico", label: "Comitato Scientifico", en: "Scientific Committee" },
     ],
   },
   { to: "/tirocini", label: "Tirocini" },
@@ -72,6 +84,7 @@ export const navigation: NavItem[] = [
 ];
 
 export function SiteHeader() {
+  const { lang } = useLanguage();
   const [open, setOpen] = useState(false);
   const [mobileSub, setMobileSub] = useState<string | null>(null);
   const { pathname } = useLocation();
@@ -111,14 +124,14 @@ export function SiteHeader() {
           </div>
         </Link>
 
-        <nav className="hidden lg:flex items-center gap-1">
+        <nav className="hidden lg:flex items-center gap-0 xl:gap-1">
           {navigation.map((n) => {
             const active = pathname === n.to || (n.to !== "/" && pathname.startsWith(n.to));
             return (
               <div key={n.to} className="relative group">
                 <Link
                   to={n.to}
-                  className={`inline-flex items-center gap-1 px-3 py-2 text-sm font-medium tracking-wide transition-colors ${
+                  className={`inline-flex items-center gap-1 px-2 xl:px-3 py-2 text-sm whitespace-nowrap font-medium tracking-wide transition-colors ${
                     n.highlight
                       ? "bg-brand text-brand-foreground hover:bg-brand-deep"
                       : `border-b-2 ${active ? "text-brand border-gold" : "text-foreground/80 border-transparent group-hover:text-brand group-hover:border-brand/30"}`
@@ -128,7 +141,7 @@ export function SiteHeader() {
                   {n.children && <ChevronDown className="h-3 w-3 opacity-60" />}
                 </Link>
                 {n.children && (
-                  <div className="invisible opacity-0 group-hover:visible group-hover:opacity-100 transition-all absolute left-0 top-full pt-1 min-w-[260px] z-50">
+                  <div className="invisible opacity-0 group-hover:visible group-hover:opacity-100 group-focus-within:visible group-focus-within:opacity-100 transition-all absolute left-0 top-full pt-1 min-w-[260px] z-50">
                     <div className="bg-background border border-border shadow-lg py-2">
                       {n.children.map((c) => (
                         <Link
@@ -136,7 +149,7 @@ export function SiteHeader() {
                           to={c.to}
                           className="block px-4 py-2.5 text-sm hover:bg-brand-soft transition-colors border-l-2 border-transparent hover:border-gold"
                         >
-                          <div className="font-medium text-brand-deep">{c.label}</div>
+                          <div className="font-medium text-brand-deep" data-no-translate={c.en ? true : undefined}>{lang === "en" && c.en ? c.en : c.label}</div>
                           {c.desc && <div className="text-xs text-muted-foreground mt-0.5">{c.desc}</div>}
                         </Link>
                       ))}
@@ -173,7 +186,8 @@ export function SiteHeader() {
                     <button
                       onClick={() => setMobileSub(mobileSub === n.to ? null : n.to)}
                       className="p-3"
-                      aria-label="Sottomenu"
+                      aria-label={`Sottomenu ${n.label}`}
+                      aria-expanded={mobileSub === n.to}
                     >
                       <ChevronDown className={`h-4 w-4 transition-transform ${mobileSub === n.to ? "rotate-180" : ""}`} />
                     </button>
@@ -188,7 +202,7 @@ export function SiteHeader() {
                         onClick={() => setOpen(false)}
                         className="py-2 text-sm text-foreground/70 hover:text-brand border-l-2 border-gold/40 pl-3"
                       >
-                        {c.label}
+                        <span data-no-translate={c.en ? true : undefined}>{lang === "en" && c.en ? c.en : c.label}</span>
                       </Link>
                     ))}
                   </div>
