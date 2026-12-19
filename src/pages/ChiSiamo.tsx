@@ -1,14 +1,29 @@
+import { useRef, useState } from "react";
 import { Link } from "react-router-dom";
 import { Helmet } from "react-helmet-async";
 import { Layout } from "@/components/Layout";
-import { ArrowRight, MapPin, Users2, Plus, Trash2, ArrowUp, ArrowDown, ExternalLink } from "lucide-react";
+import { ArrowRight, MapPin, Users2, Plus, Trash2, ArrowUp, ArrowDown, ExternalLink, FileDown } from "lucide-react";
 import hero from "@/assets/hero-campus.jpg";
 import rome from "@/assets/rome.jpg";
 import { Editable, EditableImage, usePageContent, useEditableContent } from "@/hooks/useEditableContent";
 
+import { useAuth } from "@/hooks/useAuth";
+import { uploadMediaFile } from "@/lib/media";
+
 const SLUG = "chi-siamo";
 
-type OrgItem = { ruolo: string; nome: string; email: string };
+type ProfileMedia = { foto?: string | null; cv?: string | null };
+const directorName = "Silvia D'Annibale";
+const directorMedia: ProfileMedia = {
+  foto: "/organigramma/silvia-d-annibale.jpeg",
+  cv: "/organigramma/silvia-d-annibale-curriculum.pdf",
+};
+type OrgItem = {
+  ruolo: string;
+  nome: string;
+  email: string;
+  profili?: Record<string, ProfileMedia>;
+};
 
 const defaultOrganigramma: OrgItem[] = [
   { ruolo: "Direzione", nome: "Silvia D'Annibale", email: "direzionessml@gregoriosettimo.eu" },
@@ -21,6 +36,10 @@ const defaultOrganigramma: OrgItem[] = [
 
 function Organigramma() {
   const { editMode, t, set } = usePageContent(SLUG);
+  const { user } = useAuth();
+  const [busy, setBusy] = useState(false);
+  const [error, setError] = useState("");
+  const active = useRef(false);
   const raw = t("organigramma_json", "");
   let items: OrgItem[] = defaultOrganigramma;
   if (raw) {
@@ -30,10 +49,58 @@ function Organigramma() {
     } catch { /* ignore */ }
   }
 
-  const persist = (next: OrgItem[]) => set("organigramma_json", JSON.stringify(next));
-  const updateField = (i: number, field: keyof OrgItem, value: string) => {
-    persist(items.map((x, idx) => (idx === i ? { ...x, [field]: value } : x)));
+  // CMS values take precedence. An explicit null keeps a removed attachment hidden.
+  items = items.map((item) => item.ruolo === "Direzione" && item.nome.split("\n").some((name) => name.trim() === directorName) ? {
+    ...item,
+    profili: {
+      ...item.profili,
+      [directorName]: { ...directorMedia, ...item.profili?.[directorName] },
+    },
+  } : item);
+
+  async function save(change: () => Promise<OrgItem[]>) {
+    if (active.current) return;
+    active.current = true;
+    setBusy(true);
+    setError("");
+    try {
+      const next = await change();
+      await set("organigramma_json", JSON.stringify(next), { reportErrors: true });
+    } catch (reason) {
+      setError(reason instanceof Error ? reason.message : "Impossibile salvare la modifica.");
+    } finally {
+      active.current = false;
+      setBusy(false);
+    }
+  }
+
+  const persist = (next: OrgItem[]) => void save(async () => next);
+  const updateField = (i: number, field: "ruolo" | "nome" | "email", value: string) => {
+    if (items[i][field] === value) return;
+    persist(items.map((item, index) => {
+      if (index !== i) return item;
+      if (field === "nome" && item.profili && !item.nome.includes("\n") && !value.includes("\n")) {
+        const { [item.nome.trim()]: media, ...profiles } = item.profili;
+        if (media) profiles[value.trim()] = media;
+        return { ...item, nome: value, profili: profiles };
+      }
+      return { ...item, [field]: value };
+    }));
   };
+
+  function updateMedia(i: number, name: string, field: keyof ProfileMedia, file?: File) {
+    void save(async () => {
+      if (file && (field === "cv" ? file.type !== "application/pdf" : !file.type.startsWith("image/"))) {
+        throw new Error(field === "cv" ? "Seleziona un curriculum in formato PDF." : "Seleziona un file immagine.");
+      }
+      const url = file ? (await uploadMediaFile(file, user?.id ?? null)).url : null;
+      return items.map((item, index) => index === i ? {
+        ...item,
+        profili: { ...item.profili, [name]: { ...item.profili?.[name], [field]: url } },
+      } : item);
+    });
+  }
+
   const remove = (i: number) => persist(items.filter((_, idx) => idx !== i));
   const move = (i: number, dir: -1 | 1) => {
     const j = i + dir;
@@ -46,32 +113,78 @@ function Organigramma() {
 
   return (
     <>
+      {editMode && error && <p role="alert" className="mb-4 text-sm text-destructive">{error}</p>}
+      {editMode && busy && <p role="status" className="mb-4 text-sm text-muted-foreground">Salvataggio in corso…</p>}
       <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-px bg-border">
         {items.map((o, i) => (
-          <div key={i} className="relative bg-background p-6 border-t-2 border-gold group">
+          <div key={i} className={`relative bg-background p-6 border-t-2 border-gold group ${o.ruolo === "Direzione" && o.profili?.[directorName]?.foto ? "md:col-span-2" : ""}`}>
             {editMode && (
               <div className="absolute top-2 right-2 z-10 flex gap-1 opacity-0 group-hover:opacity-100 transition-opacity">
-                <button type="button" onClick={() => move(i, -1)} className="bg-background border border-border p-1.5 hover:bg-muted" aria-label="Sposta su"><ArrowUp className="h-3.5 w-3.5" /></button>
-                <button type="button" onClick={() => move(i, 1)} className="bg-background border border-border p-1.5 hover:bg-muted" aria-label="Sposta giù"><ArrowDown className="h-3.5 w-3.5" /></button>
-                <button type="button" onClick={() => { if (confirm("Eliminare questa voce?")) remove(i); }} className="bg-background border border-border p-1.5 hover:bg-destructive hover:text-destructive-foreground" aria-label="Elimina"><Trash2 className="h-3.5 w-3.5" /></button>
+                <button type="button" disabled={busy} onClick={() => move(i, -1)} className="bg-background border border-border p-1.5 hover:bg-muted" aria-label="Sposta su"><ArrowUp className="h-3.5 w-3.5" /></button>
+                <button type="button" disabled={busy} onClick={() => move(i, 1)} className="bg-background border border-border p-1.5 hover:bg-muted" aria-label="Sposta giù"><ArrowDown className="h-3.5 w-3.5" /></button>
+                <button type="button" disabled={busy} onClick={() => { if (confirm("Eliminare questa voce?")) remove(i); }} className="bg-background border border-border p-1.5 hover:bg-destructive hover:text-destructive-foreground" aria-label="Elimina"><Trash2 className="h-3.5 w-3.5" /></button>
               </div>
             )}
             <div
               className="text-xs uppercase tracking-[0.18em] text-brand font-semibold outline-none"
-              contentEditable={editMode}
+              contentEditable={editMode && !busy}
               suppressContentEditableWarning
               onBlur={(e) => editMode && updateField(i, "ruolo", e.currentTarget.textContent || "")}
             >{o.ruolo}</div>
-            <div
-              className="mt-3 font-display text-xl text-brand-deep whitespace-pre-line outline-none"
-              contentEditable={editMode}
-              suppressContentEditableWarning
-              onBlur={(e) => editMode && updateField(i, "nome", e.currentTarget.innerText || "")}
-            >{o.nome}</div>
+            {editMode && (
+              <div
+                className="mt-3 font-display text-xl text-brand-deep whitespace-pre-line outline-none"
+                contentEditable={!busy}
+                suppressContentEditableWarning
+                onBlur={(e) => updateField(i, "nome", e.currentTarget.innerText || "")}
+              >{o.nome}</div>
+            )}
+            {Array.from(new Set(o.nome.split("\n").map((name) => name.trim()).filter(Boolean))).map((name) => {
+              const media = o.profili?.[name];
+              return (
+                <div key={name} className="mt-3">
+                  <div className="flex items-start justify-between gap-4">
+                    <div className="min-w-0">
+                      {!editMode && <div className="font-display text-xl text-brand-deep">{name}</div>}
+                      {media?.cv && (
+                        <a href={media.cv} target="_blank" rel="noreferrer" className="mt-3 inline-flex items-center gap-2 border border-border px-3 py-2 text-sm text-brand hover:bg-brand-soft" aria-label={`Apri il curriculum PDF di ${name}`}>
+                          <FileDown className="size-4 shrink-0" /> Curriculum (PDF)
+                        </a>
+                      )}
+                    </div>
+                    {media?.foto && (
+                      <img src={media.foto} alt={name} loading="lazy" className={`shrink-0 object-cover object-[58%_35%] ${o.ruolo === "Direzione" ? "h-28 w-24 sm:h-40 sm:w-36" : "size-20"}`} />
+                    )}
+                  </div>
+                  {editMode && (
+                    <fieldset disabled={busy} className="mt-2 grid gap-2 text-sm">
+                      <legend className="font-medium">{name}</legend>
+                      {([["foto", "Foto", "image/*"], ["cv", "Curriculum (PDF)", "application/pdf"]] as const).map(([field, label, accept]) => (
+                        <div key={field}>
+                          <label className="grid gap-1">
+                            <span>{media?.[field] ? "Sostituisci" : "Carica"} {label}</span>
+                            <input type="file" accept={accept} className="w-full text-xs" onChange={(event) => {
+                              const file = event.currentTarget.files?.[0];
+                              event.currentTarget.value = "";
+                              if (file) updateMedia(i, name, field, file);
+                            }} />
+                          </label>
+                          {media?.[field] && (
+                            <button type="button" className="mt-1 text-xs text-destructive underline" onClick={() => updateMedia(i, name, field)}>
+                              Rimuovi {label}
+                            </button>
+                          )}
+                        </div>
+                      ))}
+                    </fieldset>
+                  )}
+                </div>
+              );
+            })}
             {editMode ? (
               <div
                 className="mt-2 inline-block text-sm text-brand break-all outline-none"
-                contentEditable
+                contentEditable={!busy}
                 suppressContentEditableWarning
                 onBlur={(e) => updateField(i, "email", e.currentTarget.textContent || "")}
               >{o.email}</div>
@@ -82,7 +195,7 @@ function Organigramma() {
         ))}
       </div>
       {editMode && (
-        <button type="button" onClick={add} className="mt-6 inline-flex items-center gap-2 text-sm border border-border px-4 py-2 hover:bg-muted">
+        <button type="button" disabled={busy} onClick={add} className="mt-6 inline-flex items-center gap-2 text-sm border border-border px-4 py-2 hover:bg-muted">
           <Plus className="h-4 w-4" /> Aggiungi voce
         </button>
       )}

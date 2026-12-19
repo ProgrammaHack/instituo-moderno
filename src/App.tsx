@@ -1,6 +1,7 @@
 import { Routes, Route, useLocation } from "react-router-dom";
 import { useEffect } from "react";
 import Home from "./pages/Home";
+import ICCD from "./pages/ICCD";
 import ChiSiamo from "./pages/ChiSiamo";
 import Docenti from "./pages/Docenti";
 import OffertaFormativa from "./pages/OffertaFormativa";
@@ -76,6 +77,7 @@ export default function App() {
       <Routes>
         <Route path="/" element={<Home />} />
         <Route path="/chi-siamo" element={<ChiSiamo />} />
+        <Route path="/iccd" element={<ICCD />} />
         <Route path="/docenti" element={<Docenti />} />
         <Route path="/offerta-formativa" element={<OffertaFormativa />} />
         <Route path="/offerta-formativa/triennale" element={<Triennale />} />
