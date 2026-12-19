@@ -1,5 +1,5 @@
 import React, { createContext, useContext, useEffect, useState, ReactNode, useCallback, useRef } from "react";
-import { Link } from "react-router-dom";
+import { Link, useLocation } from "react-router-dom";
 import { supabase } from "@/integrations/supabase/client";
 import { useAuth } from "@/hooks/useAuth";
 import { Pencil, Eye, Save, Check, Image as ImageIcon, Palette, Link2 } from "lucide-react";
@@ -18,6 +18,10 @@ type Ctx = {
   pages: PageCache;
   get: (slug: string, key: string, fallback: string) => string;
   save: (slug: string, key: string, value: string, options?: SaveOptions) => Promise<void>;
+  saveFields: (slug: string, fields: Sections) => Promise<void>;
+  ready: boolean;
+  loadError: boolean;
+  saveError: string;
   saving: boolean;
   savedAt: number | null;
   openMediaPicker: (cb: (url: string) => void) => void;
@@ -30,12 +34,19 @@ export function EditableContentProvider({ children }: { children: ReactNode }) {
   const [editMode, setEditMode] = useState(false);
   const [pages, setPages] = useState<PageCache>({});
   const [saving, setSaving] = useState(false);
+  const [saveError, setSaveError] = useState("");
+  const [loadedForAdmin, setLoadedForAdmin] = useState(false);
+  const [loadError, setLoadError] = useState(false);
+  const queue = useRef<Promise<void>>(Promise.resolve());
+  const pending = useRef(0);
   const [savedAt, setSavedAt] = useState<number | null>(null);
   const [pickerOpen, setPickerOpen] = useState(false);
   const pickerCb = useRef<((url: string) => void) | null>(null);
 
   useEffect(() => {
     let active = true;
+    setLoadedForAdmin(false);
+    setLoadError(false);
     const load = async () => {
       // Visitors reuse the browser cache while the content version is unchanged;
       // admins always load live.
@@ -50,11 +61,13 @@ export function EditableContentProvider({ children }: { children: ReactNode }) {
       if (!active) return;
       if (error || !data) {
         if (!isAdmin) setPages(snapshotPages());
+        else setLoadError(true);
         return;
       }
       const map: PageCache = {};
       data.forEach((r: any) => { map[r.slug] = (r.sections ?? {}) as Sections; });
       setPages(map);
+      if (isAdmin) setLoadedForAdmin(true);
       writeCache("pages", map);
     };
     void load();
@@ -91,26 +104,54 @@ export function EditableContentProvider({ children }: { children: ReactNode }) {
     [pages]
   );
 
-  const save = useCallback(async (slug: string, key: string, value: string, options?: SaveOptions) => {
+  const saveFields = useCallback(async (slug: string, fields: Sections) => {
+    pending.current++;
     setSaving(true);
-    const applyValue = (p: PageCache) => ({ ...p, [slug]: { ...(p[slug] ?? {}), [key]: value } });
-    if (!options?.reportErrors) setPages(applyValue);
+    setSaveError("");
+    const task = queue.current.then(async () => {
+      for (let attempt = 0; attempt < 3; attempt++) {
+        const { data: existing, error: readError } = await supabase.from("pages")
+          .select("id, sections, updated_at").eq("slug", slug).maybeSingle();
+        if (readError) throw readError;
+
+        const sections = { ...((existing?.sections as Sections) ?? {}), ...fields };
+        const { data, error } = existing
+          ? await supabase.from("pages").update({ sections }).eq("id", existing.id)
+              .eq("updated_at", existing.updated_at).select("id").maybeSingle()
+          : await supabase.from("pages").insert({ slug, title: slug, sections }).select("id").single();
+        if (error?.code === "23505" || (!error && !data)) continue;
+        if (error) throw error;
+
+        setPages((pages) => {
+          const next = { ...pages, [slug]: sections };
+          writeCache("pages", next);
+          return next;
+        });
+        setSavedAt(Date.now());
+        return;
+      }
+      throw new Error("La pagina è stata aggiornata durante il salvataggio.");
+    });
+    queue.current = task.catch(() => {});
     try {
-      const { data: existing, error: readError } = await supabase.from("pages").select("id, sections").eq("slug", slug).maybeSingle();
-      if (readError) throw readError;
-      const nextSections = { ...((existing?.sections as Sections) ?? {}), [key]: value };
-      const { error } = existing
-        ? await supabase.from("pages").update({ sections: nextSections }).eq("id", existing.id)
-        : await supabase.from("pages").insert({ slug, title: slug, sections: nextSections });
-      if (error) throw error;
-      if (options?.reportErrors) setPages(applyValue);
-      setSavedAt(Date.now());
+      await task;
     } catch {
-      if (options?.reportErrors) throw new Error("Impossibile salvare la modifica nel CMS. Riprova.");
+      const message = "Impossibile salvare la modifica nel CMS. Riprova.";
+      setSaveError(message);
+      throw new Error(message);
     } finally {
-      setSaving(false);
+      pending.current--;
+      if (pending.current === 0) setSaving(false);
     }
   }, []);
+
+  const save = useCallback(async (slug: string, key: string, value: string, options?: SaveOptions) => {
+    try {
+      await saveFields(slug, { [key]: value });
+    } catch (reason) {
+      if (options?.reportErrors) throw reason;
+    }
+  }, [saveFields]);
 
   const openMediaPicker = useCallback((cb: (url: string) => void) => {
     pickerCb.current = cb;
@@ -118,7 +159,7 @@ export function EditableContentProvider({ children }: { children: ReactNode }) {
   }, []);
 
   return (
-    <EditCtx.Provider value={{ editMode, setEditMode, pages, get, save, saving, savedAt, openMediaPicker }}>
+    <EditCtx.Provider value={{ editMode, setEditMode, pages, get, save, saveFields, ready: loadedForAdmin, loadError, saveError, saving, savedAt, openMediaPicker }}>
       {children}
       {isAdmin && <EditModeBar />}
       <MediaPicker
@@ -146,7 +187,8 @@ export function usePageContent(slug: string) {
 }
 
 function EditModeBar() {
-  const { editMode, setEditMode, saving, savedAt } = useEditableContent();
+  const { editMode, setEditMode, saving, saveError, savedAt } = useEditableContent();
+  const { pathname } = useLocation();
   const [justSaved, setJustSaved] = useState(false);
   const [themeOpen, setThemeOpen] = useState(false);
 
@@ -157,16 +199,18 @@ function EditModeBar() {
     return () => clearTimeout(t);
   }, [savedAt]);
 
-  if (typeof window !== "undefined" && window.location.pathname.startsWith("/admin")) return null;
+  if (pathname.startsWith("/admin")) return null;
 
   return (
     <>
-      <div className="fixed bottom-5 right-5 z-[100] flex items-center gap-2">
+      <div className="fixed bottom-5 right-5 z-[100] flex max-w-[calc(100%-2.5rem)] flex-wrap items-center justify-end gap-2">
         {editMode && (
           <>
             <div className="bg-background border border-border shadow-lg px-3 py-2 text-xs flex items-center gap-2">
               {saving ? (
                 <><Save className="h-3.5 w-3.5 animate-pulse text-brand" /> Salvataggio…</>
+              ) : saveError ? (
+                <span role="alert" className="text-destructive">{saveError}</span>
               ) : justSaved ? (
                 <><Check className="h-3.5 w-3.5 text-green-600" /> Salvato</>
               ) : (
@@ -317,11 +361,15 @@ export function Editable({ slug, k, as = "span", multiline = false, className, c
       className={`${className ?? ""} outline-none ring-1 ring-dashed ring-brand/50 hover:ring-brand focus:ring-2 focus:ring-brand rounded-sm px-1 -mx-1 cursor-text`}
       onClick={(e: any) => { e.preventDefault(); e.stopPropagation(); }}
       onMouseDown={(e: any) => { e.stopPropagation(); }}
-      onBlur={(e: any) => {
-        const next = e.currentTarget.innerText.replace(/^\n+|\n+$/g, "");
-        if (next !== lastSaved.current) {
+      onBlur={async (e: React.FocusEvent<HTMLElement>) => {
+        const field = e.currentTarget;
+        const next = field.innerText.replace(/^\n+|\n+$/g, "");
+        if (next === lastSaved.current) return;
+        try {
+          await save(slug, k, next, { reportErrors: true });
           lastSaved.current = next;
-          void save(slug, k, next);
+        } catch {
+          if (field.innerText === next) field.innerText = lastSaved.current;
         }
       }}
       onKeyDown={(e: any) => {

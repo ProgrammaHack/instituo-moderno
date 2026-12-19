@@ -23,6 +23,10 @@ export type SiteSettings = {
     phone?: string;
     email?: string;
     map_embed?: string;
+    student_url?: string;
+    privacy_url?: string;
+    cookies_url?: string;
+    legal_url?: string;
     social?: { facebook?: string; instagram?: string; linkedin?: string; youtube?: string; twitter?: string };
   };
   theme?: ThemeColors;
