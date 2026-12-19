@@ -1,8 +1,11 @@
+import { phoneLink, studentArea, webLink } from "@/lib/siteLinks";
+import { committeeVisibilityKey, committeePeopleKey } from "@/data/iccd";
+import { hasNamedPeople } from "@/lib/people";
 import { Link, useLocation } from "react-router-dom";
 import { useState } from "react";
 import { Menu, X, Phone, Mail, MapPin, ChevronDown, User, GraduationCap } from "lucide-react";
 import defaultLogo from "@/assets/logo.jpg";
-import { Editable } from "@/hooks/useEditableContent";
+import { Editable, usePageContent } from "@/hooks/useEditableContent";
 import { useSiteSettings } from "@/hooks/useSiteSettings";
 import { LanguageSwitcher } from "@/components/LanguageSwitcher";
 
@@ -46,7 +49,6 @@ export const navigation: NavItem[] = [
       { to: "/iccd#chi-siamo", label: "Chi siamo", en: "Who we are" },
       { to: "/iccd#progetto", label: "Progetto", en: "Project" },
       { to: "/iccd#mission", label: "Mission", en: "Mission" },
-      { to: "/iccd#comitato-scientifico", label: "Comitato Scientifico", en: "Scientific Committee" },
     ],
   },
   { to: "/tirocini", label: "Tirocini" },
@@ -85,11 +87,28 @@ export const navigation: NavItem[] = [
 
 export function SiteHeader() {
   const { lang } = useLanguage();
+  const { t } = usePageContent("iccd");
+  const committeeVisible = t(committeeVisibilityKey, "false") === "true" && hasNamedPeople(t(committeePeopleKey, ""));
+  const menuItems = committeeVisible
+    ? navigation.map((item) => item.to === "/iccd" ? {
+        ...item,
+        children: [
+          ...(item.children ?? []),
+          { to: "/iccd#comitato-scientifico", label: "Comitato Scientifico", en: "Scientific Committee" },
+        ],
+      } : item)
+    : navigation;
   const [open, setOpen] = useState(false);
   const [mobileSub, setMobileSub] = useState<string | null>(null);
   const { pathname } = useLocation();
   const { data: settings } = useSiteSettings();
   const logo = settings?.logo_url || defaultLogo;
+  const { t: headerText } = usePageContent(SLUG);
+  const contacts = settings?.contacts;
+  const address = contacts?.address || "Via Stanislao Mancini, 2 — Quartiere Flaminio, Roma";
+  const phone = contacts?.phone || "(+39) 06 63.90.300";
+  const email = contacts?.email || "segreteriadidattica@gregoriosettimo.eu";
+  const studentUrl = webLink(contacts?.student_url ?? "") || studentArea;
 
 
 
@@ -98,12 +117,12 @@ export function SiteHeader() {
       <div className="hidden md:block bg-brand-deep text-brand-foreground">
         <div className="container-x flex items-center justify-between py-2 text-xs">
           <div className="flex items-center gap-6 opacity-90">
-            <span className="inline-flex items-center gap-2"><MapPin className="h-3.5 w-3.5" /> <Editable slug={SLUG} k="topbar_address" as="span">Via Stanislao Mancini, 2 — Quartiere Flaminio, Roma</Editable></span>
-            <a href="tel:+39066390300" className="inline-flex items-center gap-2 link-underline"><Phone className="h-3.5 w-3.5" /> <Editable slug={SLUG} k="topbar_phone" as="span">(+39) 06 63.90.300</Editable></a>
-            <a href="mailto:segreteriadidattica@gregoriosettimo.eu" className="inline-flex items-center gap-2 link-underline"><Mail className="h-3.5 w-3.5" /> <Editable slug={SLUG} k="topbar_email" as="span">segreteriadidattica@gregoriosettimo.eu</Editable></a>
+            <span className="inline-flex items-center gap-2"><MapPin className="h-3.5 w-3.5" /> <Editable slug={SLUG} k="topbar_address" as="span">{address}</Editable></span>
+            <a href={phoneLink(headerText("topbar_phone", phone))} className="inline-flex items-center gap-2 link-underline"><Phone className="h-3.5 w-3.5" /> <Editable slug={SLUG} k="topbar_phone" as="span">{phone}</Editable></a>
+            <a href={`mailto:${headerText("topbar_email", email).trim()}`} className="inline-flex items-center gap-2 link-underline"><Mail className="h-3.5 w-3.5" /> <Editable slug={SLUG} k="topbar_email" as="span">{email}</Editable></a>
           </div>
           <div className="flex items-center gap-5">
-            <a href="https://lms.gregoriosettimo.eu/login.html" target="_blank" rel="noreferrer" className="inline-flex items-center gap-1.5 link-underline">
+            <a href={studentUrl} target="_blank" rel="noreferrer" className="inline-flex items-center gap-1.5 link-underline">
               <GraduationCap className="h-3.5 w-3.5" /> Area Studenti
             </a>
             <Link to="/admin/login" className="inline-flex items-center gap-1.5 link-underline">
@@ -125,7 +144,7 @@ export function SiteHeader() {
         </Link>
 
         <nav className="hidden lg:flex items-center gap-0 xl:gap-1">
-          {navigation.map((n) => {
+          {menuItems.map((n) => {
             const active = pathname === n.to || (n.to !== "/" && pathname.startsWith(n.to));
             return (
               <div key={n.to} className="relative group">
@@ -163,16 +182,16 @@ export function SiteHeader() {
 
         <div className="flex items-center gap-2 lg:hidden">
           <LanguageSwitcher className="text-foreground/80" />
-          <button className="p-2" onClick={() => setOpen((v) => !v)} aria-label="Menu">
+          <button className="p-2" onClick={() => setOpen((v) => !v)} aria-label="Menu" aria-expanded={open} aria-controls="site-mobile-menu">
             {open ? <X className="h-6 w-6" /> : <Menu className="h-6 w-6" />}
           </button>
         </div>
       </div>
 
       {open && (
-        <div className="lg:hidden border-t border-border bg-background max-h-[80vh] overflow-y-auto">
+        <div id="site-mobile-menu" className="lg:hidden border-t border-border bg-background max-h-[80vh] overflow-y-auto">
           <div className="container-x py-4 flex flex-col">
-            {navigation.map((n) => (
+            {menuItems.map((n) => (
               <div key={n.to} className="border-b border-border">
                 <div className="flex items-center justify-between">
                   <Link
@@ -209,7 +228,7 @@ export function SiteHeader() {
                 )}
               </div>
             ))}
-            <a href="https://lms.gregoriosettimo.eu/login.html" target="_blank" rel="noreferrer" onClick={() => setOpen(false)} className="inline-flex items-center justify-center gap-2 border border-brand text-brand px-5 py-3 text-sm font-medium">
+            <a href={studentUrl} target="_blank" rel="noreferrer" onClick={() => setOpen(false)} className="inline-flex items-center justify-center gap-2 border border-brand text-brand px-5 py-3 text-sm font-medium">
               <GraduationCap className="h-4 w-4" /> Area Studenti
             </a>
             <Link to="/admin/login" onClick={() => setOpen(false)} className="inline-flex items-center justify-center gap-2 border border-brand text-brand px-5 py-3 text-sm font-medium">

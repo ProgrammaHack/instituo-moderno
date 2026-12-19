@@ -27,9 +27,16 @@ export function MediaPicker({
     enabled: open,
   });
   const [uploading, setUploading] = useState(false);
+  const [error, setError] = useState("");
+  const [filter, setFilter] = useState("");
+  const matchesType = (mime?: string | null) => accept === "image/*" ? isImage(mime)
+    : accept === "application/pdf" ? mime === "application/pdf" : true;
+  const files = (data ?? []).filter((row) =>
+    matchesType(row.mime_type) && row.filename.toLowerCase().includes(filter.trim().toLowerCase()));
+
 
   return (
-    <Dialog open={open} onOpenChange={onOpenChange}>
+    <Dialog open={open} onOpenChange={(value) => { if (!value) { setFilter(""); setError(""); } onOpenChange(value); }}>
       <DialogContent className="max-w-3xl">
         <DialogHeader>
           <DialogTitle>Seleziona dalla Media Library</DialogTitle>
@@ -40,14 +47,27 @@ export function MediaPicker({
             <input
               type="file"
               accept={accept}
+              disabled={uploading}
               className="hidden"
               onChange={async (e) => {
-                const f = e.target.files?.[0];
-                if (!f) return;
+                const file = e.currentTarget.files?.[0];
+                e.currentTarget.value = "";
+                if (!file) return;
+                setError("");
+                const mime = file.type || (/\.pdf$/i.test(file.name) ? "application/pdf" : /\.hei[cf]$/i.test(file.name) ? "image/heic" : "");
+                if (!matchesType(mime)) {
+                  setError(accept === "image/*" ? "Scegli un’immagine." : "Scegli un documento PDF.");
+                  return;
+                }
                 setUploading(true);
                 try {
-                  await uploadMediaFile(f, user?.id ?? null);
+                  const row = await uploadMediaFile(file, user?.id ?? null);
                   await refetch();
+                  onSelect(row.url);
+                  setFilter("");
+                  onOpenChange(false);
+                } catch {
+                  setError("Caricamento non riuscito. Riprova.");
                 } finally {
                   setUploading(false);
                 }
@@ -56,9 +76,15 @@ export function MediaPicker({
           </label>
           {uploading && <span className="text-sm text-muted-foreground">Caricamento...</span>}
         </div>
-        <div className="grid grid-cols-4 gap-3 max-h-[60vh] overflow-y-auto">
+        {error && <p role="alert" className="text-sm text-destructive">{error}</p>}
+        <label className="grid gap-1 text-sm">
+          Cerca per nome
+          <input value={filter} onChange={(event) => setFilter(event.target.value)} className="border border-input px-3 py-2" />
+        </label>
+        <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 max-h-[60vh] overflow-y-auto">
+          {!isLoading && !files.length && <p className="col-span-full text-sm text-muted-foreground">Nessun file trovato.</p>}
           {isLoading && <div className="col-span-4 text-sm text-muted-foreground">Caricamento...</div>}
-          {(data ?? []).map((m: any) => (
+          {files.map((m) => (
             <button
               key={m.id}
               type="button"

@@ -36,6 +36,7 @@ import AdminAppearance from "./pages/admin/Appearance";
 import AdminSettings from "./pages/admin/Settings";
 import AdminUsers from "./pages/admin/Users";
 import AdminPages from "./pages/admin/Pages";
+import AdminICCD from "./pages/admin/ICCD";
 import AdminNotizie from "./pages/admin/Notizie";
 import AdminPartners from "./pages/admin/Partners";
 import AdminDocenti from "./pages/admin/DocentiAdmin";
@@ -108,6 +109,7 @@ export default function App() {
           <Route path="posts/:id" element={<PostEditor />} />
           <Route path="categories" element={<AdminCategories />} />
           <Route path="pages" element={<AdminPages />} />
+          <Route path="iccd" element={<AdminICCD />} />
           <Route path="partners" element={<AdminPartners />} />
           <Route path="docenti" element={<AdminDocenti />} />
           <Route path="tables" element={<AdminTables />} />

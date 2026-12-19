@@ -1,154 +1,131 @@
-import { useEffect, useState } from "react";
-import { useQuery } from "@tanstack/react-query";
+import { useState } from "react";
+import { Link } from "react-router-dom";
 import { supabase } from "@/integrations/supabase/client";
-import { Save, Plus } from "lucide-react";
+import { useEditableContent } from "@/hooks/useEditableContent";
 
-// Generic JSON-section editor per page.
-// Each "page" row has a `sections` JSON object with arbitrary keys.
-
-const KNOWN_PAGES = [
-  { slug: "home", title: "Homepage" },
-  { slug: "chi-siamo", title: "Chi siamo" },
-  { slug: "offerta-formativa", title: "Offerta formativa" },
-  { slug: "internazionale", title: "Internazionalizzazione" },
-  { slug: "tirocini", title: "Tirocini" },
-  { slug: "orientamento", title: "Orientamento" },
-  { slug: "eventi", title: "Eventi" },
-  { slug: "convenzioni", title: "Convenzioni" },
-  { slug: "info-utili", title: "Info utili" },
-  { slug: "contatti", title: "Contatti" },
-  { slug: "docenti", title: "Docenti" },
-];
+const groups = [
+  { title: "L’istituto", pages: [
+    ["Home", "/"], ["Chi siamo e storia", "/chi-siamo"], ["Organigramma", "/chi-siamo#organigramma"],
+    ["Docenti", "/docenti", "/admin/docenti"],
+  ] },
+  { title: "Studiare", pages: [
+    ["Offerta formativa", "/offerta-formativa"], ["Triennale", "/offerta-formativa/triennale"],
+    ["Magistrale", "/offerta-formativa/magistrale"], ["Master", "/offerta-formativa/master"],
+    ["Certificazioni", "/offerta-formativa/certificazioni"], ["Tirocini", "/tirocini"],
+    ["Erasmus+", "/internazionale"], ["Orientamento", "/orientamento"],
+  ] },
+  { title: "Informazioni", pages: [
+    ["Informazioni utili", "/info-utili"], ["Contatti", "/contatti"],
+    ["Notizie", "/notizie", "/admin/notizie"], ["Eventi", "/eventi", "/admin/eventi"],
+    ["Bandi e modulistica", "/bandi-modulistica-atti", "/admin/bandi"],
+  ] },
+] as const;
 
 export default function AdminPages() {
-  const { data, refetch } = useQuery({
-    queryKey: ["pages"],
-    queryFn: async () => (await supabase.from("pages").select("*").order("slug")).data ?? [],
-  });
-  const [selected, setSelected] = useState<string | null>(null);
-  const [draft, setDraft] = useState<any>(null);
-  const [saving, setSaving] = useState(false);
-
-  const current = (data ?? []).find((p: any) => p.slug === selected);
-
-  useEffect(() => {
-    if (current) setDraft({ title: current.title, meta_description: current.meta_description ?? "", sections: current.sections ?? {} });
-    else setDraft(null);
-  }, [selected]);
-
-  async function ensure(slug: string, title: string) {
-    await supabase.from("pages").upsert({ slug, title, sections: {} }, { onConflict: "slug" });
-    refetch();
-    setSelected(slug);
-  }
-
-  async function save() {
-    if (!current || !draft) return;
-    setSaving(true);
-    await supabase.from("pages").update({
-      title: draft.title,
-      meta_description: draft.meta_description,
-      sections: draft.sections,
-    }).eq("id", current.id);
-    setSaving(false);
-    refetch();
-  }
-
-  function setSection(key: string, value: any) {
-    setDraft((d: any) => ({ ...d, sections: { ...(d.sections ?? {}), [key]: value } }));
-  }
-
+  const { setEditMode } = useEditableContent();
   return (
-    <div>
-      <h1 className="text-3xl font-display text-brand-deep">Pagine</h1>
-      <p className="text-sm text-muted-foreground mt-1">Modifica titoli, sottotitoli e testi delle pagine del sito.</p>
-
-      <div className="mt-6 grid lg:grid-cols-4 gap-6">
-        <aside className="bg-background border border-border p-3 lg:col-span-1">
-          <div className="text-xs uppercase tracking-wider text-muted-foreground px-2 py-2">Pagine</div>
-          <ul className="space-y-0.5">
-            {KNOWN_PAGES.map((p) => {
-              const exists = (data ?? []).some((x: any) => x.slug === p.slug);
-              return (
-                <li key={p.slug}>
-                  <button
-                    onClick={() => (exists ? setSelected(p.slug) : ensure(p.slug, p.title))}
-                    className={`w-full text-left px-2 py-2 text-sm hover:bg-muted ${selected === p.slug ? "bg-brand-soft text-brand" : ""}`}
-                  >
-                    {p.title}
-                    {!exists && <Plus className="h-3 w-3 inline ml-2 opacity-60" />}
-                  </button>
-                </li>
-              );
-            })}
-          </ul>
-        </aside>
-
-        <div className="lg:col-span-3 bg-background border border-border p-6">
-          {!current || !draft ? (
-            <div className="text-sm text-muted-foreground">Seleziona una pagina per modificarla.</div>
-          ) : (
-            <>
-              <div className="flex items-center justify-between">
-                <div>
-                  <div className="text-xs uppercase tracking-wider text-muted-foreground">/{current.slug}</div>
-                  <input value={draft.title} onChange={(e) => setDraft({ ...draft, title: e.target.value })} className="text-2xl font-display text-brand-deep border-0 border-b border-border focus:outline-none focus:border-brand py-1" />
-                </div>
-                <button onClick={save} disabled={saving} className="inline-flex items-center gap-2 bg-brand text-brand-foreground px-4 py-2 text-sm">
-                  <Save className="h-4 w-4" /> Salva
-                </button>
-              </div>
-              <div className="mt-5">
-                <label className="text-xs uppercase tracking-wider text-muted-foreground">Meta description (SEO)</label>
-                <textarea value={draft.meta_description} onChange={(e) => setDraft({ ...draft, meta_description: e.target.value })} rows={2} className="mt-1 w-full border border-input px-3 py-2 text-sm" />
-              </div>
-
-              <div className="mt-6">
-                <h3 className="font-display text-lg text-brand-deep">Sezioni</h3>
-                <p className="text-xs text-muted-foreground">Ogni sezione è una coppia chiave/valore. Le pagine pubbliche già visibili continuano a usare i testi di default; i valori qui inseriti li sovrascrivono dove il template è collegato (Home eyebrow / titolo / sottotitolo già attivi).</p>
-                <SectionEditor sections={draft.sections} onChange={(s) => setDraft({ ...draft, sections: s })} slug={current.slug} />
-              </div>
-            </>
-          )}
-        </div>
+    <div className="max-w-4xl space-y-5">
+      <div>
+        <h1 className="font-display text-3xl text-brand-deep">Pagine</h1>
+        <p className="mt-1 text-sm text-muted-foreground">Scegli una pagina. Nella modifica sul sito, clicca sui testi riquadrati o su «Cambia immagine».</p>
       </div>
+      <Link to="/admin/iccd" className="block border border-border bg-background px-4 py-4 font-medium text-brand hover:bg-brand-soft">
+        Gestisci ICCD · Testi, loghi, documenti e comitato
+      </Link>
+      {groups.map((group) => (
+        <section key={group.title} className="border border-border bg-background p-4">
+          <h2 className="mb-2 font-display text-xl">{group.title}</h2>
+          <ul className="divide-y divide-border">
+            {group.pages.map(([label, href, adminHref]) => (
+              <li key={href} className="flex flex-wrap items-center justify-between gap-2 py-2 text-sm">
+                <span>{label}</span>
+                <div className="flex gap-4">
+                  {adminHref && <Link to={adminHref} className="text-brand underline">Gestisci elenco</Link>}
+                  <Link to={href} onClick={() => setEditMode(true)} className="text-brand underline" aria-label={`Modifica sul sito · ${label}`}>Modifica sul sito</Link>
+                </div>
+              </li>
+            ))}
+          </ul>
+        </section>
+      ))}
+      <details className="border border-border bg-background p-4">
+        <summary className="cursor-pointer text-sm font-medium">Impostazioni tecniche delle pagine</summary>
+        <TechnicalPageEditor />
+      </details>
     </div>
   );
 }
 
-const SUGGESTED: Record<string, string[]> = {
-  home: ["hero_eyebrow", "hero_title", "hero_subtitle", "cta_label", "cta_link"],
-  "chi-siamo": ["intro_title", "intro_text"],
-  contatti: ["intro_title", "intro_text"],
-};
+function TechnicalPageEditor() {
+  const { pages, ready } = useEditableContent();
+  const [slug, setSlug] = useState("");
+  const [text, setText] = useState("");
+  const [original, setOriginal] = useState<{ id: string; updated_at: string } | null>(null);
+  const [busy, setBusy] = useState(false);
+  const [message, setMessage] = useState("");
+  const [error, setError] = useState(false);
 
-function SectionEditor({ sections, onChange, slug }: { sections: Record<string, any>; onChange: (s: any) => void; slug: string }) {
-  const suggested = SUGGESTED[slug] ?? [];
-  const allKeys = Array.from(new Set([...suggested, ...Object.keys(sections ?? {})]));
-  const [newKey, setNewKey] = useState("");
+  async function select(value: string) {
+    setSlug(value);
+    setOriginal(null);
+    setMessage("");
+    setText("");
+    if (!value) return;
+    setBusy(true);
+    try {
+      const { data, error } = await supabase.from("pages").select("id, updated_at, title, meta_description, sections").eq("slug", value).single();
+      if (error) throw error;
+      setOriginal(data);
+      setText(JSON.stringify({ title: data.title, meta_description: data.meta_description, sections: data.sections }, null, 2));
+    } catch {
+      setError(true);
+      setMessage("Caricamento non riuscito.");
+    } finally { setBusy(false); }
+  }
+
+  async function save() {
+    if (!original) return;
+    setBusy(true);
+    setMessage("");
+    try {
+      const data = JSON.parse(text);
+      if (typeof data.title !== "string" || (data.meta_description !== null && typeof data.meta_description !== "string")
+        || !data.sections || typeof data.sections !== "object" || Array.isArray(data.sections)) {
+        throw new Error("Controlla titolo, descrizione e sezioni.");
+      }
+      const { data: saved, error } = await supabase.from("pages").update({
+        title: data.title, meta_description: data.meta_description, sections: data.sections,
+      }).eq("id", original.id).eq("updated_at", original.updated_at).select("id, updated_at").maybeSingle();
+      if (error || !saved) throw new Error("Salvataggio non riuscito. Riapri la pagina per caricare la versione corrente.");
+      setOriginal(saved);
+      setError(false);
+      setMessage("Salvato.");
+    } catch (reason) {
+      setError(true);
+      setMessage(reason instanceof SyntaxError ? "Il formato JSON non è valido." : (reason as Error).message);
+    } finally { setBusy(false); }
+  }
 
   return (
-    <div className="mt-4 space-y-4">
-      {allKeys.map((k) => (
-        <div key={k}>
-          <label className="text-xs uppercase tracking-wider text-muted-foreground">{k}</label>
-          <textarea
-            value={sections[k] ?? ""}
-            onChange={(e) => onChange({ ...sections, [k]: e.target.value })}
-            rows={k.includes("text") || k.includes("subtitle") ? 3 : 1}
-            className="mt-1 w-full border border-input px-3 py-2 text-sm"
-          />
-        </div>
-      ))}
-      <div className="flex gap-2 pt-2 border-t border-border">
-        <input value={newKey} onChange={(e) => setNewKey(e.target.value)} placeholder="nuova_chiave" className="flex-1 border border-input px-2 py-1 text-sm" />
-        <button
-          onClick={() => { if (newKey.trim()) { onChange({ ...sections, [newKey.trim()]: "" }); setNewKey(""); } }}
-          className="bg-brand text-brand-foreground px-3 text-sm"
-        >
-          + Aggiungi sezione
-        </button>
-      </div>
+    <div className="mt-3 space-y-3">
+      <label className="block text-sm">
+        Pagina
+        <select value={slug} onChange={(event) => void select(event.target.value)} disabled={busy || !ready}
+          className="ml-2 border border-border p-2">
+          <option value="">Seleziona</option>
+          {Object.keys(pages).sort().map((key) => <option key={key} value={key}>{key}</option>)}
+        </select>
+      </label>
+      {original && (
+        <>
+          <label className="block text-sm">Dati della pagina (JSON)
+            <textarea value={text} onChange={(event) => setText(event.target.value)} rows={12}
+              disabled={busy} className="block w-full border border-input p-2 font-mono" />
+          </label>
+          <button type="button" disabled={busy} onClick={() => void save()} className="bg-brand px-3 py-2 text-sm text-brand-foreground">Salva impostazioni tecniche</button>
+        </>
+      )}
+      {message && <p role={error ? "alert" : "status"} className="text-sm">{message}</p>}
     </div>
   );
 }

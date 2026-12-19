@@ -1,13 +1,12 @@
 import { useState } from "react";
 import { Helmet } from "react-helmet-async";
-import { useNavigate, useLocation, Link } from "react-router-dom";
+import { Navigate, useLocation, Link } from "react-router-dom";
 import { useAuth } from "@/hooks/useAuth";
 import { Lock, Loader2 } from "lucide-react";
 
 export default function AdminLogin() {
   const { signIn, signUp, user, isAdmin, loading } = useAuth();
-  const nav = useNavigate();
-  const loc = useLocation() as any;
+  const { state } = useLocation();
   const [mode, setMode] = useState<"signin" | "signup">("signin");
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
@@ -15,7 +14,7 @@ export default function AdminLogin() {
   const [submitting, setSubmitting] = useState(false);
 
   if (!loading && user && isAdmin) {
-    nav(loc.state?.from ?? "/admin", { replace: true });
+    return <Navigate to={state?.from ?? "/admin"} replace />;
   }
 
   async function onSubmit(e: React.FormEvent) {
@@ -49,8 +48,10 @@ export default function AdminLogin() {
 
         <form onSubmit={onSubmit} className="mt-8 space-y-4">
           <div>
-            <label className="text-xs uppercase tracking-wider text-muted-foreground">Email</label>
+            <label htmlFor="admin-email" className="text-xs uppercase tracking-wider text-muted-foreground">Email</label>
             <input
+              id="admin-email"
+              autoComplete="username"
               type="email"
               required
               value={email}
@@ -59,17 +60,19 @@ export default function AdminLogin() {
             />
           </div>
           <div>
-            <label className="text-xs uppercase tracking-wider text-muted-foreground">Password</label>
+            <label htmlFor="admin-password" className="text-xs uppercase tracking-wider text-muted-foreground">Password</label>
             <input
+              id="admin-password"
+              autoComplete={mode === "signin" ? "current-password" : "new-password"}
               type="password"
               required
-              minLength={8}
+              minLength={mode === "signup" ? 8 : undefined}
               value={password}
               onChange={(e) => setPassword(e.target.value)}
               className="mt-1 w-full border border-input px-3 py-2.5 bg-background focus:outline-none focus:border-brand"
             />
           </div>
-          {error && <div className="text-sm text-destructive bg-destructive/10 border border-destructive/20 px-3 py-2">{error}</div>}
+          {error && <div role="status" className="text-sm text-destructive bg-destructive/10 border border-destructive/20 px-3 py-2">{error}</div>}
           <button
             type="submit"
             disabled={submitting}
@@ -83,7 +86,7 @@ export default function AdminLogin() {
               <>
                 Primo accesso?{" "}
                 <button type="button" className="text-brand link-underline" onClick={() => setMode("signup")}>
-                  Registra il primo amministratore
+                  Crea un account
                 </button>
               </>
             ) : (
